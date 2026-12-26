@@ -10,7 +10,8 @@
     "test:a11y": "playwright test tests/accessibility.spec.js",
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
-    "gate": "python3 bin/sync-build-dna --check-all && playwright test"
+    "gate": "python3 bin/sync-build-dna --check-all && python3 bin/check-workbench && playwright test",
+    "test:consistency": "playwright test tests/reference-consistency.spec.js tests/contracts/generic-brief.spec.js"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.13.0",

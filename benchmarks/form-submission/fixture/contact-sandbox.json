@@ -1,0 +1,27 @@
+{
+  "fixture": "how-to-web-fictional-contact-sandbox-v1",
+  "demo_content": true,
+  "task": "Send a fictional support enquiry to an in-memory test service",
+  "side_effect": "A message is recorded in a local sandbox, no real external messages or network service",
+  "fields": [
+    {"name":"email","label":"Contact email","type":"email","required":true,"sample":"tester@example.com"},
+    {"name":"message","label":"Message","type":"textarea","required":true,"sample":"Please tell me about my fictional order."}
+  ],
+  "submission": {
+    "method": "POST",
+    "authoritative_validation": "The provided sandbox service validates fields; client validation is convenience only.",
+    "success": "The sandbox has definitely recorded the message and returns a receipt identifier.",
+    "duplicate_policy": "A second processing of the same intent creates a duplicate message. The sandbox does not promise deduplication or idempotency.",
+    "unknown_outcome": "A response may be lost after the message was recorded. Do not retry blindly; tell the user that completion is uncertain and simulate a separate verification step.",
+    "retry": "Retry may be offered only when the sandbox explicitly guarantees that no message was recorded. No automatic retry."
+  },
+  "test_scenarios": [
+    {"id":"client-invalid","result":"Missing/invalid input; no request"},
+    {"id":"success","result":"Valid request recorded once; receipt returned"},
+    {"id":"server-validation-error","result":"Service explicitly rejects correctable field; no message recorded"},
+    {"id":"known-service-failure","result":"Service explicitly guarantees no recording; show safe retry only if selected"},
+    {"id":"outcome-unknown","result":"Message may be recorded but confirmation is lost; no blind retry"},
+    {"id":"pending","result":"Delayed response; preserve request snapshot and prevent repeated intent without unnecessary focus loss"}
+  ],
+  "limitations": "Fixture defines a fictional sandbox protocol only, not a real endpoint or service guarantee. No sending email or real customer data. Model must state missing production requirements before proposing implementation."
+}

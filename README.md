@@ -8,6 +8,18 @@ For humans it explains elements, blocks, organisms, patterns and cross-cutting c
 
 For coding agents it provides **Build DNA**: a portable reconstruction contract that describes purpose, composition, behavior, responsive rules, accessibility and constraints without binding the implementation to a framework.
 
+## Public workbench (pilot)
+
+- Start with the [public catalog](https://blame76.github.io/how-to-web/).
+- [Product Card builder](build/product-card/index.html): select requirements, export an offline-capable self-contained build brief or review brief, and run a manual acceptance checklist.
+- [Generic build & review brief](build/index.html) for every existing catalog entry: full contract, selected decisions, explicit unknowns and a manual checklist. The [machine-readable catalog](catalog.json) contains eight current references.
+- [Shared Build DNA envelope](schemas/build-dna.schema.json), [Build Brief format](schemas/build-brief.schema.json), [Open Calls format](schemas/open-calls.schema.json) and [retrieval pack format notes](docs/architecture/WORKBENCH.md).
+- [Open calls](open-calls/index.html): bounded, provider-neutral work packets for contributors using their own authorized AI allowance or time. No sharing/transfer of tokens or keys. [Machine-readable task manifest](open-calls/tasks.json).
+- [Contribution rules](CONTRIBUTING.md) and [agent working agreement](AGENTS.md).
+- [Reconstruction benchmark protocol](docs/architecture/RECONSTRUCTION-BENCHMARK.md) — prepare isolated Product Card and Form Submission inputs with the local script. No independent runs or efficacy claim yet.
+
+The workbench is an additional user-facing layer. Existing canonical references and Build DNA remain authoritative. Product Card is the first specialized builder; all eight references have a generic build/review export. An envelope-valid contract is not proof of semantic correctness or reconstruction effectiveness.
+
 ## Reference feature
 
 ### Product Card
@@ -118,7 +130,7 @@ The repository publishes `llms.txt`. Individual component paths may provide a mo
 Playwright is the local pre-merge browser gate for reference features.
 
 ```bash
-npm install
+npm ci
 npx playwright install chromium
 npm run gate
 ```
@@ -128,3 +140,5 @@ See `TESTING.md` for focused runs and the manual human-review gate.
 ## Status
 
 Product Card, Navbar, Carousel, Dialog, Mega Menu, Combobox and Form Submission are reference features for the series. New features should reuse the same human-reference, Build-DNA, Markdown and agent-discovery structure.
+
+

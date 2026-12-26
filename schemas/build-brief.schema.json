@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "how-to-web Build Brief 0.1",
+  "description": "Offline-capable export; selected decisions are not authoritative over the embedded canonical DNA. A schema-valid brief is not a validated implementation.",
+  "type": "object",
+  "required": ["format", "version", "source", "contract_version", "decisions", "build_dna"],
+  "properties": {
+    "format": {"const":"how-to-web-build-brief"},
+    "version": {"const":"0.1"},
+    "source": {"type":"string","minLength":1},
+    "contract_version": {"const":"0.1"},
+    "decisions": {"type":"object"},
+    "build_dna": {"$ref":"build-dna.schema.json"}
+  },
+  "additionalProperties": true
+}
