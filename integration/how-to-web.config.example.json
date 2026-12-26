@@ -1,0 +1,16 @@
+{
+  "format": "how-to-web-project-profile",
+  "version": "0.1",
+  "project": "Mein Webprojekt",
+  "goal": "",
+  "stack": "HTML, CSS, JavaScript",
+  "design_tokens": {
+    "color.primary": "--color-primary",
+    "spacing.medium": "--space-md"
+  },
+  "constraints": [
+    "Vorhandene Komponenten und Gestaltungsvariablen nutzen",
+    "Mobile-first und WCAG 2.2 AA als Prüfzielsatz"
+  ],
+  "decisions": ""
+}

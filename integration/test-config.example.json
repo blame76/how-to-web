@@ -1,0 +1,10 @@
+{
+  "format": "how-to-web-target-test",
+  "version": "0.1",
+  "url": "http://127.0.0.1:4173/benchmarks/practice/",
+  "root": "main",
+  "scenarios": [
+    {"id":"dialog-focus-return","criterion":"Dialog: Escape schließt, Fokus kehrt zurück","steps":[{"op":"click","selector":"#dialog-open"},{"op":"visible","selector":"#dialog"},{"op":"press","selector":"#dialog button[value=cancel]","value":"Escape"},{"op":"hidden","selector":"#dialog"},{"op":"focused","selector":"#dialog-open"}]},
+    {"id":"form-input-preserved","criterion":"Formular: Dienstfehler erhält Eingabe","steps":[{"op":"fill","selector":"#note","value":"Fiktive Notiz"},{"op":"select","selector":"#scenario","value":"failure"},{"op":"click","selector":"#submit"},{"op":"text","selector":"#form-status","value":"Dienstfehler. Keine Verarbeitung; bewusst erneut versuchen möglich."},{"op":"value","selector":"#note","value":"Fiktive Notiz"}]}
+  ]
+}

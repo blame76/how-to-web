@@ -4,6 +4,12 @@
 
 Nutze die spezifischste verfügbare `llms.txt` eines Bausteins. Build DNA ist der maßgebliche maschinenlesbare Rekonstruktionsvertrag; Beispiele dienen der Anschauung und ersetzen den Vertrag nicht.
 
+## Einbindung in eigene Projekte
+
+- [Projektintegration](./integration/): Projektprofil, AGENTS.md-Regel, Python-Abruf und Prüfvorlage.
+- [Begriffsindex](./integration/aliases.json): „Formular“ → form-submission, „Navigation“ → navbar; verwandte Entwürfe werden getrennt ausgewiesen.
+- [Profilvorlage](./integration/how-to-web.config.example.json): einmalig im Zielprojekt anpassen.
+
 ## Öffentliche Bibliothek und Werkbank
 
 - [Agentenindex](./agents/index.json): 8 verbindliche Verträge und 134 ungeprüfte Vertragsentwürfe; Pfade relativ zur Bibliothekswurzel, Status und SHA-256 pro Datei. Nutze standardmäßig nur maturity=canonical.

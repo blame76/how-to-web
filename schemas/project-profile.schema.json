@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HOW-TO-WEB Projektprofil",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "project", "goal", "stack", "design_tokens", "constraints", "decisions"],
+  "properties": {
+    "format": {"const": "how-to-web-project-profile"},
+    "version": {"const": "0.1"},
+    "project": {"type": "string", "maxLength": 120},
+    "goal": {"type": "string", "maxLength": 4000},
+    "stack": {"type": "string", "maxLength": 1000},
+    "design_tokens": {"type": "object", "maxProperties": 100, "additionalProperties": {"type": "string", "maxLength": 500}},
+    "constraints": {"type": "array", "maxItems": 100, "items": {"type": "string", "maxLength": 500}},
+    "decisions": {"type": "string", "maxLength": 4000}
+  }
+}
