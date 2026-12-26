@@ -1,4 +1,4 @@
-# Timeline Item — Bauanregung (Entwurf)
+# Chronikeintrag — Bauanregung (Entwurf)
 
 Ziel: Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.
 

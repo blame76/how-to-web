@@ -1,4 +1,4 @@
-# Progress Bar — Bauanregung (Entwurf)
+# Fortschrittsbalken — Bauanregung (Entwurf)
 
 Ziel: Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.
 

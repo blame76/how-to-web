@@ -1,4 +1,4 @@
-# Inline Validation — Bauanregung (Entwurf)
+# Prüfung am Eingabefeld — Bauanregung (Entwurf)
 
 Ziel: Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.
 

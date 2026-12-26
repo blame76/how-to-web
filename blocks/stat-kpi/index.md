@@ -1,4 +1,4 @@
-# Stat / KPI — Bauanregung (Entwurf)
+# Kennzahl (KPI) — Bauanregung (Entwurf)
 
 Ziel: Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.
 

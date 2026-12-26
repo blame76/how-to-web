@@ -1,4 +1,4 @@
-# Container — Bauanregung (Entwurf)
+# Inhaltscontainer — Bauanregung (Entwurf)
 
 Ziel: Begrenze die Zeilen- und Inhaltsbreite, ohne kleine Geräte auszuschließen.
 

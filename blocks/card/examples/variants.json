@@ -10,12 +10,12 @@
     },
     {
       "id": "media-top",
-      "label": "Media Top",
+      "label": "Medium oben",
       "example": null
     },
     {
       "id": "media-side",
-      "label": "Media Side",
+      "label": "Medium seitlich",
       "example": null
     }
   ],

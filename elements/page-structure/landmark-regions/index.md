@@ -1,4 +1,4 @@
-# Landmark Regions — Bauanregung (Entwurf)
+# Semantische Seitenbereiche — Bauanregung (Entwurf)
 
 Ziel: Strukturiere eine Seite in erkennbare semantische Hauptbereiche.
 

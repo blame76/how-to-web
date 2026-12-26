@@ -1,6 +1,6 @@
 {
   "id": "with-disclosures",
-  "label": "With Disclosures",
+  "label": "Mit Aufklappgruppen",
   "status": "ready",
   "demo_content": true,
   "context": "Global navigation with a small number of grouped child destinations",

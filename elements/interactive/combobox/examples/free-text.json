@@ -1,6 +1,6 @@
 {
   "id": "free-text",
-  "label": "Free Text Suggestions",
+  "label": "Freie Texteingabe",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "combobox": {

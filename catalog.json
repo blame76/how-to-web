@@ -2,13 +2,108 @@
   "format": "how-to-web-catalog",
   "version": "0.1",
   "entries": [
-    {"id":"product-card","title":"Product Card","intent":"Show and compare products","reference":"blocks/product-card/","specialized_builder":"build/product-card/","keywords":["shop","ecommerce","products","Produkte","Karte"]},
-    {"id":"form-submission","title":"Form Submission","intent":"Accept enquiries and submit forms safely","reference":"patterns/form-submission/","keywords":["forms","contact","validation","Formular","Anfrage"]},
-    {"id":"navbar","title":"Navbar","intent":"Help people navigate a website","reference":"elements/navigation/navbar/","keywords":["navigation","header","links","Menü"]},
-    {"id":"mega-menu","title":"Mega Menu","intent":"Organize a larger set of destinations","reference":"elements/navigation/mega-menu/","keywords":["menu","navigation","categories","Kategorien"]},
-    {"id":"combobox","title":"Combobox","intent":"Find and select items","reference":"elements/interactive/combobox/","keywords":["search","filter","autocomplete","Suche","Auswahl"]},
-    {"id":"dialog","title":"Dialog","intent":"Ask for a decision or show information","reference":"elements/interactive/dialog/","keywords":["modal","confirmation","popup","Bestätigung"]},
-    {"id":"carousel","title":"Carousel","intent":"Show a controlled sequence of content","reference":"elements/interactive/carousel/","keywords":["slides","gallery","images","Galerie","Bilder"]},
-    {"id":"page-metadata","title":"Page Metadata","intent":"Make pages discoverable and described consistently","reference":"concerns/page-metadata/","keywords":["search","seo","social","metadata","Metadaten","Suchmaschine"]}
+    {
+      "id": "product-card",
+      "title": "Produktkarte",
+      "intent": "Produkte zeigen und vergleichen",
+      "reference": "blocks/product-card/",
+      "specialized_builder": "build/product-card/",
+      "keywords": [
+        "shop",
+        "ecommerce",
+        "products",
+        "Produkte",
+        "Karte"
+      ]
+    },
+    {
+      "id": "form-submission",
+      "title": "Formulare absenden",
+      "intent": "Anfragen entgegennehmen und Formulare sicher absenden",
+      "reference": "patterns/form-submission/",
+      "keywords": [
+        "forms",
+        "contact",
+        "validation",
+        "Formular",
+        "Anfrage"
+      ]
+    },
+    {
+      "id": "navbar",
+      "title": "Hauptnavigation (Navbar)",
+      "intent": "Orientierung auf einer Webseite ermöglichen",
+      "reference": "elements/navigation/navbar/",
+      "keywords": [
+        "navigation",
+        "header",
+        "links",
+        "Menü"
+      ]
+    },
+    {
+      "id": "mega-menu",
+      "title": "Großes Navigationsmenü (Mega-Menü)",
+      "intent": "Viele Navigationsziele strukturieren",
+      "reference": "elements/navigation/mega-menu/",
+      "keywords": [
+        "menu",
+        "navigation",
+        "categories",
+        "Kategorien"
+      ]
+    },
+    {
+      "id": "combobox",
+      "title": "Kombinationsfeld (Combobox)",
+      "intent": "Einträge finden und auswählen",
+      "reference": "elements/interactive/combobox/",
+      "keywords": [
+        "search",
+        "filter",
+        "autocomplete",
+        "Suche",
+        "Auswahl"
+      ]
+    },
+    {
+      "id": "dialog",
+      "title": "Dialog",
+      "intent": "Entscheidungen einholen oder Informationen zeigen",
+      "reference": "elements/interactive/dialog/",
+      "keywords": [
+        "modal",
+        "confirmation",
+        "popup",
+        "Bestätigung"
+      ]
+    },
+    {
+      "id": "carousel",
+      "title": "Karussell",
+      "intent": "Inhalte kontrolliert nacheinander anzeigen",
+      "reference": "elements/interactive/carousel/",
+      "keywords": [
+        "slides",
+        "gallery",
+        "images",
+        "Galerie",
+        "Bilder"
+      ]
+    },
+    {
+      "id": "page-metadata",
+      "title": "Seitenmetadaten",
+      "intent": "Seiten auffindbar machen und konsistent beschreiben",
+      "reference": "concerns/page-metadata/",
+      "keywords": [
+        "search",
+        "seo",
+        "social",
+        "metadata",
+        "Metadaten",
+        "Suchmaschine"
+      ]
+    }
   ]
 }

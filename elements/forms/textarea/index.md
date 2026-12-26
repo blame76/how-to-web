@@ -1,4 +1,4 @@
-# Textarea — Bauanregung (Entwurf)
+# Mehrzeiliges Textfeld — Bauanregung (Entwurf)
 
 Ziel: Biete ausreichend Platz für längere freie Eingaben.
 

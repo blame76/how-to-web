@@ -1,57 +1,57 @@
-# Carousel
+# Karussell
 
-> A Carousel presents a controlled sequence of related content when showing everything at once would be impractical or weaken the intended hierarchy.
+> Ein Karussell zeigt eine kontrollierbare Folge zusammengehöriger Inhalte, wenn eine gleichzeitige Anzeige aller Elemente unpraktisch wäre oder die beabsichtigte Hierarchie schwächen würde.
 
-## Build first from the DNA
+## Zuerst anhand der Build DNA bauen
 
 - [Build DNA](./build-dna.json)
-- [Agent discovery](./llms.txt)
-- [Human reference](./)
-- [Research](./RESEARCH.md)
-- [Source repository](https://github.com/blame76/how-to-web/tree/main/elements/interactive/carousel)
+- [Agentenreferenz](./llms.txt)
+- [Interaktive Referenz](./)
+- [Recherche](./RESEARCH.md)
+- [Quellcode](https://github.com/blame76/how-to-web/tree/main/elements/interactive/carousel)
 
-## Scope
+## Umfang
 
-A carousel is a sequence with an explicit navigation and state contract. It is not automatically an autoplaying slider.
+Ein Karussell ist eine Folge mit ausdrücklichem Navigations- und Zustandsvertrag. Es ist nicht automatisch eine selbstlaufende Bildfolge.
 
-Default:
+Standard:
 
-- manual navigation
-- native previous/next buttons
-- no hover requirement
-- no drag-only interaction
-- no inferred infinite wrapping
-- no autofocus on slide change
-- reduced-motion support
+- manuelle Navigation
+- native Vorwärts-/Rückwärts-Schaltflächen
+- kein notwendiges Überfahren mit der Maus
+- kein Ziehen als einziger Interaktionsweg
+- kein unterstellter endloser Umlauf
+- kein automatischer Fokuswechsel bei Folienwechsel
+- Unterstützung reduzierter Bewegung
 
-## Variants
+## Varianten
 
-- [Editorial / Visual Story](./examples/editorial-story.html) — one full-bleed slide at a time.
-- [Content Rail](./examples/content-rail.html) — several cards visible in a horizontally scrollable rail.
-- [Media Gallery](./examples/media-gallery.html) — one primary medium with direct thumbnail selection.
+- [Redaktionelle Bildgeschichte (Editorial / Visual Story)](./examples/editorial-story.html) – jeweils eine flächenfüllende Folie.
+- [Inhaltsleiste (Content Rail)](./examples/content-rail.html) – mehrere sichtbare Karten in einer horizontal scrollbaren Leiste.
+- [Mediengalerie (Media Gallery)](./examples/media-gallery.html) – ein Hauptmedium mit direkter Vorschaubildauswahl.
 
-## Behavior
+## Verhalten
 
-Previous/next controls keep focus after activation. In single-slide variants, inactive slides are removed from interaction. Position changes may be announced with a concise polite status. Autoplay is off unless explicitly requested.
+Vorwärts- und Rückwärtssteuerungen behalten nach Aktivierung den Fokus. Bei Einzelfolienvarianten werden inaktive Folien aus der Interaktion genommen. Positionsänderungen können als knappe höfliche Statusmeldung angesagt werden. Automatische Wiedergabe ist ausgeschaltet, sofern nicht ausdrücklich verlangt.
 
-If autoplay is enabled, it needs a stop/start control and must stop when keyboard focus enters the carousel.
+Ist sie eingeschaltet, sind Start/Stopp erforderlich; sie muss stoppen, wenn Tastaturfokus das Karussell erreicht.
 
-## Responsive
+## Responsives Verhalten
 
-The sequence and meaning stay stable. Visible count, crop, spacing and safe areas may adapt. The component must remain usable at 320 CSS px and 200% zoom.
+Reihenfolge und Bedeutung bleiben stabil. Anzahl sichtbarer Elemente, Zuschnitt, Abstände und sichere Flächen dürfen sich anpassen. Der Baustein muss bei 320 CSS-Pixeln und 200 % Zoom nutzbar bleiben.
 
-## Motion
+## Bewegung
 
-Respect `prefers-reduced-motion: reduce`. Non-essential transitions are removed or reduced while functionality stays intact.
+Respektiere `prefers-reduced-motion: reduce`. Nicht wesentliche Übergänge entfallen oder werden reduziert, während die Funktion erhalten bleibt.
 
-## Coding-agent entry points
+## Einstiege für KI
 
-The Build DNA is normative; these are only entry points:
+Build DNA ist verbindlich; dies sind lediglich Einstiegspunkte:
 
-- generic Carousel
-- Editorial / Visual Story
-- Content Rail
-- Media Gallery
-- adaptation into an existing project
+- allgemeines Karussell
+- redaktionelle Bildgeschichte
+- Inhaltsleiste
+- Mediengalerie
+- Anpassung an ein bestehendes Projekt
 
-Read `build-dna.json` before implementing and report missing decisions rather than inventing autoplay, wrapping or focus behavior.
+Lies `build-dna.json` vor der Implementierung und melde fehlende Entscheidungen, statt automatische Wiedergabe, Umlauf oder Fokusverhalten zu erfinden.

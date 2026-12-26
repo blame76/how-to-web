@@ -1,4 +1,4 @@
-# Feed Item — Bauanregung (Entwurf)
+# Feed-Beitrag — Bauanregung (Entwurf)
 
 Ziel: Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.
 

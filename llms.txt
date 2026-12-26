@@ -1,53 +1,48 @@
 # how-to-web
 
-> A visual and machine-readable web reference for humans and coding agents. how-to-web teaches what web building blocks are, how to review them, and how to reconstruct them from portable Build DNA.
+> Eine visuelle und maschinenlesbare Referenz für Menschen und KI-Agenten. how-to-web erklärt Webbausteine, ihre Prüfung und Rekonstruktion anhand übertragbarer Build DNA.
 
-Use the most specific `llms.txt` available for a component path. Build DNA is the primary machine-readable reconstruction contract; examples are demonstrations, not specifications.
+Nutze die spezifischste verfügbare `llms.txt` eines Bausteins. Build DNA ist der maßgebliche maschinenlesbare Rekonstruktionsvertrag; Beispiele dienen der Anschauung und ersetzen den Vertrag nicht.
 
-## Public library and workbench
+## Öffentliche Bibliothek und Werkbank
 
-- [Public catalog](./index.html): task-oriented entry point.
-- [Catalog JSON](./catalog.json): canonical inventory of documented features and reference locations.
-- [Generic brief](./build/index.html): complete portable build and review instructions, explicit unfilled decisions.
-- [Build DNA shared envelope schema](./schemas/build-dna.schema.json): structural validation only; kind-specific clauses remain authoritative.
-- [Build Brief schema](./schemas/build-brief.schema.json): portable export containing exact canonical contract.
-- [Product Card builder](./build/product-card/index.html): export complete canonical DNA plus selected decisions; review checklist.
-- [Illustrated previews](./previews.json): 134 examples with draft instructions, not canonical contracts. The 120 expansion entries identify example_mode, markdown, llms and source_notes; follow those local paths relative to reference. Do not treat them as equivalent to Build DNA.
-- [Reconstruction benchmark](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): pilot method and isolated input preparation for Product Card and Form Submission. No independent results yet.
-- [Workbench architecture](./docs/architecture/WORKBENCH.md): relationship between catalog, canonical contracts, exports, checks and contribution packets.
+- [Bibliothek](./index.html): Einstieg nach Nutzeraufgaben.
+- [Vertragskatalog (JSON)](./catalog.json): Verzeichnis der dokumentierten Bausteine und Referenzpfade.
+- [Allgemeine Bau- und Prüfanleitung](./build/index.html): vollständige übertragbare Anweisungen und ausdrücklich offene Entscheidungen.
+- [Build-DNA-Schema](./schemas/build-dna.schema.json): strukturelle Validierung; bausteinspezifische Regeln bleiben verbindlich.
+- [Bauanleitung-Schema](./schemas/build-brief.schema.json): übertragbarer Export mit dem vollständigen verbindlichen Vertrag.
+- [Produktkarten-Konfigurator](./build/product-card/index.html): vollständige Build DNA mit gewählten Entscheidungen und Prüfliste.
+- [Anschauungsbeispiele](./previews.json): 134 Beispiele mit Bauanregungen, keine verbindlichen Verträge. Die 120 neuen Einträge enthalten example_mode, markdown, llms und source_notes. Folge diesen lokalen Pfaden relativ zu reference.
+- [Rekonstruktionsvergleich](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): Pilotverfahren und isolierte Eingaben für Produktkarten und Formularabläufe. Noch keine unabhängigen Ergebnisse.
+- [Architektur der Werkbank](./docs/architecture/WORKBENCH.md): Beziehungen zwischen Katalog, Verträgen, Exporten, Prüfungen und Beitragsaufgaben.
 
-## Components
+## Bausteine
 
-- [Product Card](./blocks/product-card/index.md): Human/agent reference for a product-listing card.
-- [Product Card Build DNA](./blocks/product-card/build-dna.json): Canonical reconstruction contract.
-- [Product Card llms.txt](./blocks/product-card/llms.txt): Component-specific agent guidance.
-- [Navbar](./elements/navigation/navbar/index.md): Human/agent reference for global site navigation.
-- [Navbar Build DNA](./elements/navigation/navbar/build-dna.json): Canonical Navbar reconstruction contract.
-- [Navbar llms.txt](./elements/navigation/navbar/llms.txt): Navbar-specific agent guidance.
-- [Carousel](./elements/interactive/carousel/index.md): Human/agent reference for controlled content sequences.
-- [Carousel Build DNA](./elements/interactive/carousel/build-dna.json): Canonical Carousel reconstruction contract.
-- [Carousel llms.txt](./elements/interactive/carousel/llms.txt): Carousel-specific agent guidance.
-- [Dialog](./elements/interactive/dialog/index.md): Human/agent reference for modal dialogs and focus behavior.
-- [Dialog Build DNA](./elements/interactive/dialog/build-dna.json): Canonical Dialog reconstruction contract.
-- [Dialog llms.txt](./elements/interactive/dialog/llms.txt): Dialog-specific agent guidance.
-- [Mega Menu](./elements/navigation/mega-menu/index.md): Human/agent reference for large grouped site navigation.
-- [Mega Menu Build DNA](./elements/navigation/mega-menu/build-dna.json): Canonical Mega Menu reconstruction contract.
-- [Mega Menu llms.txt](./elements/navigation/mega-menu/llms.txt): Mega-Menu-specific agent guidance.
-- [Combobox](./elements/interactive/combobox/index.md): Human/agent reference for editable autocomplete controls and state contracts.
-- [Combobox Build DNA](./elements/interactive/combobox/build-dna.json): Canonical Combobox reconstruction contract.
-- [Combobox llms.txt](./elements/interactive/combobox/llms.txt): Combobox-specific agent guidance.
-- [Form Submission](./patterns/form-submission/index.md): Human/agent reference for submission lifecycle, error classes and recovery.
-- [Form Submission Build DNA](./patterns/form-submission/build-dna.json): Canonical Form Submission task-flow contract.
-- [Form Submission llms.txt](./patterns/form-submission/llms.txt): Pattern-specific agent guidance.
+- [Produktkarte](./blocks/product-card/index.md): Produkte zeigen und vergleichen.
+- [Produktkarte – Build DNA](./blocks/product-card/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Produktkarte – Agentenreferenz](./blocks/product-card/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Formulare absenden](./patterns/form-submission/index.md): Anfragen entgegennehmen und Formulare sicher absenden.
+- [Formulare absenden – Build DNA](./patterns/form-submission/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Formulare absenden – Agentenreferenz](./patterns/form-submission/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Hauptnavigation (Navbar)](./elements/navigation/navbar/index.md): Orientierung auf einer Webseite ermöglichen.
+- [Hauptnavigation (Navbar) – Build DNA](./elements/navigation/navbar/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Hauptnavigation (Navbar) – Agentenreferenz](./elements/navigation/navbar/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Großes Navigationsmenü (Mega-Menü)](./elements/navigation/mega-menu/index.md): Viele Navigationsziele strukturieren.
+- [Großes Navigationsmenü (Mega-Menü) – Build DNA](./elements/navigation/mega-menu/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Großes Navigationsmenü (Mega-Menü) – Agentenreferenz](./elements/navigation/mega-menu/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Kombinationsfeld (Combobox)](./elements/interactive/combobox/index.md): Einträge finden und auswählen.
+- [Kombinationsfeld (Combobox) – Build DNA](./elements/interactive/combobox/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Kombinationsfeld (Combobox) – Agentenreferenz](./elements/interactive/combobox/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Dialog](./elements/interactive/dialog/index.md): Entscheidungen einholen oder Informationen zeigen.
+- [Dialog – Build DNA](./elements/interactive/dialog/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Dialog – Agentenreferenz](./elements/interactive/dialog/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Karussell](./elements/interactive/carousel/index.md): Inhalte kontrolliert nacheinander anzeigen.
+- [Karussell – Build DNA](./elements/interactive/carousel/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Karussell – Agentenreferenz](./elements/interactive/carousel/llms.txt): Spezifische Anleitungen für KI-Agenten.
+- [Seitenmetadaten](./concerns/page-metadata/index.md): Seiten auffindbar machen und konsistent beschreiben.
+- [Seitenmetadaten – Build DNA](./concerns/page-metadata/build-dna.json): Verbindlicher Rekonstruktionsvertrag.
+- [Seitenmetadaten – Agentenreferenz](./concerns/page-metadata/llms.txt): Spezifische Anleitungen für KI-Agenten.
 
-## Cross-cutting concerns
+## Quellcode
 
-- [Page Metadata](./concerns/page-metadata/index.md): Keep browser, search, social, structured-data, and coding-agent representations consistent.
-- [Page Metadata Build DNA](./concerns/page-metadata/build-dna.json): Canonical metadata consistency and reconstruction contract.
-- [Page Metadata llms.txt](./concerns/page-metadata/llms.txt): Concern-specific agent discovery guidance.
-
-## Source
-
-- [GitHub repository](https://github.com/blame76/how-to-web): Source, research and architecture documentation.
-
-
+- [GitHub-Repository](https://github.com/blame76/how-to-web): Quellcode, Recherche und Architektur.

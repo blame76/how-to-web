@@ -1,4 +1,4 @@
-# Success Message — Bauanregung (Entwurf)
+# Erfolgsmeldung — Bauanregung (Entwurf)
 
 Ziel: Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.
 

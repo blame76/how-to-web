@@ -1,4 +1,4 @@
-# Drag & Drop Upload — Bauanregung (Entwurf)
+# Dateien per Ziehen hochladen — Bauanregung (Entwurf)
 
 Ziel: Lasse Dateien bequem auswählen, ohne ausschließlich Ziehen zu verlangen.
 

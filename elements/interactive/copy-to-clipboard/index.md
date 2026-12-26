@@ -1,4 +1,4 @@
-# Copy to Clipboard — Bauanregung (Entwurf)
+# In die Zwischenablage kopieren — Bauanregung (Entwurf)
 
 Ziel: Kopiere genau den erkennbaren Inhalt in die Zwischenablage.
 

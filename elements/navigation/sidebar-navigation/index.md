@@ -1,4 +1,4 @@
-# Sidebar Navigation — Bauanregung (Entwurf)
+# Seitennavigation in der Seitenleiste — Bauanregung (Entwurf)
 
 Ziel: Ordne mehrere verwandte Ziele in einer Seitenleiste an.
 

@@ -1,4 +1,4 @@
-# File Input — Bauanregung (Entwurf)
+# Dateiauswahl — Bauanregung (Entwurf)
 
 Ziel: Ermögliche die Auswahl einer Datei mit klaren Einschränkungen.
 

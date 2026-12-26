@@ -1,4 +1,4 @@
-# Placeholder — Bauanregung (Entwurf)
+# Platzhalter — Bauanregung (Entwurf)
 
 Ziel: Ersetze fehlendes Medium durch eine ehrliche Darstellung.
 

@@ -1,40 +1,43 @@
-# how-to-web Product Card
+# how-to-web – Produktkarte
 
-> Machine-readable reconstruction guidance for the how-to-web Product Card block.
+> Hilf Menschen, ein Produkt in einer Sammlung zu erkennen und zu vergleichen und zu entscheiden, ob sie seine Detailseite öffnen möchten.
 
-This path documents a framework-independent Product Card. Coding agents should use the Build DNA as the primary reconstruction contract. The examples demonstrate three documented variants and must not replace the generic contract.
+## Verbindlicher Vertrag
 
-## Primary
+Rekonstruiere den Baustein anhand dieser Build DNA, statt das Referenz-HTML zu kopieren. Passe Umsetzungsdetails an die Zieltechnik an. Frage nach fehlenden Produktentscheidungen, statt sie zu erfinden.
 
-- [Build DNA](./build-dna.json): Canonical machine-readable reconstruction contract. Read this first.
-- [Product Card reference](./index.md): Concise LLM-friendly explanation of anatomy, behavior, responsive rules, accessibility and constraints.
-- [Human reference](./): Interactive showcase and review guidance.
+Zweck, Einschränkungen, Verhalten und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.
 
-## Variants
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- [Premium Retail data](./examples/premium-retail.json): Image-led retail variant with multiple product views.
-- [Premium Retail example](./examples/premium-retail.html): Rendered Premium Retail reference.
-- [Technical Retail data](./examples/technical-retail.json): Specification-heavy comparison variant.
-- [Technical Retail example](./examples/technical-retail.html): Rendered Technical Retail reference.
-- [Compact data](./examples/compact.json): Dense listing variant with reduced secondary information.
-- [Compact example](./examples/compact.html): Rendered Compact reference.
+## Ressourcen
 
-## Agent request patterns
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Interaktive Referenz](./)
+- [Beispieldaten](./examples/premium-retail.json)
+- [Interaktives Beispiel](./examples/premium-retail.html)
+- [Beispieldaten](./examples/technical-retail.json)
+- [Interaktives Beispiel](./examples/technical-retail.html)
+- [Beispieldaten](./examples/compact.json)
+- [Interaktives Beispiel](./examples/compact.html)
+- [Quellrepository](https://github.com/blame76/how-to-web/tree/main/blocks/product-card)
 
-Supported entry points include:
+## Einstiegspunkte für KI
 
-- generic Product Card reconstruction,
-- Premium Retail,
-- Technical Retail,
-- Compact,
-- adaptation into an existing project.
+- Baue eine Produktkarte anhand des allgemeinen how-to-web-Vertrags.
+- Baue die dokumentierte bildorientierte Variante (Premium Retail).
+- Baue die dokumentierte Variante mit technischen Eigenschaften (Technical Retail).
+- Baue die dokumentierte kompakte Variante (Compact).
+- Passe den Produktkartenvertrag an vorhandene Technik und ein bestehendes Gestaltungssystem an.
 
-All entry points resolve to the same Build DNA. A named variant narrows the desired presentation but does not override Purpose, Constraints, Behavior, Responsive or Accessibility.
+## Abnahmekriterien
 
-## Source
-
-- [GitHub source](https://github.com/blame76/how-to-web/tree/main/blocks/product-card): Source files and research.
-
-## Agent instruction
-
-Reconstruct from Build DNA rather than copying HTML. Preserve purpose, constraints, behavior, stable geometry, responsive rules, accessibility and data honesty. Adapt framework and visual tokens to the target project. Ask for missing product requirements instead of inventing them.
+- Produktname, Preis, Hauptbild und Hauptaktion sind verständlich, ohne die Detailseite zu öffnen.
+- Wenn alternative Ansichten existieren, ist jede per Tastatur erreichbar; die aktive Ansicht ist programmatisch erkennbar.
+- Der Ansichtswechsel verändert weder die Kartenbreite noch das Seitenverhältnis der Medien.
+- Die Karte funktioniert ohne Überfahren mit der Maus.
+- Kein horizontaler Überlauf bei 320 CSS-Pixeln.
+- Inhalte bleiben bei 200 % Zoom nutzbar.
+- Responsive Bildvarianten sind verfügbar und intrinsische Abmessungen reservieren Platz im Layout.
+- Es werden keine unbelegten Produktbehauptungen erfunden.

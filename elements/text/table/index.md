@@ -1,4 +1,4 @@
-# Table — Bauanregung (Entwurf)
+# Tabelle — Bauanregung (Entwurf)
 
 Ziel: Stelle echte tabellarische Beziehungen verständlich dar.
 

@@ -1,4 +1,4 @@
-# Resizable Panel — Bauanregung (Entwurf)
+# Größenverstellbarer Bereich — Bauanregung (Entwurf)
 
 Ziel: Ermögliche Größenänderung zwischen zwei Arbeitsbereichen.
 

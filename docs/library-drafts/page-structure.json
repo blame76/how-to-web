@@ -1,8 +1,8 @@
 [
   {
     "id": "article",
-    "title": "Article",
-    "intent": "Mark independently meaningful content",
+    "title": "Artikel",
+    "intent": "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
     "purpose": "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
     "guidance": "Eine sichtbare Überschrift und echte Metadaten helfen Orientierung; nicht jede Layoutkarte ist ein article.",
     "decision": "Ist der Inhalt als eigenständige Einheit sinnvoll?",
@@ -12,8 +12,8 @@
   },
   {
     "id": "aside",
-    "title": "Aside",
-    "intent": "Mark tangential supporting content",
+    "title": "Ergänzender Inhalt",
+    "intent": "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
     "purpose": "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
     "guidance": "Nicht jede Seitenleiste ist semantisch aside. Benenne ergänzende Bereiche bei Bedarf.",
     "decision": "Kann der Hauptinhalt ohne die Ergänzung verstanden werden?",
@@ -23,8 +23,8 @@
   },
   {
     "id": "landmark-regions",
-    "title": "Landmark Regions",
-    "intent": "Make major page regions navigable",
+    "title": "Semantische Seitenbereiche",
+    "intent": "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
     "purpose": "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
     "guidance": "Nutze native Elemente; gleichartige Regionen bei Bedarf unterscheiden. Kein zweites main als Demo im Hauptinhalt.",
     "decision": "Welche Bereiche sind für Orientierung auf der echten Seite nötig?",
@@ -34,8 +34,8 @@
   },
   {
     "id": "main",
-    "title": "Main",
-    "intent": "Identify the primary document content",
+    "title": "Hauptinhalt",
+    "intent": "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
     "purpose": "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
     "guidance": "Wiederholte Kopf- und Fußnavigation gehören typischerweise außerhalb; nicht main für jeden Block verwenden.",
     "decision": "Was ist der zentrale Inhalt der konkreten Seite?",
@@ -45,8 +45,8 @@
   },
   {
     "id": "page-footer",
-    "title": "Page Footer",
-    "intent": "Provide the page-level closing area",
+    "title": "Seitenfuß",
+    "intent": "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
     "purpose": "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
     "guidance": "Ein seitenweiter Footer unterscheidet sich von einem Artikel-Footer; Inhalt nach Zweck gruppieren.",
     "decision": "Welche Informationen gehören zum Seitenabschluss?",
@@ -56,8 +56,8 @@
   },
   {
     "id": "page-header",
-    "title": "Page Header",
-    "intent": "Introduce identity and primary navigation",
+    "title": "Seitenkopf",
+    "intent": "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
     "purpose": "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
     "guidance": "Header und hero sind nicht synonym; der wiederkehrende Kopf darf Einstieg zum Hauptinhalt nicht behindern.",
     "decision": "Welche Aktionen und Identität sind auf allen Seiten nötig?",
@@ -67,8 +67,8 @@
   },
   {
     "id": "section",
-    "title": "Section",
-    "intent": "Group a thematic part of a page",
+    "title": "Abschnitt",
+    "intent": "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
     "purpose": "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
     "guidance": "Section ist keine beliebige Styling-Hülle; Überschrift beschreibt den thematischen Zweck.",
     "decision": "Ist ein eigener Abschnitt in der Dokumentstruktur nötig?",
@@ -78,8 +78,8 @@
   },
   {
     "id": "skip-link",
-    "title": "Skip Link",
-    "intent": "Bypass repeated navigation with keyboard",
+    "title": "Sprunglink",
+    "intent": "Ermögliche schnelleren Zugang zum Hauptinhalt.",
     "purpose": "Ermögliche schnelleren Zugang zum Hauptinhalt.",
     "guidance": "Link am Anfang der Fokusreihenfolge sichtbar bei Fokus; Ziel muss erreichbar sein und nicht hinter fixierter Navigation liegen.",
     "decision": "Welche wiederkehrende Gruppe soll übersprungen werden?",

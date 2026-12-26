@@ -1,4 +1,4 @@
-# Feature List — Bauanregung (Entwurf)
+# Eigenschaftenliste — Bauanregung (Entwurf)
 
 Ziel: Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.
 

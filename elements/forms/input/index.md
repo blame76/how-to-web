@@ -1,4 +1,4 @@
-# Input — Bauanregung (Entwurf)
+# Eingabefeld — Bauanregung (Entwurf)
 
 Ziel: Ermögliche eine kurze Eingabe mit passendem Feldtyp.
 

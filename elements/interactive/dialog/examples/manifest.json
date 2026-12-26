@@ -2,7 +2,7 @@
   "examples": [
     {
       "id": "information",
-      "label": "Information / Long Content",
+      "label": "Informationen / längere Inhalte",
       "file": "information.html"
     },
     {
@@ -12,7 +12,7 @@
     },
     {
       "id": "confirmation",
-      "label": "Destructive Confirmation",
+      "label": "Destruktive Bestätigung",
       "file": "confirmation.html"
     }
   ]

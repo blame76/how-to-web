@@ -1,4 +1,4 @@
-# Rating — Bauanregung (Entwurf)
+# Bewertung — Bauanregung (Entwurf)
 
 Ziel: Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.
 

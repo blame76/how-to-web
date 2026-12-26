@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Carousel – how-to-web</title>
+  <title>Karussell – how-to-web</title>
   <meta name="description" content="Interaktive Referenz für Carousels: Struktur, Navigation, Motion, Responsive-Verhalten und Accessibility.">
   <meta name="how-to-web:build-dna" content="./build-dna.json">
   <link rel="alternate" type="text/markdown" href="./index.md" title="Carousel – Markdown">
@@ -15,35 +15,35 @@
 <body>
 <main>
   <header class="site-intro">
-    <p class="eyebrow">how-to-web · organism</p>
-    <h1>Carousel</h1>
+    <p class="eyebrow">how-to-web · Organismus</p>
+    <h1>Karussell</h1>
     <p class="lead"><strong>Was muss zwischen „ein paar Slides“ und einem kontrollierbaren Carousel beschrieben werden?</strong></p>
     <p>Ein Carousel zeigt mehrere zusammengehörige Inhalte in einem begrenzten Raum. Genau deshalb muss es Navigation, Zustand, Fokus, Motion und versteckte Inhalte bewusst behandeln.</p>
   </header>
 
   <section aria-labelledby="showcase-title">
     <div class="section-heading">
-      <div><p class="eyebrow">01 · Erst sehen</p><h2 id="showcase-title">Showcase</h2></div>
+      <div><p class="eyebrow">01 · Erst sehen</p><h2 id="showcase-title">Beispiele</h2></div>
       <p>Die Beispiele sind eigenständige Implementierungen. Die Editorial Story besitzt zusätzlich eine separate Full-Bleed-Seite.</p>
     </div>
     <div class="stage">
       <div class="stage-toolbar" data-stage-toolbar aria-label="Carousel-Beispiele wechseln">
-        <button type="button" aria-pressed="true">Editorial / Visual Story</button>
+        <button type="button" aria-pressed="true">Redaktionelle Bildgeschichte</button>
       </div>
       <div class="stage-frame" data-stage-frame>
-        <iframe src="./examples/editorial-story.html" title="Editorial / Visual Story"></iframe>
+        <iframe src="./examples/editorial-story.html" title="Redaktionelle Bildgeschichte"></iframe>
       </div>
     </div>
-    <p><a class="fullscreen-link" href="./examples/editorial-story.html">Editorial / Visual Story im Vollbild öffnen ↗</a></p>
+    <p><a class="fullscreen-link" href="./examples/editorial-story.html">Redaktionelle Bildgeschichte im Vollbild öffnen ↗</a></p>
   </section>
 
   <section aria-labelledby="variants-title">
     <p class="eyebrow">02 · Varianten erkennen</p>
     <h2 id="variants-title">Drei unterschiedliche Carousel-Probleme</h2>
     <ul class="variant-list" data-variants>
-      <li><strong>Editorial / Visual Story</strong> – ein bildschirmfüllender Slide zurzeit.</li>
-      <li><strong>Content Rail</strong> – mehrere Cards sichtbar und horizontal durchsuchbar.</li>
-      <li><strong>Media Gallery</strong> – großes Medium mit direkter Auswahl über Thumbnails.</li>
+      <li><strong>Redaktionelle Bildgeschichte</strong> – ein bildschirmfüllender Slide zurzeit.</li>
+      <li><strong>Inhaltsleiste</strong> – mehrere Cards sichtbar und horizontal durchsuchbar.</li>
+      <li><strong>Mediengalerie</strong> – großes Medium mit direkter Auswahl über Thumbnails.</li>
     </ul>
   </section>
 
@@ -68,7 +68,7 @@
       <li><strong>Autoplay:</strong> ist kein Default. Falls vorhanden, braucht es eine explizite Stop/Start-Kontrolle und muss bei Fokus pausieren.</li>
       <li><strong>Zustand:</strong> Der aktuelle Slide bzw. Ausschnitt muss verständlich sein; Änderungen dürfen Screenreader nicht überraschend in neuen Kontext werfen.</li>
       <li><strong>Motion:</strong> Nicht notwendige Bewegung wird bei <code>prefers-reduced-motion: reduce</code> reduziert oder entfernt.</li>
-      <li><strong>Native Scroll:</strong> Ein Content Rail darf CSS Scroll Snap nutzen, solange Controls und Semantik unabhängig davon funktionieren.</li>
+      <li><strong>Native Scroll:</strong> Ein Inhaltsleiste darf CSS Scroll Snap nutzen, solange Controls und Semantik unabhängig davon funktionieren.</li>
       <li><strong>Alternativen:</strong> Wenn eine sichtbare Liste oder ein Grid verständlicher ist, braucht es möglicherweise gar kein Carousel.</li>
     </ul>
     <p><a href="./RESEARCH.md">Recherche, Quellen und Ableitungen öffnen</a></p>
@@ -81,15 +81,15 @@
       <div class="panel"><h3>Sequenz</h3><p>Ist die Reihenfolge bedeutungsvoll oder nur eine Sammlung gleichwertiger Inhalte?</p></div>
       <div class="panel"><h3>Sichtbarkeit</h3><p>Ein Slide, mehrere Cards oder ein Hauptmedium plus Picker?</p></div>
       <div class="panel"><h3>Navigation</h3><p>Prev/Next, direkter Picker, Swipe/Scroll – welche Wege sind wirklich nötig?</p></div>
-      <div class="panel"><h3>Motion</h3><p>Keine Bewegung, kurze Transition oder automatische Rotation? Autoplay braucht einen konkreten Grund.</p></div>
+      <div class="panel"><h3>Bewegung</h3><p>Keine Bewegung, kurze Transition oder automatische Rotation? Autoplay braucht einen konkreten Grund.</p></div>
       <div class="panel"><h3>Fokus</h3><p>Was passiert beim Wechsel? Controls behalten Fokus; Inhalte werden nur fokussiert, wenn der Task das ausdrücklich verlangt.</p></div>
-      <div class="panel"><h3>Responsive</h3><p>Bleibt die Sequenz gleich? Wie viele Inhalte sind sichtbar und wo liegen Safe Areas für Text?</p></div>
+      <div class="panel"><h3>Responsives Verhalten</h3><p>Bleibt die Sequenz gleich? Wie viele Inhalte sind sichtbar und wo liegen Safe Areas für Text?</p></div>
     </div>
   </section>
 
   <section aria-labelledby="review-title">
     <p class="eyebrow">06 · Selbst prüfen</p>
-    <h2 id="review-title">Review it yourself</h2>
+    <h2 id="review-title">Selbst prüfen</h2>
     <ul class="check-list">
       <li>Sind alle Funktionen mit Tastatur erreichbar und bleiben Prev/Next nach Aktivierung fokussiert?</li>
       <li>Funktioniert das Carousel vollständig ohne Hover und ohne Drag-only-Interaktion?</li>
@@ -109,16 +109,16 @@
     <div class="build-dna-panel">
       <div>
         <p class="eyebrow">how-to-web · Build DNA 0.1</p>
-        <h3>Portable Reconstruction Contract</h3>
+        <h3>Übertragbarer Rekonstruktionsvertrag</h3>
         <p>Ein Coding-Agent darf Technologie, Layout und visuelle Tokens ändern. Kontrolle, Semantik, Fokus, Zustandskommunikation und Motion-Vertrag müssen erhalten bleiben.</p>
       </div>
       <ul class="machine-links">
         <li><a href="./build-dna.json"><strong>Build DNA öffnen</strong> · JSON</a></li>
         <li><a href="./index.md">LLM-freundliche Referenz · Markdown</a></li>
-        <li><a href="./llms.txt">Agent Discovery · llms.txt</a></li>
-        <li><a href="./examples/editorial-story.json">Editorial / Visual Story · JSON</a></li>
-        <li><a href="./examples/content-rail.json">Content Rail · JSON</a></li>
-        <li><a href="./examples/media-gallery.json">Media Gallery · JSON</a></li>
+        <li><a href="./llms.txt">Agentenreferenz · llms.txt</a></li>
+        <li><a href="./examples/editorial-story.json">Redaktionelle Bildgeschichte · JSON</a></li>
+        <li><a href="./examples/content-rail.json">Inhaltsleiste · JSON</a></li>
+        <li><a href="./examples/media-gallery.json">Mediengalerie · JSON</a></li>
       </ul>
     </div>
 
@@ -131,15 +131,15 @@ https://blame76.github.io/how-to-web/elements/interactive/carousel/
 
 Nutze die Build DNA als Rekonstruktionsvertrag.
 Passe die Umsetzung an meinen Stack an.</code></pre></article>
-        <article class="prompt-card"><p class="eyebrow">Editorial</p><h4>Visual Story bauen</h4><pre><code>Baue mir die Variante „Editorial / Visual Story“ nach
+        <article class="prompt-card"><p class="eyebrow">Editorial</p><h4>Visual Story bauen</h4><pre><code>Baue mir die Variante „Redaktionelle Bildgeschichte“ nach
 https://blame76.github.io/how-to-web/elements/interactive/carousel/
 
 Nutze die Full-Bleed-Demo als visuelle Richtung,
 aber die Build DNA als normativen Vertrag.</code></pre></article>
-        <article class="prompt-card"><p class="eyebrow">Content Rail</p><h4>Card Rail bauen</h4><pre><code>Baue mir die Variante „Content Rail“ nach.
+        <article class="prompt-card"><p class="eyebrow">Inhaltsleiste</p><h4>Card Rail bauen</h4><pre><code>Baue mir die Variante „Inhaltsleiste“ nach.
 Mehrere Cards dürfen sichtbar sein.
 Bewahre Tastatur-, Scroll- und Fokusregeln.</code></pre></article>
-        <article class="prompt-card"><p class="eyebrow">Media Gallery</p><h4>Gallery bauen</h4><pre><code>Baue mir die Variante „Media Gallery“ nach.
+        <article class="prompt-card"><p class="eyebrow">Mediengalerie</p><h4>Gallery bauen</h4><pre><code>Baue mir die Variante „Mediengalerie“ nach.
 Großes Medium plus direkte Auswahl.
 Bewahre den aktiven Zustand und Accessibility.</code></pre></article>
         <article class="prompt-card"><p class="eyebrow">Projektbezogen</p><h4>In bestehendes Projekt übertragen</h4><pre><code>Übertrage das how-to-web Carousel in mein Projekt.

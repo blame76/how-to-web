@@ -1,4 +1,4 @@
-# Address — Bauanregung (Entwurf)
+# Kontaktangaben — Bauanregung (Entwurf)
 
 Ziel: Kennzeichne Kontaktinformationen zu einer Seite oder einem eigenständigen Artikel.
 

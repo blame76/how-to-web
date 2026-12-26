@@ -1,12 +1,12 @@
 {
   "format": "how-to-web-previews",
   "version": "0.1",
-  "description": "Illustrative examples and study drafts, not canonical Build DNA. Each entry distinguishes shown examples from planned variants.",
+  "description": "Anschauungsbeispiele und Studienentwürfe, keine verbindliche Build DNA. Die Einträge unterscheiden gezeigte Beispiele und geplante Varianten.",
   "entries": [
     {
       "id": "alert-banner",
-      "title": "Alert / Banner",
-      "intent": "Show an important notice",
+      "title": "Hinweisbanner",
+      "intent": "Wichtigen Hinweis anzeigen",
       "reference": "blocks/alert-banner/",
       "status": "illustrative-preview",
       "keywords": [
@@ -22,8 +22,8 @@
     },
     {
       "id": "article-teaser",
-      "title": "Article Teaser",
-      "intent": "Preview an article before opening it",
+      "title": "Artikelvorschau",
+      "intent": "Einen Artikel vor dem Öffnen vorstellen",
       "reference": "blocks/article-teaser/",
       "status": "illustrative-preview",
       "keywords": [
@@ -40,8 +40,8 @@
     },
     {
       "id": "card",
-      "title": "Card",
-      "intent": "Group related information into a card",
+      "title": "Informationskarte",
+      "intent": "Zusammengehörige Informationen als Karte gruppieren",
       "reference": "blocks/card/",
       "status": "illustrative-preview",
       "keywords": [
@@ -56,8 +56,8 @@
     },
     {
       "id": "cta-section",
-      "title": "CTA Section",
-      "intent": "Guide people to one next action",
+      "title": "Handlungsaufforderung (CTA)",
+      "intent": "Zur nächsten Handlung führen",
       "reference": "blocks/cta-section/",
       "status": "illustrative-preview",
       "keywords": [
@@ -75,8 +75,8 @@
     },
     {
       "id": "event-card",
-      "title": "Event Card",
-      "intent": "Summarize an event",
+      "title": "Veranstaltungskarte",
+      "intent": "Eine Veranstaltung zusammenfassen",
       "reference": "blocks/event-card/",
       "status": "illustrative-preview",
       "keywords": [
@@ -92,8 +92,8 @@
     },
     {
       "id": "feature-card",
-      "title": "Feature Card",
-      "intent": "Explain one product benefit",
+      "title": "Nutzenkarte",
+      "intent": "Einen Produktnutzen erklären",
       "reference": "blocks/feature-card/",
       "status": "illustrative-preview",
       "keywords": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "hero",
-      "title": "Hero",
-      "intent": "Introduce a page with one clear message",
+      "title": "Seiteneinstieg (Hero)",
+      "intent": "Eine Seite mit einer klaren Botschaft einleiten",
       "reference": "blocks/hero/",
       "status": "illustrative-preview",
       "keywords": [
@@ -126,8 +126,8 @@
     },
     {
       "id": "logo-wall",
-      "title": "Logo Wall",
-      "intent": "Group related brands or partners",
+      "title": "Logowand",
+      "intent": "Zusammengehörige Marken oder Partner gruppieren",
       "reference": "blocks/logo-wall/",
       "status": "illustrative-preview",
       "keywords": [
@@ -144,8 +144,8 @@
     },
     {
       "id": "pricing-card",
-      "title": "Pricing Card",
-      "intent": "Show a plan and billing context",
+      "title": "Preiskarte",
+      "intent": "Tarif und Abrechnungsbedingungen zeigen",
       "reference": "blocks/pricing-card/",
       "status": "illustrative-preview",
       "keywords": [
@@ -162,8 +162,8 @@
     },
     {
       "id": "profile-card",
-      "title": "Profile Card",
-      "intent": "Introduce a person or role",
+      "title": "Profilkarte",
+      "intent": "Eine Person oder Rolle vorstellen",
       "reference": "blocks/profile-card/",
       "status": "illustrative-preview",
       "keywords": [
@@ -180,8 +180,8 @@
     },
     {
       "id": "quote-testimonial",
-      "title": "Quote / Testimonial",
-      "intent": "Present a quote with attribution",
+      "title": "Zitat / Kundenstimme",
+      "intent": "Ein Zitat mit Quellenzuordnung zeigen",
       "reference": "blocks/quote-testimonial/",
       "status": "illustrative-preview",
       "keywords": [
@@ -196,8 +196,8 @@
     },
     {
       "id": "lightbox",
-      "title": "Lightbox",
-      "intent": "Inspect a larger media detail",
+      "title": "Medienvergrößerung (Lightbox)",
+      "intent": "Ein Medium vergrößert betrachten",
       "reference": "elements/interactive/lightbox/",
       "status": "illustrative-preview",
       "keywords": [
@@ -217,8 +217,8 @@
     },
     {
       "id": "modal",
-      "title": "Modal",
-      "intent": "Interrupt a task with a focused decision",
+      "title": "Modales Fenster",
+      "intent": "Eine Aufgabe für eine gezielte Entscheidung unterbrechen",
       "reference": "elements/interactive/modal/",
       "status": "illustrative-preview",
       "keywords": [
@@ -237,8 +237,8 @@
     },
     {
       "id": "drawer-off-canvas",
-      "title": "Drawer / Off-Canvas",
-      "intent": "Reveal navigation in a side panel",
+      "title": "Aufklappbare Seitenleiste",
+      "intent": "Navigation in einer Seitenleiste öffnen",
       "reference": "elements/navigation/drawer-off-canvas/",
       "status": "illustrative-preview",
       "keywords": [
@@ -258,13 +258,13 @@
     },
     {
       "id": "badge",
-      "title": "Badge",
-      "intent": "Label an item with a short status",
+      "title": "Statuskennzeichen",
+      "intent": "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
       "reference": "blocks/badge/",
       "status": "illustrative-preview",
       "keywords": [
         "badge",
-        "Badge",
+        "Statuskennzeichen",
         "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
         "Content blocks",
         "Inhalte und Karten"
@@ -279,13 +279,13 @@
     },
     {
       "id": "feature-list",
-      "title": "Feature List",
-      "intent": "Compare useful capabilities",
+      "title": "Eigenschaftenliste",
+      "intent": "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
       "reference": "blocks/feature-list/",
       "status": "illustrative-preview",
       "keywords": [
         "feature list",
-        "Feature List",
+        "Eigenschaftenliste",
         "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
         "Content blocks",
         "Inhalte und Karten"
@@ -300,13 +300,13 @@
     },
     {
       "id": "feed-item",
-      "title": "Feed Item",
-      "intent": "Summarize an update",
+      "title": "Feed-Beitrag",
+      "intent": "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
       "reference": "blocks/feed-item/",
       "status": "illustrative-preview",
       "keywords": [
         "feed item",
-        "Feed Item",
+        "Feed-Beitrag",
         "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
         "Content blocks",
         "Inhalte und Karten"
@@ -321,13 +321,13 @@
     },
     {
       "id": "info-box",
-      "title": "Info Box",
-      "intent": "Explain a contextual detail",
+      "title": "Infokasten",
+      "intent": "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
       "reference": "blocks/info-box/",
       "status": "illustrative-preview",
       "keywords": [
         "info box",
-        "Info Box",
+        "Infokasten",
         "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
         "Content blocks",
         "Inhalte und Karten"
@@ -342,13 +342,13 @@
     },
     {
       "id": "ribbon-stoerer",
-      "title": "Ribbon / Störer",
-      "intent": "Highlight a temporary message",
+      "title": "Störer",
+      "intent": "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
       "reference": "blocks/ribbon-stoerer/",
       "status": "illustrative-preview",
       "keywords": [
         "ribbon stoerer",
-        "Ribbon / Störer",
+        "Störer",
         "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
         "Content blocks",
         "Inhalte und Karten"
@@ -363,13 +363,13 @@
     },
     {
       "id": "search-result-item",
-      "title": "Search Result Item",
-      "intent": "Help people choose a search result",
+      "title": "Suchtreffer",
+      "intent": "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
       "reference": "blocks/search-result-item/",
       "status": "illustrative-preview",
       "keywords": [
         "search result item",
-        "Search Result Item",
+        "Suchtreffer",
         "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
         "Content blocks",
         "Inhalte und Karten"
@@ -384,13 +384,13 @@
     },
     {
       "id": "stat-kpi",
-      "title": "Stat / KPI",
-      "intent": "Explain a measured value",
+      "title": "Kennzahl (KPI)",
+      "intent": "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
       "reference": "blocks/stat-kpi/",
       "status": "illustrative-preview",
       "keywords": [
         "stat kpi",
-        "Stat / KPI",
+        "Kennzahl (KPI)",
         "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
         "Content blocks",
         "Inhalte und Karten"
@@ -405,13 +405,13 @@
     },
     {
       "id": "tag-chip",
-      "title": "Tag / Chip",
-      "intent": "Classify content with tags",
+      "title": "Schlagwort",
+      "intent": "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
       "reference": "blocks/tag-chip/",
       "status": "illustrative-preview",
       "keywords": [
         "tag chip",
-        "Tag / Chip",
+        "Schlagwort",
         "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
         "Content blocks",
         "Inhalte und Karten"
@@ -426,13 +426,13 @@
     },
     {
       "id": "timeline-item",
-      "title": "Timeline Item",
-      "intent": "Explain an event in time",
+      "title": "Chronikeintrag",
+      "intent": "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
       "reference": "blocks/timeline-item/",
       "status": "illustrative-preview",
       "keywords": [
         "timeline item",
-        "Timeline Item",
+        "Chronikeintrag",
         "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
         "Content blocks",
         "Inhalte und Karten"
@@ -447,13 +447,13 @@
     },
     {
       "id": "empty-state",
-      "title": "Empty State",
-      "intent": "Help people recover from no results",
+      "title": "Leerer Zustand",
+      "intent": "Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.",
       "reference": "elements/feedback-states/empty-state/",
       "status": "illustrative-preview",
       "keywords": [
         "empty state",
-        "Empty State",
+        "Leerer Zustand",
         "Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -470,13 +470,13 @@
     },
     {
       "id": "error-summary",
-      "title": "Error Summary",
-      "intent": "Show all form errors in one place",
+      "title": "Fehlerübersicht",
+      "intent": "Fasse Fehler zusammen und ermögliche gezielte Korrektur.",
       "reference": "elements/feedback-states/error-summary/",
       "status": "illustrative-preview",
       "keywords": [
         "error summary",
-        "Error Summary",
+        "Fehlerübersicht",
         "Fasse Fehler zusammen und ermögliche gezielte Korrektur.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -493,13 +493,13 @@
     },
     {
       "id": "inline-validation",
-      "title": "Inline Validation",
-      "intent": "Explain an input error beside the field",
+      "title": "Prüfung am Eingabefeld",
+      "intent": "Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.",
       "reference": "elements/feedback-states/inline-validation/",
       "status": "illustrative-preview",
       "keywords": [
         "inline validation",
-        "Inline Validation",
+        "Prüfung am Eingabefeld",
         "Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -516,13 +516,13 @@
     },
     {
       "id": "loading-spinner",
-      "title": "Loading Spinner",
-      "intent": "Indicate that work is in progress",
+      "title": "Ladeanzeige",
+      "intent": "Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.",
       "reference": "elements/feedback-states/loading-spinner/",
       "status": "illustrative-preview",
       "keywords": [
         "loading spinner",
-        "Loading Spinner",
+        "Ladeanzeige",
         "Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -539,13 +539,13 @@
     },
     {
       "id": "notification",
-      "title": "Notification",
-      "intent": "Present a persistent notification",
+      "title": "Benachrichtigung",
+      "intent": "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
       "reference": "elements/feedback-states/notification/",
       "status": "illustrative-preview",
       "keywords": [
         "notification",
-        "Notification",
+        "Benachrichtigung",
         "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -562,13 +562,13 @@
     },
     {
       "id": "progress-bar",
-      "title": "Progress Bar",
-      "intent": "Show measurable completion",
+      "title": "Fortschrittsbalken",
+      "intent": "Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.",
       "reference": "elements/feedback-states/progress-bar/",
       "status": "illustrative-preview",
       "keywords": [
         "progress bar",
-        "Progress Bar",
+        "Fortschrittsbalken",
         "Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -585,13 +585,13 @@
     },
     {
       "id": "skeleton",
-      "title": "Skeleton",
-      "intent": "Preview the space of loading content",
+      "title": "Ladeplatzhalter",
+      "intent": "Reserviere beim Laden Platz für die spätere Darstellung.",
       "reference": "elements/feedback-states/skeleton/",
       "status": "illustrative-preview",
       "keywords": [
         "skeleton",
-        "Skeleton",
+        "Ladeplatzhalter",
         "Reserviere beim Laden Platz für die spätere Darstellung.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -608,13 +608,13 @@
     },
     {
       "id": "success-message",
-      "title": "Success Message",
-      "intent": "Communicate a confirmed result",
+      "title": "Erfolgsmeldung",
+      "intent": "Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.",
       "reference": "elements/feedback-states/success-message/",
       "status": "illustrative-preview",
       "keywords": [
         "success message",
-        "Success Message",
+        "Erfolgsmeldung",
         "Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -631,13 +631,13 @@
     },
     {
       "id": "toast",
-      "title": "Toast",
-      "intent": "Give brief non-blocking feedback",
+      "title": "Kurzmeldung (Toast)",
+      "intent": "Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.",
       "reference": "elements/feedback-states/toast/",
       "status": "illustrative-preview",
       "keywords": [
         "toast",
-        "Toast",
+        "Kurzmeldung (Toast)",
         "Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.",
         "Feedback and states",
         "Rückmeldung und Zustände"
@@ -654,13 +654,13 @@
     },
     {
       "id": "checkbox",
-      "title": "Checkbox",
-      "intent": "Let people independently select options",
+      "title": "Kontrollkästchen",
+      "intent": "Erlaube eine oder mehrere unabhängig auswählbare Optionen.",
       "reference": "elements/forms/checkbox/",
       "status": "illustrative-preview",
       "keywords": [
         "checkbox",
-        "Checkbox",
+        "Kontrollkästchen",
         "Erlaube eine oder mehrere unabhängig auswählbare Optionen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -677,13 +677,13 @@
     },
     {
       "id": "datepicker",
-      "title": "Date Picker",
-      "intent": "Choose a calendar date",
+      "title": "Datumsauswahl",
+      "intent": "Ermögliche eine Datumsangabe als Datum statt frei formatiertem Text.",
       "reference": "elements/forms/datepicker/",
       "status": "illustrative-preview",
       "keywords": [
         "datepicker",
-        "Date Picker",
+        "Datumsauswahl",
         "Ermögliche eine Datumsangabe als Datum statt frei formatiertem Text.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -700,13 +700,13 @@
     },
     {
       "id": "drag-drop-upload",
-      "title": "Drag & Drop Upload",
-      "intent": "Offer a drop zone with accessible fallback",
+      "title": "Dateien per Ziehen hochladen",
+      "intent": "Lasse Dateien bequem auswählen, ohne ausschließlich Ziehen zu verlangen.",
       "reference": "elements/forms/drag-drop-upload/",
       "status": "illustrative-preview",
       "keywords": [
         "drag drop upload",
-        "Drag & Drop Upload",
+        "Dateien per Ziehen hochladen",
         "Lasse Dateien bequem auswählen, ohne ausschließlich Ziehen zu verlangen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -723,13 +723,13 @@
     },
     {
       "id": "error-message",
-      "title": "Error Message",
-      "intent": "Make a field error understandable",
+      "title": "Fehlermeldung",
+      "intent": "Beschreibe den konkreten Fehler und eine Korrekturmöglichkeit.",
       "reference": "elements/forms/error-message/",
       "status": "illustrative-preview",
       "keywords": [
         "error message",
-        "Error Message",
+        "Fehlermeldung",
         "Beschreibe den konkreten Fehler und eine Korrekturmöglichkeit.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -746,13 +746,13 @@
     },
     {
       "id": "fieldset-legend",
-      "title": "Fieldset & Legend",
-      "intent": "Group related form choices",
+      "title": "Feldgruppe und Gruppenbeschriftung",
+      "intent": "Verbinde zusammengehörige Felder mit einer verständlichen Gruppenfrage.",
       "reference": "elements/forms/fieldset-legend/",
       "status": "illustrative-preview",
       "keywords": [
         "fieldset legend",
-        "Fieldset & Legend",
+        "Feldgruppe und Gruppenbeschriftung",
         "Verbinde zusammengehörige Felder mit einer verständlichen Gruppenfrage.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -769,13 +769,13 @@
     },
     {
       "id": "file-input",
-      "title": "File Input",
-      "intent": "Select local files safely",
+      "title": "Dateiauswahl",
+      "intent": "Ermögliche die Auswahl einer Datei mit klaren Einschränkungen.",
       "reference": "elements/forms/file-input/",
       "status": "illustrative-preview",
       "keywords": [
         "file input",
-        "File Input",
+        "Dateiauswahl",
         "Ermögliche die Auswahl einer Datei mit klaren Einschränkungen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -792,13 +792,13 @@
     },
     {
       "id": "form-actions",
-      "title": "Form Actions",
-      "intent": "Provide clear save and cancel actions",
+      "title": "Formularaktionen",
+      "intent": "Trenne die eigentliche Aktion von ungefährlichen Alternativen.",
       "reference": "elements/forms/form-actions/",
       "status": "illustrative-preview",
       "keywords": [
         "form actions",
-        "Form Actions",
+        "Formularaktionen",
         "Trenne die eigentliche Aktion von ungefährlichen Alternativen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -815,13 +815,13 @@
     },
     {
       "id": "form",
-      "title": "Form",
-      "intent": "Collect related information for a task",
+      "title": "Formular",
+      "intent": "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
       "reference": "elements/forms/form/",
       "status": "illustrative-preview",
       "keywords": [
         "form",
-        "Form",
+        "Formular",
         "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -838,13 +838,13 @@
     },
     {
       "id": "help-text",
-      "title": "Help Text",
-      "intent": "Provide instructions before an error occurs",
+      "title": "Hilfetext",
+      "intent": "Erkläre Format, Umfang oder Konsequenz einer Eingabe vorab.",
       "reference": "elements/forms/help-text/",
       "status": "illustrative-preview",
       "keywords": [
         "help text",
-        "Help Text",
+        "Hilfetext",
         "Erkläre Format, Umfang oder Konsequenz einer Eingabe vorab.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -861,13 +861,13 @@
     },
     {
       "id": "input-group",
-      "title": "Input Group",
-      "intent": "Show an input with an adjacent unit",
+      "title": "Eingabegruppe",
+      "intent": "Kombiniere Eingabe und ergänzende Einheit oder Aktion.",
       "reference": "elements/forms/input-group/",
       "status": "illustrative-preview",
       "keywords": [
         "input group",
-        "Input Group",
+        "Eingabegruppe",
         "Kombiniere Eingabe und ergänzende Einheit oder Aktion.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -884,13 +884,13 @@
     },
     {
       "id": "input",
-      "title": "Input",
-      "intent": "Enter a short text value",
+      "title": "Eingabefeld",
+      "intent": "Ermögliche eine kurze Eingabe mit passendem Feldtyp.",
       "reference": "elements/forms/input/",
       "status": "illustrative-preview",
       "keywords": [
         "input",
-        "Input",
+        "Eingabefeld",
         "Ermögliche eine kurze Eingabe mit passendem Feldtyp.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -907,13 +907,13 @@
     },
     {
       "id": "label",
-      "title": "Label",
-      "intent": "Give a control a persistent name",
+      "title": "Feldbeschriftung",
+      "intent": "Benenne ein Eingabefeld so, dass sein Zweck ohne Kontextverlust verständlich ist.",
       "reference": "elements/forms/label/",
       "status": "illustrative-preview",
       "keywords": [
         "label",
-        "Label",
+        "Feldbeschriftung",
         "Benenne ein Eingabefeld so, dass sein Zweck ohne Kontextverlust verständlich ist.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -930,13 +930,13 @@
     },
     {
       "id": "multi-select",
-      "title": "Multi-select",
-      "intent": "Select several items from a set",
+      "title": "Mehrfachauswahl",
+      "intent": "Erlaube mehrere Auswahlen, ohne die vorhandene Auswahl unklar zu machen.",
       "reference": "elements/forms/multi-select/",
       "status": "illustrative-preview",
       "keywords": [
         "multi select",
-        "Multi-select",
+        "Mehrfachauswahl",
         "Erlaube mehrere Auswahlen, ohne die vorhandene Auswahl unklar zu machen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -953,13 +953,13 @@
     },
     {
       "id": "otp-input",
-      "title": "One-time Code Input",
-      "intent": "Enter a one-time verification code",
+      "title": "Einmalcode-Eingabe",
+      "intent": "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
       "reference": "elements/forms/otp-input/",
       "status": "illustrative-preview",
       "keywords": [
         "otp input",
-        "One-time Code Input",
+        "Einmalcode-Eingabe",
         "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -976,13 +976,13 @@
     },
     {
       "id": "radio",
-      "title": "Radio Button",
-      "intent": "Choose exactly one option",
+      "title": "Einzelauswahl (Radiobutton)",
+      "intent": "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
       "reference": "elements/forms/radio/",
       "status": "illustrative-preview",
       "keywords": [
         "radio",
-        "Radio Button",
+        "Einzelauswahl (Radiobutton)",
         "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -999,13 +999,13 @@
     },
     {
       "id": "range-slider",
-      "title": "Range Slider",
-      "intent": "Adjust a value within a range",
+      "title": "Schieberegler",
+      "intent": "Ermögliche eine kontinuierliche oder gestufte Auswahl in einem Zahlenbereich.",
       "reference": "elements/forms/range-slider/",
       "status": "illustrative-preview",
       "keywords": [
         "range slider",
-        "Range Slider",
+        "Schieberegler",
         "Ermögliche eine kontinuierliche oder gestufte Auswahl in einem Zahlenbereich.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -1022,13 +1022,13 @@
     },
     {
       "id": "required-indicator",
-      "title": "Required Indicator",
-      "intent": "Explain mandatory fields",
+      "title": "Pflichtfeldkennzeichnung",
+      "intent": "Kennzeichne Pflichtangaben vor der Eingabe sichtbar und programmatisch.",
       "reference": "elements/forms/required-indicator/",
       "status": "illustrative-preview",
       "keywords": [
         "required indicator",
-        "Required Indicator",
+        "Pflichtfeldkennzeichnung",
         "Kennzeichne Pflichtangaben vor der Eingabe sichtbar und programmatisch.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -1045,13 +1045,13 @@
     },
     {
       "id": "select",
-      "title": "Select",
-      "intent": "Choose one option from a list",
+      "title": "Auswahlliste",
+      "intent": "Biete eine nachvollziehbare Liste bekannter Optionen.",
       "reference": "elements/forms/select/",
       "status": "illustrative-preview",
       "keywords": [
         "select",
-        "Select",
+        "Auswahlliste",
         "Biete eine nachvollziehbare Liste bekannter Optionen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -1068,13 +1068,13 @@
     },
     {
       "id": "switch-toggle",
-      "title": "Switch / Toggle",
-      "intent": "Turn a setting on or off",
+      "title": "Ein-/Ausschalter",
+      "intent": "Zeige eine binäre Einstellung mit stabilem Namen.",
       "reference": "elements/forms/switch-toggle/",
       "status": "illustrative-preview",
       "keywords": [
         "switch toggle",
-        "Switch / Toggle",
+        "Ein-/Ausschalter",
         "Zeige eine binäre Einstellung mit stabilem Namen.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -1091,13 +1091,13 @@
     },
     {
       "id": "textarea",
-      "title": "Textarea",
-      "intent": "Enter multi-line text",
+      "title": "Mehrzeiliges Textfeld",
+      "intent": "Biete ausreichend Platz für längere freie Eingaben.",
       "reference": "elements/forms/textarea/",
       "status": "illustrative-preview",
       "keywords": [
         "textarea",
-        "Textarea",
+        "Mehrzeiliges Textfeld",
         "Biete ausreichend Platz für längere freie Eingaben.",
         "Forms and inputs",
         "Formulare und Eingaben"
@@ -1115,7 +1115,7 @@
     {
       "id": "audio",
       "title": "Audio",
-      "intent": "Offer playable audio with alternatives",
+      "intent": "Stelle Audio mit erreichbaren Bedienelementen und Textalternative bereit.",
       "reference": "elements/images-icons-media/audio/",
       "status": "illustrative-preview",
       "keywords": [
@@ -1137,13 +1137,13 @@
     },
     {
       "id": "avatar",
-      "title": "Avatar",
-      "intent": "Represent a person or identity",
+      "title": "Profilbild (Avatar)",
+      "intent": "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
       "reference": "elements/images-icons-media/avatar/",
       "status": "illustrative-preview",
       "keywords": [
         "avatar",
-        "Avatar",
+        "Profilbild (Avatar)",
         "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
         "Images and media",
         "Bilder und Medien"
@@ -1160,13 +1160,13 @@
     },
     {
       "id": "embed",
-      "title": "Embed",
-      "intent": "Include external content with clear boundaries",
+      "title": "Eingebetteter Inhalt",
+      "intent": "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
       "reference": "elements/images-icons-media/embed/",
       "status": "illustrative-preview",
       "keywords": [
         "embed",
-        "Embed",
+        "Eingebetteter Inhalt",
         "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
         "Images and media",
         "Bilder und Medien"
@@ -1183,13 +1183,13 @@
     },
     {
       "id": "figure-figcaption",
-      "title": "Figure & Figcaption",
-      "intent": "Give an illustration its own caption",
+      "title": "Abbildung und Bildunterschrift",
+      "intent": "Verbinde eine Abbildung mit erklärender Bildunterschrift.",
       "reference": "elements/images-icons-media/figure-figcaption/",
       "status": "illustrative-preview",
       "keywords": [
         "figure figcaption",
-        "Figure & Figcaption",
+        "Abbildung und Bildunterschrift",
         "Verbinde eine Abbildung mit erklärender Bildunterschrift.",
         "Images and media",
         "Bilder und Medien"
@@ -1206,13 +1206,13 @@
     },
     {
       "id": "gallery",
-      "title": "Gallery",
-      "intent": "Present multiple images for inspection",
+      "title": "Galerie",
+      "intent": "Stelle mehrere Medien übersichtlich dar, ohne einen Karussellzwang.",
       "reference": "elements/images-icons-media/gallery/",
       "status": "illustrative-preview",
       "keywords": [
         "gallery",
-        "Gallery",
+        "Galerie",
         "Stelle mehrere Medien übersichtlich dar, ohne einen Karussellzwang.",
         "Images and media",
         "Bilder und Medien"
@@ -1229,13 +1229,13 @@
     },
     {
       "id": "icon",
-      "title": "Icon",
-      "intent": "Use symbols to reinforce meaning",
+      "title": "Symbol (Icon)",
+      "intent": "Ergänze Information mit einem klaren Symbol.",
       "reference": "elements/images-icons-media/icon/",
       "status": "illustrative-preview",
       "keywords": [
         "icon",
-        "Icon",
+        "Symbol (Icon)",
         "Ergänze Information mit einem klaren Symbol.",
         "Images and media",
         "Bilder und Medien"
@@ -1253,7 +1253,7 @@
     {
       "id": "illustration",
       "title": "Illustration",
-      "intent": "Explain a concept visually",
+      "intent": "Veranschauliche einen Zusammenhang, statt nur Atmosphäre zu erzeugen.",
       "reference": "elements/images-icons-media/illustration/",
       "status": "illustrative-preview",
       "keywords": [
@@ -1275,13 +1275,13 @@
     },
     {
       "id": "image",
-      "title": "Image",
-      "intent": "Display a meaningful image",
+      "title": "Bild",
+      "intent": "Zeige ein Bild mit angemessenem Alternativtext und stabiler Geometrie.",
       "reference": "elements/images-icons-media/image/",
       "status": "illustrative-preview",
       "keywords": [
         "image",
-        "Image",
+        "Bild",
         "Zeige ein Bild mit angemessenem Alternativtext und stabiler Geometrie.",
         "Images and media",
         "Bilder und Medien"
@@ -1299,7 +1299,7 @@
     {
       "id": "logo",
       "title": "Logo",
-      "intent": "Identify the site or organization",
+      "intent": "Zeige eine nachvollziehbare Identität, ohne Navigationszweck zu verschleiern.",
       "reference": "elements/images-icons-media/logo/",
       "status": "illustrative-preview",
       "keywords": [
@@ -1321,13 +1321,13 @@
     },
     {
       "id": "map",
-      "title": "Map",
-      "intent": "Explain a location with an accessible alternative",
+      "title": "Karte",
+      "intent": "Zeige räumliche Orientierung und eine nutzbare textliche Alternative.",
       "reference": "elements/images-icons-media/map/",
       "status": "illustrative-preview",
       "keywords": [
         "map",
-        "Map",
+        "Karte",
         "Zeige räumliche Orientierung und eine nutzbare textliche Alternative.",
         "Images and media",
         "Bilder und Medien"
@@ -1344,13 +1344,13 @@
     },
     {
       "id": "placeholder",
-      "title": "Placeholder",
-      "intent": "Keep a layout stable when content is missing",
+      "title": "Platzhalter",
+      "intent": "Ersetze fehlendes Medium durch eine ehrliche Darstellung.",
       "reference": "elements/images-icons-media/placeholder/",
       "status": "illustrative-preview",
       "keywords": [
         "placeholder",
-        "Placeholder",
+        "Platzhalter",
         "Ersetze fehlendes Medium durch eine ehrliche Darstellung.",
         "Images and media",
         "Bilder und Medien"
@@ -1367,13 +1367,13 @@
     },
     {
       "id": "responsive-image",
-      "title": "Responsive Image",
-      "intent": "Deliver an appropriately sized image",
+      "title": "Responsives Bild",
+      "intent": "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
       "reference": "elements/images-icons-media/responsive-image/",
       "status": "illustrative-preview",
       "keywords": [
         "responsive image",
-        "Responsive Image",
+        "Responsives Bild",
         "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
         "Images and media",
         "Bilder und Medien"
@@ -1391,7 +1391,7 @@
     {
       "id": "video",
       "title": "Video",
-      "intent": "Present video with accessible controls and alternatives",
+      "intent": "Vermittle Videoinhalte, ohne Wiedergabe zu erzwingen.",
       "reference": "elements/images-icons-media/video/",
       "status": "illustrative-preview",
       "keywords": [
@@ -1413,13 +1413,13 @@
     },
     {
       "id": "accordion",
-      "title": "Accordion",
-      "intent": "Expand related content sections",
+      "title": "Aufklappgruppe (Akkordeon)",
+      "intent": "Reduziere sichtbaren Umfang, ohne wichtige Inhalte unauffindbar zu machen.",
       "reference": "elements/interactive/accordion/",
       "status": "illustrative-preview",
       "keywords": [
         "accordion",
-        "Accordion",
+        "Aufklappgruppe (Akkordeon)",
         "Reduziere sichtbaren Umfang, ohne wichtige Inhalte unauffindbar zu machen.",
         "Interactive controls",
         "Interaktionen"
@@ -1436,13 +1436,13 @@
     },
     {
       "id": "command-palette",
-      "title": "Command Palette",
-      "intent": "Find commands by name",
+      "title": "Befehlssuche",
+      "intent": "Lasse Aktionen gezielt suchen, statt alle Menüs durchlaufen zu müssen.",
       "reference": "elements/interactive/command-palette/",
       "status": "illustrative-preview",
       "keywords": [
         "command palette",
-        "Command Palette",
+        "Befehlssuche",
         "Lasse Aktionen gezielt suchen, statt alle Menüs durchlaufen zu müssen.",
         "Interactive controls",
         "Interaktionen"
@@ -1459,13 +1459,13 @@
     },
     {
       "id": "confirm-dialog",
-      "title": "Confirmation Dialog",
-      "intent": "Ask before an important consequence",
+      "title": "Bestätigungsdialog",
+      "intent": "Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.",
       "reference": "elements/interactive/confirm-dialog/",
       "status": "illustrative-preview",
       "keywords": [
         "confirm dialog",
-        "Confirmation Dialog",
+        "Bestätigungsdialog",
         "Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.",
         "Interactive controls",
         "Interaktionen"
@@ -1482,13 +1482,13 @@
     },
     {
       "id": "context-menu",
-      "title": "Context Menu",
-      "intent": "Expose actions related to an item",
+      "title": "Kontextmenü",
+      "intent": "Zeige ortsbezogene Aktionen zu einem Objekt.",
       "reference": "elements/interactive/context-menu/",
       "status": "illustrative-preview",
       "keywords": [
         "context menu",
-        "Context Menu",
+        "Kontextmenü",
         "Zeige ortsbezogene Aktionen zu einem Objekt.",
         "Interactive controls",
         "Interaktionen"
@@ -1505,13 +1505,13 @@
     },
     {
       "id": "copy-to-clipboard",
-      "title": "Copy to Clipboard",
-      "intent": "Copy useful text explicitly",
+      "title": "In die Zwischenablage kopieren",
+      "intent": "Kopiere genau den erkennbaren Inhalt in die Zwischenablage.",
       "reference": "elements/interactive/copy-to-clipboard/",
       "status": "illustrative-preview",
       "keywords": [
         "copy to clipboard",
-        "Copy to Clipboard",
+        "In die Zwischenablage kopieren",
         "Kopiere genau den erkennbaren Inhalt in die Zwischenablage.",
         "Interactive controls",
         "Interaktionen"
@@ -1528,13 +1528,13 @@
     },
     {
       "id": "disclosure",
-      "title": "Disclosure",
-      "intent": "Reveal optional information",
+      "title": "Aufklappbarer Inhalt",
+      "intent": "Zeige ergänzenden Inhalt mit einem verständlichen Umschalter.",
       "reference": "elements/interactive/disclosure/",
       "status": "illustrative-preview",
       "keywords": [
         "disclosure",
-        "Disclosure",
+        "Aufklappbarer Inhalt",
         "Zeige ergänzenden Inhalt mit einem verständlichen Umschalter.",
         "Interactive controls",
         "Interaktionen"
@@ -1551,13 +1551,13 @@
     },
     {
       "id": "drag-and-drop",
-      "title": "Drag & Drop",
-      "intent": "Reorder or move items with alternatives",
+      "title": "Ziehen und Ablegen",
+      "intent": "Ermögliche eine Änderung der Reihenfolge oder Zuordnung.",
       "reference": "elements/interactive/drag-and-drop/",
       "status": "illustrative-preview",
       "keywords": [
         "drag and drop",
-        "Drag & Drop",
+        "Ziehen und Ablegen",
         "Ermögliche eine Änderung der Reihenfolge oder Zuordnung.",
         "Interactive controls",
         "Interaktionen"
@@ -1574,13 +1574,13 @@
     },
     {
       "id": "dropdown",
-      "title": "Dropdown",
-      "intent": "Reveal a list of choices",
+      "title": "Aufklappbare Auswahl",
+      "intent": "Blende eine begrenzte Auswahl ein, wenn sie benötigt wird.",
       "reference": "elements/interactive/dropdown/",
       "status": "illustrative-preview",
       "keywords": [
         "dropdown",
-        "Dropdown",
+        "Aufklappbare Auswahl",
         "Blende eine begrenzte Auswahl ein, wenn sie benötigt wird.",
         "Interactive controls",
         "Interaktionen"
@@ -1597,13 +1597,13 @@
     },
     {
       "id": "infinite-scroll",
-      "title": "Infinite Scroll",
-      "intent": "Keep long lists explorable",
+      "title": "Endloses Scrollen",
+      "intent": "Erweitere eine Liste, ohne Orientierung und Seitenende zu verlieren.",
       "reference": "elements/interactive/infinite-scroll/",
       "status": "illustrative-preview",
       "keywords": [
         "infinite scroll",
-        "Infinite Scroll",
+        "Endloses Scrollen",
         "Erweitere eine Liste, ohne Orientierung und Seitenende zu verlieren.",
         "Interactive controls",
         "Interaktionen"
@@ -1620,13 +1620,13 @@
     },
     {
       "id": "load-more",
-      "title": "Load More",
-      "intent": "Extend a list on request",
+      "title": "Mehr laden",
+      "intent": "Lade zusätzliche Einträge bewusst auf Anforderung.",
       "reference": "elements/interactive/load-more/",
       "status": "illustrative-preview",
       "keywords": [
         "load more",
-        "Load More",
+        "Mehr laden",
         "Lade zusätzliche Einträge bewusst auf Anforderung.",
         "Interactive controls",
         "Interaktionen"
@@ -1643,13 +1643,13 @@
     },
     {
       "id": "popover",
-      "title": "Popover",
-      "intent": "Show contextual supplementary content",
+      "title": "Einblendung (Popover)",
+      "intent": "Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.",
       "reference": "elements/interactive/popover/",
       "status": "illustrative-preview",
       "keywords": [
         "popover",
-        "Popover",
+        "Einblendung (Popover)",
         "Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.",
         "Interactive controls",
         "Interaktionen"
@@ -1666,13 +1666,13 @@
     },
     {
       "id": "rating",
-      "title": "Rating",
-      "intent": "Display or collect a transparent rating",
+      "title": "Bewertung",
+      "intent": "Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.",
       "reference": "elements/interactive/rating/",
       "status": "illustrative-preview",
       "keywords": [
         "rating",
-        "Rating",
+        "Bewertung",
         "Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.",
         "Interactive controls",
         "Interaktionen"
@@ -1689,13 +1689,13 @@
     },
     {
       "id": "resizable-panel",
-      "title": "Resizable Panel",
-      "intent": "Adjust workspace proportions",
+      "title": "Größenverstellbarer Bereich",
+      "intent": "Ermögliche Größenänderung zwischen zwei Arbeitsbereichen.",
       "reference": "elements/interactive/resizable-panel/",
       "status": "illustrative-preview",
       "keywords": [
         "resizable panel",
-        "Resizable Panel",
+        "Größenverstellbarer Bereich",
         "Ermögliche Größenänderung zwischen zwei Arbeitsbereichen.",
         "Interactive controls",
         "Interaktionen"
@@ -1712,13 +1712,13 @@
     },
     {
       "id": "sortable-table",
-      "title": "Sortable Table",
-      "intent": "Sort rows by an explicit column",
+      "title": "Sortierbare Tabelle",
+      "intent": "Ermögliche Sortierung bei sichtbarer Spalte und Richtung.",
       "reference": "elements/interactive/sortable-table/",
       "status": "illustrative-preview",
       "keywords": [
         "sortable table",
-        "Sortable Table",
+        "Sortierbare Tabelle",
         "Ermögliche Sortierung bei sichtbarer Spalte und Richtung.",
         "Interactive controls",
         "Interaktionen"
@@ -1735,13 +1735,13 @@
     },
     {
       "id": "stepper",
-      "title": "Stepper",
-      "intent": "Show progress through a multi-step task",
+      "title": "Schrittanzeige",
+      "intent": "Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.",
       "reference": "elements/interactive/stepper/",
       "status": "illustrative-preview",
       "keywords": [
         "stepper",
-        "Stepper",
+        "Schrittanzeige",
         "Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.",
         "Interactive controls",
         "Interaktionen"
@@ -1758,13 +1758,13 @@
     },
     {
       "id": "tabs",
-      "title": "Tabs",
-      "intent": "Switch between related content panels",
+      "title": "Registerkarten (Tabs)",
+      "intent": "Wechsle innerhalb einer Ansicht zwischen mehreren gleichrangigen Inhalten.",
       "reference": "elements/interactive/tabs/",
       "status": "illustrative-preview",
       "keywords": [
         "tabs",
-        "Tabs",
+        "Registerkarten (Tabs)",
         "Wechsle innerhalb einer Ansicht zwischen mehreren gleichrangigen Inhalten.",
         "Interactive controls",
         "Interaktionen"
@@ -1781,13 +1781,13 @@
     },
     {
       "id": "toggle-button",
-      "title": "Toggle Button",
-      "intent": "Toggle an independent action state",
+      "title": "Umschalttaste",
+      "intent": "Schalte einen stabil benannten Zustand um, zum Beispiel Auswahl oder Darstellung.",
       "reference": "elements/interactive/toggle-button/",
       "status": "illustrative-preview",
       "keywords": [
         "toggle button",
-        "Toggle Button",
+        "Umschalttaste",
         "Schalte einen stabil benannten Zustand um, zum Beispiel Auswahl oder Darstellung.",
         "Interactive controls",
         "Interaktionen"
@@ -1804,13 +1804,13 @@
     },
     {
       "id": "tooltip",
-      "title": "Tooltip",
-      "intent": "Explain a control without blocking it",
+      "title": "Kurzhinweis (Tooltip)",
+      "intent": "Zeige kurze Zusatzinformation an einem Element.",
       "reference": "elements/interactive/tooltip/",
       "status": "illustrative-preview",
       "keywords": [
         "tooltip",
-        "Tooltip",
+        "Kurzhinweis (Tooltip)",
         "Zeige kurze Zusatzinformation an einem Element.",
         "Interactive controls",
         "Interaktionen"
@@ -1827,13 +1827,13 @@
     },
     {
       "id": "aspect-ratio-box",
-      "title": "Aspect Ratio Box",
-      "intent": "Reserve media space with predictable proportions",
+      "title": "Fläche mit festem Seitenverhältnis",
+      "intent": "Reserviere Platz für ein Medium, bevor es geladen ist.",
       "reference": "elements/layout/aspect-ratio-box/",
       "status": "illustrative-preview",
       "keywords": [
         "aspect ratio box",
-        "Aspect Ratio Box",
+        "Fläche mit festem Seitenverhältnis",
         "Reserviere Platz für ein Medium, bevor es geladen ist.",
         "Layout",
         "Anordnung und Layout"
@@ -1848,13 +1848,13 @@
     },
     {
       "id": "card-grid",
-      "title": "Card Grid",
-      "intent": "Arrange cards across available width",
+      "title": "Kartenraster",
+      "intent": "Ordne gleichartige Inhalte in einem responsiven Raster.",
       "reference": "elements/layout/card-grid/",
       "status": "illustrative-preview",
       "keywords": [
         "card grid",
-        "Card Grid",
+        "Kartenraster",
         "Ordne gleichartige Inhalte in einem responsiven Raster.",
         "Layout",
         "Anordnung und Layout"
@@ -1869,13 +1869,13 @@
     },
     {
       "id": "cluster",
-      "title": "Cluster",
-      "intent": "Group inline items with wrapping",
+      "title": "Flexible Gruppe",
+      "intent": "Gruppiere kurze Elemente, die bei Platzmangel in nächste Zeile umbrechen.",
       "reference": "elements/layout/cluster/",
       "status": "illustrative-preview",
       "keywords": [
         "cluster",
-        "Cluster",
+        "Flexible Gruppe",
         "Gruppiere kurze Elemente, die bei Platzmangel in nächste Zeile umbrechen.",
         "Layout",
         "Anordnung und Layout"
@@ -1890,13 +1890,13 @@
     },
     {
       "id": "container",
-      "title": "Container",
-      "intent": "Limit and center content width",
+      "title": "Inhaltscontainer",
+      "intent": "Begrenze die Zeilen- und Inhaltsbreite, ohne kleine Geräte auszuschließen.",
       "reference": "elements/layout/container/",
       "status": "illustrative-preview",
       "keywords": [
         "container",
-        "Container",
+        "Inhaltscontainer",
         "Begrenze die Zeilen- und Inhaltsbreite, ohne kleine Geräte auszuschließen.",
         "Layout",
         "Anordnung und Layout"
@@ -1911,13 +1911,13 @@
     },
     {
       "id": "divider",
-      "title": "Divider",
-      "intent": "Separate content groups",
+      "title": "Trennlinie",
+      "intent": "Markiere einen verständlichen Übergang zwischen Inhaltsgruppen.",
       "reference": "elements/layout/divider/",
       "status": "illustrative-preview",
       "keywords": [
         "divider",
-        "Divider",
+        "Trennlinie",
         "Markiere einen verständlichen Übergang zwischen Inhaltsgruppen.",
         "Layout",
         "Anordnung und Layout"
@@ -1932,13 +1932,13 @@
     },
     {
       "id": "fixed",
-      "title": "Fixed Position",
-      "intent": "Keep a control at a stable viewport position",
+      "title": "Fixierte Position",
+      "intent": "Halte eine Funktion beim Scrollen erreichbar, ohne Inhalt zu verdecken.",
       "reference": "elements/layout/fixed/",
       "status": "illustrative-preview",
       "keywords": [
         "fixed",
-        "Fixed Position",
+        "Fixierte Position",
         "Halte eine Funktion beim Scrollen erreichbar, ohne Inhalt zu verdecken.",
         "Layout",
         "Anordnung und Layout"
@@ -1953,13 +1953,13 @@
     },
     {
       "id": "grid",
-      "title": "Grid",
-      "intent": "Align two-dimensional content",
+      "title": "Raster",
+      "intent": "Definiere Spalten und Zeilen für zusammengehörige Inhalte.",
       "reference": "elements/layout/grid/",
       "status": "illustrative-preview",
       "keywords": [
         "grid",
-        "Grid",
+        "Raster",
         "Definiere Spalten und Zeilen für zusammengehörige Inhalte.",
         "Layout",
         "Anordnung und Layout"
@@ -1974,13 +1974,13 @@
     },
     {
       "id": "overlay-layer",
-      "title": "Overlay Layer",
-      "intent": "Place information above a local surface",
+      "title": "Überlagerung",
+      "intent": "Lege Informationen über eine Fläche, wenn der Inhalt dadurch verständlicher wird.",
       "reference": "elements/layout/overlay-layer/",
       "status": "illustrative-preview",
       "keywords": [
         "overlay layer",
-        "Overlay Layer",
+        "Überlagerung",
         "Lege Informationen über eine Fläche, wenn der Inhalt dadurch verständlicher wird.",
         "Layout",
         "Anordnung und Layout"
@@ -1995,13 +1995,13 @@
     },
     {
       "id": "scroll-container",
-      "title": "Scroll Container",
-      "intent": "Scroll bounded content without losing context",
+      "title": "Scrollbereich",
+      "intent": "Begrenze eine lange Liste auf einen klar benannten Bereich.",
       "reference": "elements/layout/scroll-container/",
       "status": "illustrative-preview",
       "keywords": [
         "scroll container",
-        "Scroll Container",
+        "Scrollbereich",
         "Begrenze eine lange Liste auf einen klar benannten Bereich.",
         "Layout",
         "Anordnung und Layout"
@@ -2016,13 +2016,13 @@
     },
     {
       "id": "sidebar-layout",
-      "title": "Sidebar Layout",
-      "intent": "Place supporting content beside the main area",
+      "title": "Layout mit Seitenleiste",
+      "intent": "Kombiniere Hauptinhalt und ergänzende Seitenleiste.",
       "reference": "elements/layout/sidebar-layout/",
       "status": "illustrative-preview",
       "keywords": [
         "sidebar layout",
-        "Sidebar Layout",
+        "Layout mit Seitenleiste",
         "Kombiniere Hauptinhalt und ergänzende Seitenleiste.",
         "Layout",
         "Anordnung und Layout"
@@ -2037,13 +2037,13 @@
     },
     {
       "id": "split",
-      "title": "Split Layout",
-      "intent": "Present related content side by side",
+      "title": "Geteiltes Layout",
+      "intent": "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
       "reference": "elements/layout/split/",
       "status": "illustrative-preview",
       "keywords": [
         "split",
-        "Split Layout",
+        "Geteiltes Layout",
         "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
         "Layout",
         "Anordnung und Layout"
@@ -2058,13 +2058,13 @@
     },
     {
       "id": "stack",
-      "title": "Stack",
-      "intent": "Arrange items vertically with consistent spacing",
+      "title": "Vertikale Gruppe",
+      "intent": "Forme eine vertikale Gruppe mit nachvollziehbarem Abstand.",
       "reference": "elements/layout/stack/",
       "status": "illustrative-preview",
       "keywords": [
         "stack",
-        "Stack",
+        "Vertikale Gruppe",
         "Forme eine vertikale Gruppe mit nachvollziehbarem Abstand.",
         "Layout",
         "Anordnung und Layout"
@@ -2079,13 +2079,13 @@
     },
     {
       "id": "sticky",
-      "title": "Sticky Position",
-      "intent": "Keep a local header visible while scrolling",
+      "title": "Haftende Position",
+      "intent": "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
       "reference": "elements/layout/sticky/",
       "status": "illustrative-preview",
       "keywords": [
         "sticky",
-        "Sticky Position",
+        "Haftende Position",
         "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
         "Layout",
         "Anordnung und Layout"
@@ -2100,13 +2100,13 @@
     },
     {
       "id": "switcher",
-      "title": "Switcher",
-      "intent": "Change layout when available space runs out",
+      "title": "Flexibles Spaltenlayout",
+      "intent": "Wechsle ohne feste Gerätekategorie zwischen nebeneinander und untereinander.",
       "reference": "elements/layout/switcher/",
       "status": "illustrative-preview",
       "keywords": [
         "switcher",
-        "Switcher",
+        "Flexibles Spaltenlayout",
         "Wechsle ohne feste Gerätekategorie zwischen nebeneinander und untereinander.",
         "Layout",
         "Anordnung und Layout"
@@ -2121,13 +2121,13 @@
     },
     {
       "id": "button-group",
-      "title": "Button Group",
-      "intent": "Group related actions",
+      "title": "Schaltflächengruppe",
+      "intent": "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
       "reference": "elements/links-buttons/button-group/",
       "status": "illustrative-preview",
       "keywords": [
         "button group",
-        "Button Group",
+        "Schaltflächengruppe",
         "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
         "Links and actions",
         "Links und Aktionen"
@@ -2142,13 +2142,13 @@
     },
     {
       "id": "button",
-      "title": "Button",
-      "intent": "Trigger a named action",
+      "title": "Schaltfläche",
+      "intent": "Löse eine klar benannte Handlung aus.",
       "reference": "elements/links-buttons/button/",
       "status": "illustrative-preview",
       "keywords": [
         "button",
-        "Button",
+        "Schaltfläche",
         "Löse eine klar benannte Handlung aus.",
         "Links and actions",
         "Links und Aktionen"
@@ -2163,13 +2163,13 @@
     },
     {
       "id": "icon-button",
-      "title": "Icon Button",
-      "intent": "Trigger an action with a compact symbol",
+      "title": "Symbolschaltfläche",
+      "intent": "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
       "reference": "elements/links-buttons/icon-button/",
       "status": "illustrative-preview",
       "keywords": [
         "icon button",
-        "Icon Button",
+        "Symbolschaltfläche",
         "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
         "Links and actions",
         "Links und Aktionen"
@@ -2184,13 +2184,13 @@
     },
     {
       "id": "icon-link",
-      "title": "Icon Link",
-      "intent": "Navigate with a compact symbol",
+      "title": "Symbol-Link",
+      "intent": "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
       "reference": "elements/links-buttons/icon-link/",
       "status": "illustrative-preview",
       "keywords": [
         "icon link",
-        "Icon Link",
+        "Symbol-Link",
         "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
         "Links and actions",
         "Links und Aktionen"
@@ -2206,7 +2206,7 @@
     {
       "id": "link",
       "title": "Link",
-      "intent": "Navigate to a meaningful destination",
+      "intent": "Führe zu einer anderen Seite oder einem Abschnitt.",
       "reference": "elements/links-buttons/link/",
       "status": "illustrative-preview",
       "keywords": [
@@ -2226,13 +2226,13 @@
     },
     {
       "id": "split-button",
-      "title": "Split Button",
-      "intent": "Offer a primary action plus alternatives",
+      "title": "Geteilte Schaltfläche",
+      "intent": "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
       "reference": "elements/links-buttons/split-button/",
       "status": "illustrative-preview",
       "keywords": [
         "split button",
-        "Split Button",
+        "Geteilte Schaltfläche",
         "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
         "Links and actions",
         "Links und Aktionen"
@@ -2247,13 +2247,13 @@
     },
     {
       "id": "anchor-navigation",
-      "title": "Anchor Navigation",
-      "intent": "Jump to sections on the same page",
+      "title": "Sprungnavigation",
+      "intent": "Führe gezielt zu Abschnitten derselben Seite.",
       "reference": "elements/navigation/anchor-navigation/",
       "status": "illustrative-preview",
       "keywords": [
         "anchor navigation",
-        "Anchor Navigation",
+        "Sprungnavigation",
         "Führe gezielt zu Abschnitten derselben Seite.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2270,13 +2270,13 @@
     },
     {
       "id": "back-to-top",
-      "title": "Back to Top",
-      "intent": "Return to the beginning of a long page",
+      "title": "Zurück nach oben",
+      "intent": "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
       "reference": "elements/navigation/back-to-top/",
       "status": "illustrative-preview",
       "keywords": [
         "back to top",
-        "Back to Top",
+        "Zurück nach oben",
         "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2293,13 +2293,13 @@
     },
     {
       "id": "breadcrumb",
-      "title": "Breadcrumb",
-      "intent": "Explain where a page sits in a hierarchy",
+      "title": "Brotkrumennavigation",
+      "intent": "Zeige eine nachvollziehbare Seitenhierarchie und Elternziele.",
       "reference": "elements/navigation/breadcrumb/",
       "status": "illustrative-preview",
       "keywords": [
         "breadcrumb",
-        "Breadcrumb",
+        "Brotkrumennavigation",
         "Zeige eine nachvollziehbare Seitenhierarchie und Elternziele.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2316,13 +2316,13 @@
     },
     {
       "id": "burger-button",
-      "title": "Burger Button",
-      "intent": "Reveal compact navigation",
+      "title": "Menüschaltfläche",
+      "intent": "Öffne eine Navigation bei begrenztem Platz über einen klar benannten Auslöser.",
       "reference": "elements/navigation/burger-button/",
       "status": "illustrative-preview",
       "keywords": [
         "burger button",
-        "Burger Button",
+        "Menüschaltfläche",
         "Öffne eine Navigation bei begrenztem Platz über einen klar benannten Auslöser.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2339,13 +2339,13 @@
     },
     {
       "id": "dropdown-menu",
-      "title": "Dropdown Menu",
-      "intent": "Show grouped navigation destinations",
+      "title": "Aufklappmenü",
+      "intent": "Blende unter einem Navigationsauslöser Ziele ein.",
       "reference": "elements/navigation/dropdown-menu/",
       "status": "illustrative-preview",
       "keywords": [
         "dropdown menu",
-        "Dropdown Menu",
+        "Aufklappmenü",
         "Blende unter einem Navigationsauslöser Ziele ein.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2362,13 +2362,13 @@
     },
     {
       "id": "footer-navigation",
-      "title": "Footer Navigation",
-      "intent": "Provide supporting destinations at the end",
+      "title": "Fußnavigation",
+      "intent": "Biete am Seitenende dauerhaft nützliche Ziele an.",
       "reference": "elements/navigation/footer-navigation/",
       "status": "illustrative-preview",
       "keywords": [
         "footer navigation",
-        "Footer Navigation",
+        "Fußnavigation",
         "Biete am Seitenende dauerhaft nützliche Ziele an.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2385,13 +2385,13 @@
     },
     {
       "id": "nav",
-      "title": "Navigation Landmark",
-      "intent": "Identify a meaningful navigation region",
+      "title": "Navigationsbereich",
+      "intent": "Kennzeichne eine Gruppe wichtiger Navigationslinks.",
       "reference": "elements/navigation/nav/",
       "status": "illustrative-preview",
       "keywords": [
         "nav",
-        "Navigation Landmark",
+        "Navigationsbereich",
         "Kennzeichne eine Gruppe wichtiger Navigationslinks.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2408,13 +2408,13 @@
     },
     {
       "id": "pagination",
-      "title": "Pagination",
-      "intent": "Navigate stable pages of a result list",
+      "title": "Seitennavigation",
+      "intent": "Teile große Ergebnismengen in nachvollziehbare Seiten.",
       "reference": "elements/navigation/pagination/",
       "status": "illustrative-preview",
       "keywords": [
         "pagination",
-        "Pagination",
+        "Seitennavigation",
         "Teile große Ergebnismengen in nachvollziehbare Seiten.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2431,13 +2431,13 @@
     },
     {
       "id": "primary-navigation",
-      "title": "Primary Navigation",
-      "intent": "Offer the main destinations",
+      "title": "Hauptnavigation",
+      "intent": "Zeige die wichtigsten Ziele für typische Aufgaben.",
       "reference": "elements/navigation/primary-navigation/",
       "status": "illustrative-preview",
       "keywords": [
         "primary navigation",
-        "Primary Navigation",
+        "Hauptnavigation",
         "Zeige die wichtigsten Ziele für typische Aufgaben.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2454,13 +2454,13 @@
     },
     {
       "id": "secondary-navigation",
-      "title": "Secondary Navigation",
-      "intent": "Navigate within a section or context",
+      "title": "Sekundärnavigation",
+      "intent": "Biete Ziele innerhalb eines bereits gewählten Themenbereichs.",
       "reference": "elements/navigation/secondary-navigation/",
       "status": "illustrative-preview",
       "keywords": [
         "secondary navigation",
-        "Secondary Navigation",
+        "Sekundärnavigation",
         "Biete Ziele innerhalb eines bereits gewählten Themenbereichs.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2477,13 +2477,13 @@
     },
     {
       "id": "sidebar-navigation",
-      "title": "Sidebar Navigation",
-      "intent": "Browse a stable section list",
+      "title": "Seitennavigation in der Seitenleiste",
+      "intent": "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
       "reference": "elements/navigation/sidebar-navigation/",
       "status": "illustrative-preview",
       "keywords": [
         "sidebar navigation",
-        "Sidebar Navigation",
+        "Seitennavigation in der Seitenleiste",
         "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
         "Navigation",
         "Orientierung und Navigation"
@@ -2500,13 +2500,13 @@
     },
     {
       "id": "article",
-      "title": "Article",
-      "intent": "Mark independently meaningful content",
+      "title": "Artikel",
+      "intent": "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
       "reference": "elements/page-structure/article/",
       "status": "illustrative-preview",
       "keywords": [
         "article",
-        "Article",
+        "Artikel",
         "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
         "Page structure",
         "Seitenstruktur"
@@ -2521,13 +2521,13 @@
     },
     {
       "id": "aside",
-      "title": "Aside",
-      "intent": "Mark tangential supporting content",
+      "title": "Ergänzender Inhalt",
+      "intent": "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
       "reference": "elements/page-structure/aside/",
       "status": "illustrative-preview",
       "keywords": [
         "aside",
-        "Aside",
+        "Ergänzender Inhalt",
         "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
         "Page structure",
         "Seitenstruktur"
@@ -2542,13 +2542,13 @@
     },
     {
       "id": "landmark-regions",
-      "title": "Landmark Regions",
-      "intent": "Make major page regions navigable",
+      "title": "Semantische Seitenbereiche",
+      "intent": "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
       "reference": "elements/page-structure/landmark-regions/",
       "status": "illustrative-preview",
       "keywords": [
         "landmark regions",
-        "Landmark Regions",
+        "Semantische Seitenbereiche",
         "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
         "Page structure",
         "Seitenstruktur"
@@ -2563,13 +2563,13 @@
     },
     {
       "id": "main",
-      "title": "Main",
-      "intent": "Identify the primary document content",
+      "title": "Hauptinhalt",
+      "intent": "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
       "reference": "elements/page-structure/main/",
       "status": "illustrative-preview",
       "keywords": [
         "main",
-        "Main",
+        "Hauptinhalt",
         "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
         "Page structure",
         "Seitenstruktur"
@@ -2584,13 +2584,13 @@
     },
     {
       "id": "page-footer",
-      "title": "Page Footer",
-      "intent": "Provide the page-level closing area",
+      "title": "Seitenfuß",
+      "intent": "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
       "reference": "elements/page-structure/page-footer/",
       "status": "illustrative-preview",
       "keywords": [
         "page footer",
-        "Page Footer",
+        "Seitenfuß",
         "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
         "Page structure",
         "Seitenstruktur"
@@ -2605,13 +2605,13 @@
     },
     {
       "id": "page-header",
-      "title": "Page Header",
-      "intent": "Introduce identity and primary navigation",
+      "title": "Seitenkopf",
+      "intent": "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
       "reference": "elements/page-structure/page-header/",
       "status": "illustrative-preview",
       "keywords": [
         "page header",
-        "Page Header",
+        "Seitenkopf",
         "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
         "Page structure",
         "Seitenstruktur"
@@ -2626,13 +2626,13 @@
     },
     {
       "id": "section",
-      "title": "Section",
-      "intent": "Group a thematic part of a page",
+      "title": "Abschnitt",
+      "intent": "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
       "reference": "elements/page-structure/section/",
       "status": "illustrative-preview",
       "keywords": [
         "section",
-        "Section",
+        "Abschnitt",
         "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
         "Page structure",
         "Seitenstruktur"
@@ -2647,13 +2647,13 @@
     },
     {
       "id": "skip-link",
-      "title": "Skip Link",
-      "intent": "Bypass repeated navigation with keyboard",
+      "title": "Sprunglink",
+      "intent": "Ermögliche schnelleren Zugang zum Hauptinhalt.",
       "reference": "elements/page-structure/skip-link/",
       "status": "illustrative-preview",
       "keywords": [
         "skip link",
-        "Skip Link",
+        "Sprunglink",
         "Ermögliche schnelleren Zugang zum Hauptinhalt.",
         "Page structure",
         "Seitenstruktur"
@@ -2668,13 +2668,13 @@
     },
     {
       "id": "abbreviation",
-      "title": "Abbreviation",
-      "intent": "Explain an unfamiliar abbreviation",
+      "title": "Abkürzung",
+      "intent": "Mache Abkürzungen beim ersten Auftreten verständlich.",
       "reference": "elements/text/abbreviation/",
       "status": "illustrative-preview",
       "keywords": [
         "abbreviation",
-        "Abbreviation",
+        "Abkürzung",
         "Mache Abkürzungen beim ersten Auftreten verständlich.",
         "Text and data",
         "Text und Daten"
@@ -2689,13 +2689,13 @@
     },
     {
       "id": "address",
-      "title": "Address",
-      "intent": "Mark relevant contact information",
+      "title": "Kontaktangaben",
+      "intent": "Kennzeichne Kontaktinformationen zu einer Seite oder einem eigenständigen Artikel.",
       "reference": "elements/text/address/",
       "status": "illustrative-preview",
       "keywords": [
         "address",
-        "Address",
+        "Kontaktangaben",
         "Kennzeichne Kontaktinformationen zu einer Seite oder einem eigenständigen Artikel.",
         "Text and data",
         "Text und Daten"
@@ -2710,13 +2710,13 @@
     },
     {
       "id": "blockquote",
-      "title": "Blockquote",
-      "intent": "Distinguish a longer quotation",
+      "title": "Blockzitat",
+      "intent": "Setze eine längere zitierte Passage vom eigenen Text ab.",
       "reference": "elements/text/blockquote/",
       "status": "illustrative-preview",
       "keywords": [
         "blockquote",
-        "Blockquote",
+        "Blockzitat",
         "Setze eine längere zitierte Passage vom eigenen Text ab.",
         "Text and data",
         "Text und Daten"
@@ -2731,13 +2731,13 @@
     },
     {
       "id": "code",
-      "title": "Code",
-      "intent": "Present literal code and commands",
+      "title": "Quellcode",
+      "intent": "Stelle Code als Code dar, ohne ihn auszuführen.",
       "reference": "elements/text/code/",
       "status": "illustrative-preview",
       "keywords": [
         "code",
-        "Code",
+        "Quellcode",
         "Stelle Code als Code dar, ohne ihn auszuführen.",
         "Text and data",
         "Text und Daten"
@@ -2752,13 +2752,13 @@
     },
     {
       "id": "emphasis",
-      "title": "Emphasis",
-      "intent": "Communicate emphasis and importance",
+      "title": "Hervorhebung",
+      "intent": "Hebe Bedeutung und Betonung semantisch nachvollziehbar hervor.",
       "reference": "elements/text/emphasis/",
       "status": "illustrative-preview",
       "keywords": [
         "emphasis",
-        "Emphasis",
+        "Hervorhebung",
         "Hebe Bedeutung und Betonung semantisch nachvollziehbar hervor.",
         "Text and data",
         "Text und Daten"
@@ -2773,13 +2773,13 @@
     },
     {
       "id": "footnote-note",
-      "title": "Footnote / Note",
-      "intent": "Connect a detail or source with its reference",
+      "title": "Fußnote / Anmerkung",
+      "intent": "Verknüpfe ergänzende Angaben mit der Textstelle, auf die sie sich beziehen.",
       "reference": "elements/text/footnote-note/",
       "status": "illustrative-preview",
       "keywords": [
         "footnote note",
-        "Footnote / Note",
+        "Fußnote / Anmerkung",
         "Verknüpfe ergänzende Angaben mit der Textstelle, auf die sie sich beziehen.",
         "Text and data",
         "Text und Daten"
@@ -2794,13 +2794,13 @@
     },
     {
       "id": "heading",
-      "title": "Heading",
-      "intent": "Structure content with meaningful headings",
+      "title": "Überschrift",
+      "intent": "Gliedere Inhalt durch aussagekräftige Überschriften.",
       "reference": "elements/text/heading/",
       "status": "illustrative-preview",
       "keywords": [
         "heading",
-        "Heading",
+        "Überschrift",
         "Gliedere Inhalt durch aussagekräftige Überschriften.",
         "Text and data",
         "Text und Daten"
@@ -2815,13 +2815,13 @@
     },
     {
       "id": "lead-intro",
-      "title": "Lead / Intro",
-      "intent": "Explain the point before the detail",
+      "title": "Einleitung",
+      "intent": "Gib am Anfang kurz Orientierung zu Inhalt und Nutzen.",
       "reference": "elements/text/lead-intro/",
       "status": "illustrative-preview",
       "keywords": [
         "lead intro",
-        "Lead / Intro",
+        "Einleitung",
         "Gib am Anfang kurz Orientierung zu Inhalt und Nutzen.",
         "Text and data",
         "Text und Daten"
@@ -2836,13 +2836,13 @@
     },
     {
       "id": "list",
-      "title": "List",
-      "intent": "Explain sequences or related items",
+      "title": "Liste",
+      "intent": "Ordne zusammengehörige Dinge in einer semantischen Liste.",
       "reference": "elements/text/list/",
       "status": "illustrative-preview",
       "keywords": [
         "list",
-        "List",
+        "Liste",
         "Ordne zusammengehörige Dinge in einer semantischen Liste.",
         "Text and data",
         "Text und Daten"
@@ -2857,13 +2857,13 @@
     },
     {
       "id": "paragraph",
-      "title": "Paragraph",
-      "intent": "Group sentences around one thought",
+      "title": "Absatz",
+      "intent": "Forme gut lesbare Absätze um einen zusammengehörigen Gedanken.",
       "reference": "elements/text/paragraph/",
       "status": "illustrative-preview",
       "keywords": [
         "paragraph",
-        "Paragraph",
+        "Absatz",
         "Forme gut lesbare Absätze um einen zusammengehörigen Gedanken.",
         "Text and data",
         "Text und Daten"
@@ -2878,13 +2878,13 @@
     },
     {
       "id": "table",
-      "title": "Table",
-      "intent": "Compare structured data across columns and rows",
+      "title": "Tabelle",
+      "intent": "Stelle echte tabellarische Beziehungen verständlich dar.",
       "reference": "elements/text/table/",
       "status": "illustrative-preview",
       "keywords": [
         "table",
-        "Table",
+        "Tabelle",
         "Stelle echte tabellarische Beziehungen verständlich dar.",
         "Text and data",
         "Text und Daten"
@@ -2899,13 +2899,13 @@
     },
     {
       "id": "time-date",
-      "title": "Time & Date",
-      "intent": "Present dates in readable and machine-friendly form",
+      "title": "Datum und Uhrzeit",
+      "intent": "Zeige Datum oder Zeitpunkt verständlich und bei Bedarf maschinenlesbar.",
       "reference": "elements/text/time-date/",
       "status": "illustrative-preview",
       "keywords": [
         "time date",
-        "Time & Date",
+        "Datum und Uhrzeit",
         "Zeige Datum oder Zeitpunkt verständlich und bei Bedarf maschinenlesbar.",
         "Text and data",
         "Text und Daten"

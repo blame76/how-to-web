@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "single-plan",
-      "label": "Single Plan",
+      "label": "Einzelner Tarif",
       "example": "../index.html#example"
     },
     {
       "id": "recommended-plan",
-      "label": "Recommended Plan",
+      "label": "Empfohlener Tarif",
       "example": null
     },
     {
       "id": "comparison",
-      "label": "Comparison",
+      "label": "Vergleich",
       "example": null
     }
   ],

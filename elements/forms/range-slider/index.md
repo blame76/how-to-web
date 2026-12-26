@@ -1,4 +1,4 @@
-# Range Slider — Bauanregung (Entwurf)
+# Schieberegler — Bauanregung (Entwurf)
 
 Ziel: Ermögliche eine kontinuierliche oder gestufte Auswahl in einem Zahlenbereich.
 

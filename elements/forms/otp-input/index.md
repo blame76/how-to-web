@@ -1,4 +1,4 @@
-# One-time Code Input — Bauanregung (Entwurf)
+# Einmalcode-Eingabe — Bauanregung (Entwurf)
 
 Ziel: Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.
 

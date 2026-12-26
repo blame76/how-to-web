@@ -1,4 +1,4 @@
-# Notification — Bauanregung (Entwurf)
+# Benachrichtigung — Bauanregung (Entwurf)
 
 Ziel: Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.
 

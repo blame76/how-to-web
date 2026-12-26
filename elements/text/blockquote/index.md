@@ -1,4 +1,4 @@
-# Blockquote — Bauanregung (Entwurf)
+# Blockzitat — Bauanregung (Entwurf)
 
 Ziel: Setze eine längere zitierte Passage vom eigenen Text ab.
 

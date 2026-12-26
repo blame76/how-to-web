@@ -1,4 +1,4 @@
-# Switch / Toggle — Bauanregung (Entwurf)
+# Ein-/Ausschalter — Bauanregung (Entwurf)
 
 Ziel: Zeige eine binäre Einstellung mit stabilem Namen.
 

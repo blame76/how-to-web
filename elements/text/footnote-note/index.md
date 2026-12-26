@@ -1,4 +1,4 @@
-# Footnote / Note — Bauanregung (Entwurf)
+# Fußnote / Anmerkung — Bauanregung (Entwurf)
 
 Ziel: Verknüpfe ergänzende Angaben mit der Textstelle, auf die sie sich beziehen.
 

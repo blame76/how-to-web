@@ -1,101 +1,101 @@
-# Mega Menu
+# Großes Navigationsmenü (Mega-Menü)
 
-> A Mega Menu is justified by the overview it creates, not by the amount of screen space it can occupy.
+> Ein Mega-Menü rechtfertigt sich durch den Überblick, den es schafft, nicht durch die Menge der belegten Bildschirmfläche.
 
-## Decide before you build
+## Vor dem Bauen entscheiden
 
-The first question is not “How do I build a Mega Menu?” but:
+Die erste Frage lautet nicht „Wie baue ich ein Mega-Menü?“, sondern:
 
-**Does a Mega Menu solve this navigation task better than a simpler pattern?**
+**Löst ein Mega-Menü diese Navigationsaufgabe besser als ein einfacheres Muster?**
 
-Use the [Build DNA selection gate](./build-dna.json).
+Nutze die [Auswahlprüfung in der Build DNA](./build-dna.json).
 
-A Mega Menu is easier to justify when:
+Ein Mega-Menü ist einfacher zu begründen, wenn:
 
-- there are many relevant destinations,
-- those destinations form meaningful, stable groups,
-- users benefit from seeing several groups at the same time,
-- reduced drill-down or better scanability improves the task,
-- the same information architecture still makes sense on narrow viewports.
+- viele relevante Ziele existieren,
+- diese Ziele aussagekräftige stabile Gruppen bilden,
+- Menschen davon profitieren, mehrere Gruppen gleichzeitig zu sehen,
+- weniger Navigationsebenen oder bessere Erfassbarkeit die Aufgabe verbessern,
+- dieselbe Informationsarchitektur auch in schmalen Ansichten sinnvoll bleibt.
 
-It is harder to justify when:
+Es ist schwieriger zu begründen, wenn:
 
-- a small dropdown already exposes the relevant destinations clearly,
-- groups are forced or mostly mirror the organization chart,
-- the real problem is unclear/deep information architecture,
-- the goal is to put nearly every site page into one panel,
-- the main argument is visual impact.
+- ein kleines Aufklappmenü bereits die relevanten Ziele klar zeigt,
+- Gruppen erzwungen sind oder hauptsächlich das Organigramm spiegeln,
+- das eigentliche Problem eine unklare oder tiefe Informationsarchitektur ist,
+- nahezu jede Seite in einem Menüfeld untergebracht werden soll,
+- visuelle Wirkung das Hauptargument ist.
 
-There is **no universal link-count threshold** in this contract.
+Dieser Vertrag enthält **keinen universellen Grenzwert für die Linkzahl**.
 
-When the choice matters, compare the Mega Menu with the simplest credible alternative using the same information architecture and realistic findability tasks. Prefer the simpler pattern when it serves the tasks equally well.
+Wenn die Wahl relevant ist, vergleiche ein Mega-Menü mit der einfachsten glaubwürdigen Alternative anhand derselben Informationsarchitektur und realistischer Auffindbarkeitsaufgaben. Bevorzuge das einfachere Muster, wenn es die Aufgaben gleich gut erfüllt.
 
-## Pattern vs information architecture
+## Muster gegenüber Informationsarchitektur
 
-A Mega Menu makes grouping visible. That helps only when the groups themselves help users decide.
+Ein Mega-Menü macht Gruppierung sichtbar. Das hilft nur, wenn die Gruppen selbst Menschen bei Entscheidungen unterstützen.
 
-A large panel cannot repair weak labels or an internal organization model that users do not understand.
+Ein großes Menüfeld kann schwache Beschriftungen oder ein für Menschen unverständliches internes Organisationsmodell nicht reparieren.
 
-## Baseline semantics
+## Grundlegende Semantik
 
-Typical website navigation is not an ARIA `menu`/`menubar`.
+Typische Seitennavigation ist kein ARIA-`menu`/`menubar`.
 
-Use:
+Nutze:
 
-- a navigation landmark,
-- real links for destinations,
-- native buttons for disclosure,
-- `aria-expanded` for state,
-- semantic lists and group headings.
+- einen Navigationsbereich,
+- echte Links für Ziele,
+- native Schaltflächen zum Aufklappen,
+- `aria-expanded` für den Zustand,
+- semantische Listen und Gruppenüberschriften.
 
-If a top-level category is itself a destination, keep the link and disclosure button as separate controls.
+Ist eine oberste Kategorie selbst ein Ziel, halte Link und Aufklappschaltfläche als getrennte Bedienelemente.
 
-## Interaction
+## Interaktion
 
-Click/tap and Enter/Space are the baseline. Hover is optional enhancement only.
+Klick/Touch und Enter/Leertaste sind die Grundlage. Überfahren mit der Maus ist nur eine optionale Ergänzung.
 
-Escape closes the open panel and returns focus to its disclosure trigger. Moving focus fully outside the navigation closes the panel. Normal Tab/Shift+Tab remains the primary keyboard path.
+Escape schließt das offene Menüfeld und gibt den Fokus an den Aufklappauslöser zurück. Verlässt der Fokus die Navigation vollständig, schließt das Menüfeld. Normales Tab/Shift+Tab bleibt der primäre Tastaturweg.
 
-Only one mega panel is open at a time in the reference variants.
+In den Referenzvarianten ist höchstens ein großes Menüfeld gleichzeitig offen.
 
-## Hover
+## Überfahren mit der Maus
 
-No hover is required by the reference.
+Die Referenz verlangt kein Überfahren.
 
-If a project adds hover:
+Ergänzt ein Projekt dieses Verhalten:
 
-- click/tap must still work,
-- the panel must remain reachable with the pointer,
-- Escape must dismiss it,
-- avoid instant flicker,
-- meet WCAG 1.4.13.
+- Klick/Touch muss weiterhin funktionieren.
+- Das Menüfeld muss mit dem Zeiger erreichbar bleiben.
+- Escape muss es schließen können.
+- Sofortiges Flackern vermeiden.
+- WCAG 1.4.13 erfüllen.
 
-## Variants
+## Varianten
 
-- [Grouped Links](./examples/grouped-links.html) — category-based groups.
-- [Task Based](./examples/task-based.html) — groups based on user tasks.
-- [Featured Content](./examples/featured-content.html) — groups plus one subordinate teaser.
+- [Gruppierte Links (Grouped Links)](./examples/grouped-links.html) – Gruppen nach Kategorien.
+- [Aufgabenorientiert (Task Based)](./examples/task-based.html) – Gruppen nach Nutzeraufgaben.
+- [Hervorgehobene Inhalte (Featured Content)](./examples/featured-content.html) – Gruppen mit einem nachrangigen Teaser.
 
-## Responsive
+## Responsives Verhalten
 
-Preserve the information architecture. On narrow viewports, stack groups/disclosures vertically instead of squeezing the desktop grid.
+Bewahre die Informationsarchitektur. Ordne Gruppen und Aufklappbereiche bei schmalen Ansichten untereinander an, statt das Desktop-Raster zusammenzupressen.
 
-## Build first from the DNA
+## Zuerst anhand der Build DNA bauen
 
 - [Build DNA](./build-dna.json)
-- [Agent discovery](./llms.txt)
-- [Human reference](./)
-- [Research](./RESEARCH.md)
+- [Agentenreferenz](./llms.txt)
+- [Interaktive Referenz](./)
+- [Recherche](./RESEARCH.md)
 
-## Coding-agent entry points
+## Einstiege für KI
 
-The Build DNA is normative:
+Build DNA ist verbindlich:
 
-- pattern selection / Mega Menu justification
-- generic Mega Menu
-- Grouped Links
-- Task Based
-- Featured Content
-- adaptation into an existing project
+- Musterauswahl und Begründung eines Mega-Menüs
+- allgemeines Mega-Menü
+- gruppierte Links
+- aufgabenorientierte Variante
+- hervorgehobene Inhalte
+- Anpassung an ein bestehendes Projekt
 
-Do not invent hover behavior, information architecture or dismiss rules from visual appearance.
+Erfinde Überfahrverhalten, Informationsarchitektur oder Schließregeln nicht aus dem Aussehen.

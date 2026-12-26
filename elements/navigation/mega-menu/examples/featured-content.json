@@ -1,6 +1,6 @@
 {
   "id": "featured-content",
-  "label": "Featured Content",
+  "label": "Hervorgehobene Inhalte",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "navigation": {

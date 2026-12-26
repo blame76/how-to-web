@@ -93,7 +93,7 @@ Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.'''
 </body></html>'''
     write(ref+'index.html',body)
     write(ref+'index.md',prompt)
-    write(ref+'llms.txt',f'# {title}\n\n> Illustrative draft only. Not a canonical Build DNA contract.\n\n- [Draft instruction](index.md)\n- [Illustration](index.html#example)\n- [Example manifest](examples/variants.json)\n- [Research boundaries]({source_notes})\n')
+    write(ref+'llms.txt',f'# {title}\n\n> Anschauungsentwurf, kein verbindlicher Build-DNA-Vertrag.\n\n- [Bauanregung](index.md)\n- [Anschauungsbeispiel](index.html#example)\n- [Beispielmanifest](examples/variants.json)\n- [Recherche-Leitplanken]({source_notes})\n')
     write(ref+'examples/variants.json',dumps({
       'id':ident,'status':'illustrative-preview','preview':'../index.html#example',
       'variants':[{'id':modeid,'title':modelabel,'example':'../index.html#example','mode':mode}],
@@ -107,7 +107,7 @@ Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.'''
 def card(entry):
     e=esc
     search=' '.join(entry['keywords']+[entry['intent']])
-    return f'<article class="tile preview-tile" data-preview-id="{e(entry["id"])}" data-search="{e(search)}"><h4>{e(entry["title"])}</h4><p>{e(entry["intent"])}</p><a class="button" href="{e(entry["reference"])}">See example</a></article>'
+    return f'<article class="tile preview-tile" data-preview-id="{e(entry["id"])}" data-search="{e(search)}"><h4>{e(entry["title"])}</h4><p>{e(entry["intent"])}</p><a class="button" href="{e(entry["reference"])}">Beispiel ansehen</a></article>'
 
 def main():
     preview_data=json.loads((ROOT/'previews.json').read_text(encoding='utf-8'))
@@ -119,9 +119,9 @@ def main():
         group_entries=[page(row,group) for row in rows]
         entries.extend(group_entries)
         cards='\n'.join(card(entry) for entry in group_entries)
-        groups.append(f'<details class="topic-group" id="topic-{group}" data-topic-group><summary>{esc(label)} / <span lang="de">{esc(de)}</span> <span class="topic-count">({len(group_entries)})</span></summary>\n<div class="cards">\n{cards}\n</div></details>')
+        groups.append(f'<details class="topic-group" id="topic-{group}" data-topic-group><summary>{esc(de)} <span class="topic-count">({len(group_entries)})</span></summary>\n<div class="cards">\n{cards}\n</div></details>')
     assert len(entries)==120 and len({c['id'] for c in entries+original})==134
-    preview_data['description']='Illustrative examples and study drafts, not canonical Build DNA. Each entry distinguishes shown examples from planned variants.'
+    preview_data['description']='Anschauungsbeispiele und Studienentwürfe, keine verbindliche Build DNA. Die Einträge unterscheiden gezeigte Beispiele und geplante Varianten.'
     preview_data['entries']=original+entries
     write('previews.json',dumps(preview_data))
     home=(ROOT/'index.html').read_text(encoding='utf-8')

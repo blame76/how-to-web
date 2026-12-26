@@ -1,4 +1,4 @@
-# Multi-select — Bauanregung (Entwurf)
+# Mehrfachauswahl — Bauanregung (Entwurf)
 
 Ziel: Erlaube mehrere Auswahlen, ohne die vorhandene Auswahl unklar zu machen.
 

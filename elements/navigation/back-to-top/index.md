@@ -1,4 +1,4 @@
-# Back to Top — Bauanregung (Entwurf)
+# Zurück nach oben — Bauanregung (Entwurf)
 
 Ziel: Ermögliche auf langen Seiten Rückkehr zum Anfang.
 

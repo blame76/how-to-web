@@ -1,4 +1,4 @@
-# Drag & Drop — Bauanregung (Entwurf)
+# Ziehen und Ablegen — Bauanregung (Entwurf)
 
 Ziel: Ermögliche eine Änderung der Reihenfolge oder Zuordnung.
 

@@ -1,30 +1,41 @@
-# how-to-web Form Submission
+# how-to-web – Formulare absenden
 
-> Machine-readable reconstruction guidance for the lifecycle from submit intent to a clear, recoverable outcome.
+> Führe Formulareingaben vom Absendevorhaben zu einem klaren Ergebnis, bewahre korrigierbare Eingaben, unterscheide durch Menschen behebbare Fehler von Dienstfehlern und definiere sichere Wiederherstellung bei ungewissem Ergebnis.
 
-## Primary
+## Verbindlicher Vertrag
 
-- [Build DNA](./build-dna.json): Canonical normative contract. Read this first.
-- [Pattern reference](./index.md): Concise explanation of flow, error classes and retry.
-- [Human reference](./): Interactive learning page.
-- [Research](./RESEARCH.md): Evidence and source reasoning.
+Rekonstruiere den Absendeablauf anhand dieser Build DNA, nicht anhand des Beispiel-Formularcodes. Kläre zuerst Aufgabe, Nebenwirkungen, maßgebliche Validierung, Antwortklassen und Sicherheit einer Wiederholung. Frage nach fehlenden Backend- oder Fachentscheidungen, statt sie zu erfinden.
 
-## Example
+Aufgabenfolgen, Ablauf- und Wiederherstellungsregeln, Einschränkungen und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit oder Bequemlichkeit.
 
-- [Contact message example](./examples/contact-message.html): Ordinary contact form used to demonstrate the lifecycle.
-- [Contact message data](./examples/contact-message.json): Demo-specific field and scenario data.
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-## Agent instruction
+## Ressourcen
 
-Do not copy the example form as the generic pattern.
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Interaktive Referenz](./)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktives Beispiel](./examples/contact-message.html)
+- [Beispieldaten](./examples/contact-message.json)
 
-First establish:
+## Einstiegspunkte für KI
 
-1. the task and side effects,
-2. authoritative server validation,
-3. which outcomes can occur,
-4. how entered values survive recoverable failure,
-5. whether retry is safe,
-6. how success and dynamic status are communicated.
+- Entwirf oder implementiere einen vollständigen Formular-Absendeablauf.
+- Prüfe ein bestehendes Formular auf fehlende Absendezustände und Wiederherstellung.
+- Erweitere ein natives Formular um asynchrones Absenden, ohne den grundlegenden Vertrag zu verlieren.
 
-Distinguish validation_error, submission_error and outcome_unknown. Ask for missing backend or domain decisions rather than inventing idempotency, CSRF or service behavior.
+## Abnahmekriterien
+
+- Aufgabe und Nebenwirkungen des Absendens sind ausdrücklich benannt.
+- Durch Menschen korrigierbare Validierungsfehler sind von Dienstfehlern unterscheidbar.
+- Serverseitige Validierung bleibt maßgeblich.
+- Bei behebbaren Fehlern bleiben eingegebene Werte erhalten.
+- Asynchrones Absenden zeigt einen klaren laufenden Zustand, ohne benötigte übermittelte Daten zu verlieren.
+- Vermeidung von Mehrfachauslösung während der Verarbeitung verwirft keine benötigten Formularwerte und verursacht keinen vermeidbaren Fokusverlust.
+- Die Oberfläche während der Verarbeitung erzeugt keine Mehrdeutigkeit zwischen sichtbaren Feldwerten und der bereits laufenden Anfrage.
+- Erfolg wird als abgeschlossene Aufgabe kommuniziert, nicht bloß als Transportstatus.
+- Ungewisse Ergebnisse werden nicht fälschlich als definitiver Fehlschlag beschrieben.
+- Wiederholungsverhalten ist ausdrücklich festgelegt; automatische Wiederholung wird für zustandsänderndes Absenden nicht als sicher vorausgesetzt.
+- Dynamische Statusänderungen sind barrierefrei zugänglich, ohne unnötig den Fokus zu verschieben.
+- Der Ablauf bleibt bei 320 CSS-Pixeln und 200 % Zoom verständlich.

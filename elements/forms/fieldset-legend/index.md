@@ -1,4 +1,4 @@
-# Fieldset & Legend — Bauanregung (Entwurf)
+# Feldgruppe und Gruppenbeschriftung — Bauanregung (Entwurf)
 
 Ziel: Verbinde zusammengehörige Felder mit einer verständlichen Gruppenfrage.
 

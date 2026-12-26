@@ -2,17 +2,17 @@
   "examples": [
     {
       "id": "premium-retail",
-      "label": "Premium Retail · Lunar Hoodie",
+      "label": "Bildorientierter Handel · Lunar Hoodie",
       "file": "premium-retail.html"
     },
     {
       "id": "technical-retail",
-      "label": "Technical Retail · Spec-forward",
+      "label": "Technischer Handel · Eigenschaften im Mittelpunkt",
       "file": "technical-retail.html"
     },
     {
       "id": "compact",
-      "label": "Compact · Dense Listing",
+      "label": "Kompakt · Kompakte Liste",
       "file": "compact.html"
     }
   ]

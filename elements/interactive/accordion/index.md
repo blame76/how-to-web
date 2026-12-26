@@ -1,4 +1,4 @@
-# Accordion — Bauanregung (Entwurf)
+# Aufklappgruppe (Akkordeon) — Bauanregung (Entwurf)
 
 Ziel: Reduziere sichtbaren Umfang, ohne wichtige Inhalte unauffindbar zu machen.
 

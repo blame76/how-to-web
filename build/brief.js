@@ -45,8 +45,8 @@ function clear(message) {
   byId('contract-summary').hidden = true;
   byId('decisions').hidden = true;
   byId('question-list').replaceChildren();
-  byId('review-checklist').replaceChildren(element('p','Select a contract to see its acceptance criteria.'));
-  byId('brief').value = message || 'Select a contract to generate a brief.';
+  byId('review-checklist').replaceChildren(element('p','Wähle einen Vertrag, um seine Abnahmekriterien zu sehen.'));
+  byId('brief').value = message || 'Wähle einen Vertrag, um eine Anleitung zu erstellen.';
   byId('export-status').textContent = '';
   byId('review-status').textContent = '';
   byId('review-fallback').hidden = true;
@@ -55,11 +55,11 @@ function clear(message) {
 function questionsFor(dna) {
   // Only surface existing contractual questions/data. No new required domain decisions.
   const groups = [
-    ['Pattern selection', dna.selection_gate?.question ? [dna.selection_gate.question] : []],
-    ['Task decision', dna.task_contract?.required_decisions],
-    ['Required data', dna.data_contract?.required],
-    ['Retry decision', dna.retry_contract?.required_decisions],
-    ['Page identity', dna.identity_contract?.required]
+    ['Musterauswahl', dna.selection_gate?.question ? [dna.selection_gate.question] : []],
+    ['Aufgabenentscheidung', dna.task_contract?.required_decisions],
+    ['Benötigte Daten', dna.data_contract?.required],
+    ['Entscheidung zur Wiederholung', dna.retry_contract?.required_decisions],
+    ['Seitenidentität', dna.identity_contract?.required]
   ];
   return groups.flatMap(([group, items]) => Array.isArray(items) ?
     items.filter(nonEmptyText).map(question => ({ group, question })) : []);
@@ -75,7 +75,7 @@ function renderQuestions(dna) {
     label.htmlFor = id;
     const input = document.createElement('textarea');
     input.id = id; input.rows = 2; input.maxLength = 1000;
-    input.placeholder = 'Unknown / ask before implementing';
+    input.placeholder = 'Unbekannt / vor Umsetzung nachfragen';
     field.append(label, input); area.append(field);
     return { ...question, input };
   });
@@ -88,8 +88,8 @@ function decisions() {
     group: q.group, question: q.question, answer: q.input.value.trim() || null
   }));
   const unresolved = [];
-  if (!goal) unresolved.push('Project goal / actual task');
-  if (!stack || stack === 'Other — specify in context' && !context) unresolved.push('Target technology or existing project');
+  if (!goal) unresolved.push('Projektziel / tatsächliche Aufgabe');
+  if (!stack || stack === 'Andere – im Kontext angeben' && !context) unresolved.push('Zieltechnik oder bestehendes Projekt');
   for (const answer of answers) if (!answer.answer) unresolved.push(answer.group + ': ' + answer.question);
   return { goal: goal || null, target_stack: stack || null, project_context: context || null, answers, unresolved };
 }
@@ -99,12 +99,12 @@ function updateBrief() {
   const selected = decisions();
   payload = makeBrief(current.dna, publishedRoot + current.entry.reference + 'build-dna.json', selected);
   byId('brief').value = formatBuildBrief(payload);
-  byId('open-decisions').textContent = selected.unresolved.length + ' open decision(s) included in the export.';
+  byId('open-decisions').textContent = selected.unresolved.length + ' offene Entscheidung(en) im Export.';
 }
 
 function reviewProgress() {
   const inputs = byId('review-checklist').querySelectorAll('input[type="checkbox"]');
-  byId('review-status').textContent = Array.from(inputs).filter(input => input.checked).length + ' of ' + inputs.length + ' checks marked reviewed.';
+  byId('review-status').textContent = Array.from(inputs).filter(input => input.checked).length + ' von ' + inputs.length + ' Prüfungen als geprüft markiert.';
 }
 
 function renderChecklist(dna) {
@@ -127,10 +127,10 @@ async function load(id) {
   clear();
   const entry = entries.get(id);
   if (!entry) {
-    byId('load-status').textContent = id ? 'Unknown contract. Select an available building block.' : 'Choose a building block.';
+    byId('load-status').textContent = id ? 'Unbekannter Vertrag. Wähle einen verfügbaren Baustein.' : 'Wähle einen Baustein.';
     return;
   }
-  byId('load-status').textContent = 'Loading canonical contract…';
+  byId('load-status').textContent = 'Verbindlicher Vertrag wird geladen …';
   try {
     const reference = new URL(entry.reference,root);
     const dna = await fetchCanonical(new URL('build-dna.json',reference),entry.id,controller.signal);
@@ -139,19 +139,19 @@ async function load(id) {
     current = { entry,dna };
     byId('contract-title').textContent = dna.title;
     byId('contract-purpose').textContent = dna.purpose;
-    byId('contract-status').textContent = 'Contract ' + dna.version + ' · ' + dna.status + '. Status is not a certification; review the target implementation.';
+    byId('contract-status').textContent = 'Vertrag ' + dna.version + ' · ' + dna.status + '. Der Status ist keine Zertifizierung; prüfe die Zielimplementierung.';
     byId('reference-link').href = reference;
     byId('contract-link').href = new URL('build-dna.json',reference);
     byId('specialized-link').hidden = !entry.specialized_builder;
     if (entry.specialized_builder) byId('specialized-link').href = new URL(entry.specialized_builder,root);
     byId('contract-summary').hidden = false;
     byId('decisions').hidden = false;
-    byId('load-status').textContent = 'Complete canonical contract loaded.';
+    byId('load-status').textContent = 'Vollständiger verbindlicher Vertrag geladen.';
     renderQuestions(dna); renderChecklist(dna); updateBrief(); setEnabled(true);
   } catch {
     if (controller.signal.aborted) return;
-    clear('The canonical contract could not be loaded or validated. No partial brief was generated.');
-    byId('load-status').textContent = 'Contract unavailable. Export disabled.';
+    clear('Der verbindliche Vertrag konnte nicht geladen oder validiert werden. Es wurde keine unvollständige Anleitung erstellt.');
+    byId('load-status').textContent = 'Vertrag nicht verfügbar. Export deaktiviert.';
   }
 }
 
@@ -170,8 +170,8 @@ async function init() {
     if (entries.has(requested)) select.value = requested;
     load(requested);
   } catch {
-    clear('The catalog is unavailable. No brief was generated.');
-    byId('load-status').textContent = 'Catalog unavailable. Read the original references instead.';
+    clear('Der Katalog ist nicht verfügbar. Es wurde keine Anleitung erstellt.');
+    byId('load-status').textContent = 'Katalog nicht verfügbar. Lies stattdessen die ursprünglichen Referenzen.';
   }
 }
 select.addEventListener('change', () => {
@@ -185,8 +185,8 @@ form.addEventListener('submit', event => event.preventDefault());
 
 byId('copy-brief').addEventListener('click', async () => {
   if (!payload) return;
-  if (await copyToClipboard(byId('brief').value)) byId('export-status').textContent = 'Build brief copied.';
-  else { byId('brief').focus(); byId('brief').select(); byId('export-status').textContent = 'Clipboard unavailable. Copy the selected text manually.'; }
+  if (await copyToClipboard(byId('brief').value)) byId('export-status').textContent = 'Bauanleitung kopiert.';
+  else { byId('brief').focus(); byId('brief').select(); byId('export-status').textContent = 'Zwischenablage nicht verfügbar. Kopiere den ausgewählten Text manuell.'; }
 });
 byId('download-brief').addEventListener('click', () => {
   if (payload) downloadText(current.dna.id + '-build-brief.md',byId('brief').value,'text/markdown;charset=utf-8');
@@ -197,11 +197,11 @@ byId('download-json').addEventListener('click', () => {
 byId('copy-review').addEventListener('click', async () => {
   if (!current) return;
   const review = formatReviewBrief(current.dna);
-  if (await copyToClipboard(review)) byId('review-status').textContent = 'Review brief copied.';
+  if (await copyToClipboard(review)) byId('review-status').textContent = 'Prüfanleitung kopiert.';
   else {
     byId('review-fallback').hidden = false;
     byId('review-text').value = review; byId('review-text').focus(); byId('review-text').select();
-    byId('review-status').textContent = 'Clipboard unavailable. Copy the selected review text manually.';
+    byId('review-status').textContent = 'Zwischenablage nicht verfügbar. Kopiere die ausgewählte Prüfanleitung manuell.';
   }
 });
 byId('download-review').addEventListener('click', () => {

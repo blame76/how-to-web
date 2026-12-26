@@ -1,8 +1,8 @@
 [
   {
     "id": "badge",
-    "title": "Badge",
-    "intent": "Label an item with a short status",
+    "title": "Statuskennzeichen",
+    "intent": "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
     "purpose": "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
     "guidance": "Text muss die Bedeutung tragen; ein Badge ist nicht automatisch ein Button.",
     "decision": "Welche Zustände gibt es wirklich, und wer liefert sie?",
@@ -12,8 +12,8 @@
   },
   {
     "id": "feature-list",
-    "title": "Feature List",
-    "intent": "Compare useful capabilities",
+    "title": "Eigenschaftenliste",
+    "intent": "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
     "purpose": "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
     "guidance": "Nutze eine Liste mit konsistentem Detailgrad; Symbole ergänzen den Text.",
     "decision": "Welche Eigenschaften sind nachweisbar und für die Zielgruppe relevant?",
@@ -23,8 +23,8 @@
   },
   {
     "id": "feed-item",
-    "title": "Feed Item",
-    "intent": "Summarize an update",
+    "title": "Feed-Beitrag",
+    "intent": "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
     "purpose": "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
     "guidance": "Autor und Zeit sind Inhalt, keine rein dekorativen Metadaten; vermeide erfundene Aktivitätszahlen.",
     "decision": "Welche Aktionen sind nötig und welche Daten sind öffentlich?",
@@ -34,8 +34,8 @@
   },
   {
     "id": "info-box",
-    "title": "Info Box",
-    "intent": "Explain a contextual detail",
+    "title": "Infokasten",
+    "intent": "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
     "purpose": "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
     "guidance": "Überschrift und Text nennen den Inhalt; nicht jede Info braucht eine Warnrolle.",
     "decision": "Ist die Information ergänzend, zwingend oder zeitkritisch?",
@@ -45,8 +45,8 @@
   },
   {
     "id": "ribbon-stoerer",
-    "title": "Ribbon / Störer",
-    "intent": "Highlight a temporary message",
+    "title": "Störer",
+    "intent": "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
     "purpose": "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
     "guidance": "Der Störer bleibt im Lesefluss; keine verdeckten Schaltflächen oder künstliche Dringlichkeit.",
     "decision": "Ist die Hervorhebung sachlich begründet, und wann entfällt sie?",
@@ -56,8 +56,8 @@
   },
   {
     "id": "search-result-item",
-    "title": "Search Result Item",
-    "intent": "Help people choose a search result",
+    "title": "Suchtreffer",
+    "intent": "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
     "purpose": "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
     "guidance": "Echte Ziele als Links; Ausschnitte dürfen keine falschen Aussagen über die Zielseite erzeugen.",
     "decision": "Welche Metadaten und Trefferkontexte sind verfügbar?",
@@ -67,8 +67,8 @@
   },
   {
     "id": "stat-kpi",
-    "title": "Stat / KPI",
-    "intent": "Explain a measured value",
+    "title": "Kennzahl (KPI)",
+    "intent": "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
     "purpose": "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
     "guidance": "Ohne Ausgangsdaten keine Trends behaupten; Zahlen niemals nur durch Farbe interpretieren lassen.",
     "decision": "Was wird gemessen, wie definiert und wann aktualisiert?",
@@ -78,8 +78,8 @@
   },
   {
     "id": "tag-chip",
-    "title": "Tag / Chip",
-    "intent": "Classify content with tags",
+    "title": "Schlagwort",
+    "intent": "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
     "purpose": "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
     "guidance": "Statische Tags und interaktive Filter dürfen nicht gleich behandelt werden; bei Entfernung braucht es einen benannten Button.",
     "decision": "Sind Tags Information, Filter oder entfernbare Auswahl?",
@@ -89,8 +89,8 @@
   },
   {
     "id": "timeline-item",
-    "title": "Timeline Item",
-    "intent": "Explain an event in time",
+    "title": "Chronikeintrag",
+    "intent": "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
     "purpose": "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
     "guidance": "Das Datum ist maschinenlesbar; Reihenfolge ist auch ohne Verbindungslinie verständlich.",
     "decision": "Welche Zeitzone und welche Sortierung gelten?",

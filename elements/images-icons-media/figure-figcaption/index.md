@@ -1,4 +1,4 @@
-# Figure & Figcaption — Bauanregung (Entwurf)
+# Abbildung und Bildunterschrift — Bauanregung (Entwurf)
 
 Ziel: Verbinde eine Abbildung mit erklärender Bildunterschrift.
 

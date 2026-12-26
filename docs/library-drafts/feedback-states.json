@@ -1,8 +1,8 @@
 [
   {
     "id": "empty-state",
-    "title": "Empty State",
-    "intent": "Help people recover from no results",
+    "title": "Leerer Zustand",
+    "intent": "Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.",
     "purpose": "Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.",
     "guidance": "Keine Daten, keine Suchtreffer und Ladefehler sind verschiedene Zustände.",
     "decision": "Ist die Liste tatsächlich leer oder wurde sie nicht geladen?",
@@ -12,8 +12,8 @@
   },
   {
     "id": "error-summary",
-    "title": "Error Summary",
-    "intent": "Show all form errors in one place",
+    "title": "Fehlerübersicht",
+    "intent": "Fasse Fehler zusammen und ermögliche gezielte Korrektur.",
     "purpose": "Fasse Fehler zusammen und ermögliche gezielte Korrektur.",
     "guidance": "Verlinke betroffene Felder; die Meldungen bleiben zusätzlich direkt an ihnen verständlich. Nach fehlgeschlagener Bestätigung Fokus sinnvoll führen.",
     "decision": "Welche Fehler kommen vom Server und welche vom Eingabefeld?",
@@ -23,8 +23,8 @@
   },
   {
     "id": "inline-validation",
-    "title": "Inline Validation",
-    "intent": "Explain an input error beside the field",
+    "title": "Prüfung am Eingabefeld",
+    "intent": "Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.",
     "purpose": "Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.",
     "guidance": "Validiere zu einem passenden Zeitpunkt, nicht bei jedem unvollständigen Tastendruck; verbinde Fehlertext mit dem Feld.",
     "decision": "Wann gilt eine Eingabe als abgeschlossen?",
@@ -34,8 +34,8 @@
   },
   {
     "id": "loading-spinner",
-    "title": "Loading Spinner",
-    "intent": "Indicate that work is in progress",
+    "title": "Ladeanzeige",
+    "intent": "Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.",
     "purpose": "Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.",
     "guidance": "Ein beschrifteter Ladezustand ist verständlicher als ein alleiniger rotierender Kreis; bei langen Wartezeiten Abbruch erwägen.",
     "decision": "Ist ein bestimmter Fortschritt messbar oder nur ein unbestimmter Zustand?",
@@ -45,8 +45,8 @@
   },
   {
     "id": "notification",
-    "title": "Notification",
-    "intent": "Present a persistent notification",
+    "title": "Benachrichtigung",
+    "intent": "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
     "purpose": "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
     "guidance": "Priorität und Lebensdauer sind fachliche Entscheidungen; nicht jede neue Nachricht muss den Fokus verschieben.",
     "decision": "Welche Meldungen bleiben erhalten und welche dürfen verschwinden?",
@@ -56,8 +56,8 @@
   },
   {
     "id": "progress-bar",
-    "title": "Progress Bar",
-    "intent": "Show measurable completion",
+    "title": "Fortschrittsbalken",
+    "intent": "Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.",
     "purpose": "Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.",
     "guidance": "Nutze eine beschriftete Fortschrittsanzeige; erfinde keine Prozentwerte bei unbestimmter Dauer.",
     "decision": "Wie wird Fortschritt gemessen, und was bedeutet 100 Prozent?",
@@ -67,8 +67,8 @@
   },
   {
     "id": "skeleton",
-    "title": "Skeleton",
-    "intent": "Preview the space of loading content",
+    "title": "Ladeplatzhalter",
+    "intent": "Reserviere beim Laden Platz für die spätere Darstellung.",
     "purpose": "Reserviere beim Laden Platz für die spätere Darstellung.",
     "guidance": "Platzhalter dürfen nicht als echte Inhalte oder interaktive Elemente angekündigt werden; Ladeinformation bleibt verständlich.",
     "decision": "Ist der spätere Aufbau hinreichend vorhersehbar?",
@@ -78,8 +78,8 @@
   },
   {
     "id": "success-message",
-    "title": "Success Message",
-    "intent": "Communicate a confirmed result",
+    "title": "Erfolgsmeldung",
+    "intent": "Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.",
     "purpose": "Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.",
     "guidance": "Der sichtbare Text benennt das Ergebnis; bei unklarem Ausgang keine Erfolgsmeldung formulieren.",
     "decision": "Was ist die verbindliche Erfolgsbestätigung?",
@@ -89,8 +89,8 @@
   },
   {
     "id": "toast",
-    "title": "Toast",
-    "intent": "Give brief non-blocking feedback",
+    "title": "Kurzmeldung (Toast)",
+    "intent": "Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.",
     "purpose": "Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.",
     "guidance": "Wichtige Informationen und notwendige Aktionen brauchen einen dauerhaften erreichbaren Ort; kein erzwungener Fokuswechsel.",
     "decision": "Welche Meldung ist kurzlebig und welche braucht Wiederauffindbarkeit?",

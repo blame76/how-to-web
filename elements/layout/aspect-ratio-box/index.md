@@ -1,4 +1,4 @@
-# Aspect Ratio Box — Bauanregung (Entwurf)
+# Fläche mit festem Seitenverhältnis — Bauanregung (Entwurf)
 
 Ziel: Reserviere Platz für ein Medium, bevor es geladen ist.
 

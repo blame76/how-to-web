@@ -1,33 +1,48 @@
-# how-to-web Mega Menu
+# how-to-web – Großes Navigationsmenü (Mega-Menü)
 
-> Reconstruction guidance for the how-to-web Mega Menu organism.
+> Mache zahlreiche Navigationsziele in überschaubaren Gruppen zugänglich, wenn ein einfaches Aufklappmenü nicht genug Hierarchie oder Überblick bietet.
 
-Use [Build DNA](./build-dna.json) as the normative contract. If the pattern itself has not yet been justified, evaluate the Build DNA `selection_gate` before implementation. Examples demonstrate different information architectures; they do not replace the contract.
+## Verbindlicher Vertrag
 
-## Primary
+Nutze vor der Rekonstruktion selection_gate (Auswahlprüfung), wenn die Musterwahl noch offen ist. Gehe nicht davon aus, dass ein Mega-Menü gerechtfertigt ist, nur weil es genannt wurde. Ist die Wahl getroffen, rekonstruiere anhand dieser Build DNA, statt Referenz-HTML zu kopieren. Bewahre Navigationssemantik und Informationshierarchie. Frage nach fehlenden Entscheidungen zu Informationsarchitektur, Überfahren und Schließen, statt sie zu erfinden.
 
-- [Build DNA](./build-dna.json)
-- [Mega Menu reference](./index.md)
-- [Research](./RESEARCH.md)
-- [Human reference](./)
+Zweck, Einschränkungen, Verhalten und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.
 
-## Variants
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- [Grouped Links data](./examples/grouped-links.json)
-- [Grouped Links example](./examples/grouped-links.html)
-- [Task Based data](./examples/task-based.json)
-- [Task Based example](./examples/task-based.html)
-- [Featured Content data](./examples/featured-content.json)
-- [Featured Content example](./examples/featured-content.html)
+## Ressourcen
 
-## Platform note
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktive Referenz](./)
+- [Beispieldaten](./examples/grouped-links.json)
+- [Interaktives Beispiel](./examples/grouped-links.html)
+- [Beispieldaten](./examples/task-based.json)
+- [Interaktives Beispiel](./examples/task-based.html)
+- [Beispieldaten](./examples/featured-content.json)
+- [Interaktives Beispiel](./examples/featured-content.html)
 
-The Popover API is a valid current implementation option for overlay panels, but it is not the normative contract. A conventional disclosure implementation is equally valid when it preserves the same semantics, focus and dismiss behavior.
+## Einstiegspunkte für KI
 
-## Selection before implementation
+- Prüfe vor der Umsetzung, ob ein Mega-Menü gerechtfertigt ist.
+- Baue ein allgemeines Mega-Menü.
+- Baue die nach Kategorien gruppierte Variante.
+- Baue die aufgabenorientierte Variante.
+- Baue die Variante mit hervorgehobenen Inhalten.
+- Passe den Mega-Menü-Vertrag an bestehende Navigation an.
 
-Do not assume that a named Mega Menu is automatically the right navigation pattern. When pattern choice is still open, compare it with the simplest credible alternative using the same information architecture. There is no universal link-count threshold.
+## Abnahmekriterien
 
-## Agent instruction
-
-Preserve site-navigation semantics, link-vs-trigger distinction, group hierarchy, disclosure state, click/tap baseline, Escape behavior, normal Tab order, current-page semantics and responsive information architecture. Do not invent hover or navigation destinations.
+- Der Einsatz eines Mega-Menüs lässt sich gegenüber einer glaubwürdigen einfacheren Alternative begründen, oder die Musterwahl wird ausdrücklich als bereits entschieden behandelt.
+- Übliche Seitennavigation verwendet Navigations-, Link- und Aufklappsemantik statt ARIA-Menü- oder Menubar-Rollen.
+- Jedes Menüfeld lässt sich per Klick, Touch und Tastatur ohne Überfahren öffnen.
+- aria-expanded entspricht dem sichtbaren Öffnungszustand.
+- Escape schließt das offene Menüfeld und gibt den Fokus an dessen Auslöser zurück.
+- Wenn der Fokus die Navigation vollständig verlässt, schließt das geöffnete Menüfeld.
+- Normale Tab- und Shift+Tab-Navigation bleibt verfügbar.
+- In den dokumentierten Varianten ist höchstens ein großes Menüfeld gleichzeitig geöffnet.
+- Der aktuelle Seitenzustand wird am Ziellink, nicht am Auslöser gekennzeichnet.
+- Gruppierte Links bleiben gut erfassbar und semantisch strukturiert.
+- Mobil bleibt dieselbe Informationsarchitektur erhalten.
+- Die Navigation bleibt bei 320 CSS-Pixeln und 200 % Zoom nutzbar.

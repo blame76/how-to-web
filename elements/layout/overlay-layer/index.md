@@ -1,4 +1,4 @@
-# Overlay Layer — Bauanregung (Entwurf)
+# Überlagerung — Bauanregung (Entwurf)
 
 Ziel: Lege Informationen über eine Fläche, wenn der Inhalt dadurch verständlicher wird.
 

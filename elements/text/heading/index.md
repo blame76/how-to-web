@@ -1,4 +1,4 @@
-# Heading — Bauanregung (Entwurf)
+# Überschrift — Bauanregung (Entwurf)
 
 Ziel: Gliedere Inhalt durch aussagekräftige Überschriften.
 

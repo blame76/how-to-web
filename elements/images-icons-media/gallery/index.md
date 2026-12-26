@@ -1,4 +1,4 @@
-# Gallery — Bauanregung (Entwurf)
+# Galerie — Bauanregung (Entwurf)
 
 Ziel: Stelle mehrere Medien übersichtlich dar, ohne einen Karussellzwang.
 

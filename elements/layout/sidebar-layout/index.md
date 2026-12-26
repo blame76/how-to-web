@@ -1,4 +1,4 @@
-# Sidebar Layout — Bauanregung (Entwurf)
+# Layout mit Seitenleiste — Bauanregung (Entwurf)
 
 Ziel: Kombiniere Hauptinhalt und ergänzende Seitenleiste.
 

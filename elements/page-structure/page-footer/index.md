@@ -1,4 +1,4 @@
-# Page Footer — Bauanregung (Entwurf)
+# Seitenfuß — Bauanregung (Entwurf)
 
 Ziel: Schließe eine Seite mit relevanten Zusatzinformationen ab.
 

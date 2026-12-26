@@ -2,17 +2,17 @@
   "examples": [
     {
       "id": "editorial-story",
-      "label": "Editorial / Visual Story",
+      "label": "Redaktionelle Bildgeschichte",
       "file": "editorial-story.html"
     },
     {
       "id": "content-rail",
-      "label": "Content Rail",
+      "label": "Inhaltsleiste",
       "file": "content-rail.html"
     },
     {
       "id": "media-gallery",
-      "label": "Media Gallery",
+      "label": "Mediengalerie",
       "file": "media-gallery.html"
     }
   ]

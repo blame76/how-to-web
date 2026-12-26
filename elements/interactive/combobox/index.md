@@ -1,87 +1,87 @@
-# Combobox
+# Kombinationsfeld (Combobox)
 
-> An editable Combobox is an input plus a controlled popup of candidate values. The difficult part is not the dropdown — it is the state contract.
+> Ein editierbares Kombinationsfeld verbindet ein Eingabefeld mit einer gesteuerten Vorschlagseinblendung. Die Schwierigkeit liegt nicht im Aufklappen, sondern im Zustandsvertrag.
 
-## Decide before building custom ARIA
+## Prüfen, bevor eigene ARIA-Steuerung entsteht
 
-Use the [Build DNA selection gate](./build-dna.json).
+Nutze die [Auswahlprüfung in der Build DNA](./build-dna.json).
 
-### Prefer a native select when
+### Natives select bevorzugen, wenn
 
-- valid values are closed and known,
-- the user selects one existing value,
-- custom text filtering is not required.
+- gültige Werte begrenzt und bekannt sind,
+- der Nutzer einen vorhandenen Wert auswählt,
+- keine eigene Textfilterung erforderlich ist.
 
-### Consider datalist when
+### datalist erwägen, wenn
 
-- arbitrary text remains valid,
-- suggestions are simple,
-- the target browser and assistive-technology matrix has been tested.
+- beliebiger Text gültig bleibt,
+- Vorschläge einfach sind,
+- Zielbrowser und assistive Technologien getestet wurden.
 
-`datalist` currently has meaningful styling/support/accessibility limitations, so it is not a universal shortcut.
+`datalist` weist derzeit relevante Einschränkungen bei Gestaltung, Unterstützung und Barrierefreiheit auf und ist daher keine universelle Abkürzung.
 
-### Build a custom editable Combobox when
+### Eigenes editierbares Kombinationsfeld bauen, wenn
 
-the task genuinely needs controlled query filtering, active suggestion state, an explicit free-text/restricted value policy, or a controlled listbox popup.
+die Aufgabe wirklich gesteuerte Abfragefilterung, einen aktiven Vorschlagszustand, eine ausdrückliche Regel für freien Text bzw. eingeschränkte Werte oder eine kontrollierte Listbox-Einblendung benötigt.
 
-Visual styling by itself is not sufficient justification.
+Visuelle Gestaltung allein genügt nicht als Rechtfertigung.
 
-## The state contract
+## Zustandsvertrag
 
-Do not collapse these states:
+Vermische diese Zustände nicht:
 
-- **query** — text currently in the input,
-- **popup_open** — whether suggestions are visible,
-- **active_option** — the currently navigated suggestion,
-- **selected_value** — the explicitly committed value,
-- **value_policy** — free text or restricted list value.
+- **query** – aktueller Text im Eingabefeld,
+- **popup_open** – Sichtbarkeit der Vorschläge,
+- **active_option** – aktuell angesteuerter Vorschlag,
+- **selected_value** – ausdrücklich übernommener Wert,
+- **value_policy** – freier Text oder eingeschränkter Listenwert.
 
-An active option is not automatically selected.
+Eine aktive Option ist nicht automatisch übernommen.
 
-## Baseline behavior
+## Grundverhalten
 
-This reference uses **list autocomplete with manual selection**.
+Diese Referenz nutzt **Listenvervollständigung mit manueller Auswahl**.
 
-- typing filters suggestions,
-- no suggestion becomes selected merely because it is first,
-- DOM focus remains on the input,
-- `aria-activedescendant` represents the active option,
-- Arrow Down/Up changes the active option,
-- Enter commits it,
-- Escape closes without committing it,
-- Tab stays normal focus navigation,
-- native text-editing keys remain native.
+- Tippen filtert Vorschläge.
+- Kein Vorschlag wird allein deshalb ausgewählt, weil er an erster Stelle steht.
+- DOM-Fokus bleibt im Eingabefeld.
+- `aria-activedescendant` repräsentiert die aktive Option.
+- Pfeil nach unten/oben ändert die aktive Option.
+- Enter übernimmt sie.
+- Escape schließt, ohne sie zu übernehmen.
+- Tab bleibt normale Fokusnavigation.
+- Native Textbearbeitungstasten bleiben unverändert.
 
-## Value policies
+## Wertregeln
 
-### Free Text Suggestions
+### Freier Text (Free Text Suggestions)
 
-Suggestions help, but unlisted text may remain the field value.
+Vorschläge helfen, aber nicht gelisteter Text darf der Feldwert bleiben.
 
-### Restricted Selection
+### Eingeschränkte Auswahl (Restricted Selection)
 
-Typing filters known values, but only an explicitly committed listed option is valid.
+Tippen filtert bekannte Werte; nur ein ausdrücklich übernommener Listenwert ist gültig.
 
-### Rich Suggestions
+### Erweiterte Vorschläge (Rich Suggestions)
 
-Options may display secondary metadata while still acting as one selectable value. If independent controls/cells are required inside each result, this listbox variant is no longer the right popup contract.
+Optionen können zusätzliche Metadaten zeigen und bleiben jeweils ein auswählbarer Wert. Sind unabhängige Bedienelemente oder Zellen innerhalb jedes Ergebnisses erforderlich, passt diese Listbox-Variante nicht mehr.
 
-## Build first from the DNA
+## Zuerst anhand der Build DNA bauen
 
 - [Build DNA](./build-dna.json)
-- [Agent discovery](./llms.txt)
-- [Human reference](./)
-- [Research](./RESEARCH.md)
+- [Agentenreferenz](./llms.txt)
+- [Interaktive Referenz](./)
+- [Recherche](./RESEARCH.md)
 
-## Coding-agent entry points
+## Einstiege für KI
 
-The Build DNA is normative:
+Build DNA ist verbindlich:
 
-- pattern selection: select vs datalist vs Combobox,
-- generic editable Combobox,
-- Free Text Suggestions,
-- Restricted Selection,
-- Rich Suggestions,
-- adaptation into an existing project.
+- Musterauswahl: select, datalist oder Kombinationsfeld,
+- allgemeines editierbares Kombinationsfeld,
+- freie Texteingabe,
+- eingeschränkte Auswahl,
+- erweiterte Vorschläge,
+- Anpassung an ein bestehendes Projekt.
 
-Do not infer value policy, automatic selection or submission behavior from appearance.
+Leite Wertregel, automatische Auswahl oder Absendeverhalten nicht aus dem Aussehen ab.

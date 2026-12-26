@@ -1,4 +1,4 @@
-# Article — Bauanregung (Entwurf)
+# Artikel — Bauanregung (Entwurf)
 
 Ziel: Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.
 

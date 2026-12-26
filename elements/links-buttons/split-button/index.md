@@ -1,4 +1,4 @@
-# Split Button — Bauanregung (Entwurf)
+# Geteilte Schaltfläche — Bauanregung (Entwurf)
 
 Ziel: Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.
 

@@ -7,6 +7,12 @@ The project helps humans specify, build and review web functionality with any co
 - CONTRIBUTING.md and, for an open call, open-calls/tasks.json.
 - Read the canonical build-dna.json for a feature before its examples or source implementation. Use catalog.json to discover the eight current references; the shared JSON Schema is structural only.
 
+## Public language policy
+- German is the sole editorial language of the public website: navigation, labels, descriptions, examples, help, accessible names, status messages, and learning content.
+- All user-facing AI prompts, exported build/review briefs and human-readable Build DNA values must be written in clear German. Retain technical terms when needed for precision; explain unfamiliar terms in German.
+- Keep existing machine-readable keys, IDs, enum values, paths, URLs, standards, API names and code stable. Internal maintenance documentation and implementation code may remain English. Do not introduce a parallel English website or language switch.
+- Update canonical sources and generators, regenerate transport copies, and test the German user-facing output rather than merely translating HTML.
+
 ## Work rules
 - Work on the requested task only. Branch from the latest reviewed main; no unsolicited refactors, dependencies, token spend or deployment.
 - Keep the canonical JSON normative; never hand-edit generated inline Build DNA. Run the existing sync tool if the canonical source changes and investigate drift.

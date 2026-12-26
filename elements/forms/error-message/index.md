@@ -1,4 +1,4 @@
-# Error Message — Bauanregung (Entwurf)
+# Fehlermeldung — Bauanregung (Entwurf)
 
 Ziel: Beschreibe den konkreten Fehler und eine Korrekturmöglichkeit.
 

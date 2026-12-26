@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "critical-interruption",
-      "label": "Critical Interruption",
+      "label": "Kritische Unterbrechung",
       "example": null
     },
     {
       "id": "confirmation",
-      "label": "Confirmation",
+      "label": "Bestätigung",
       "example": "../index.html#example"
     },
     {
       "id": "focused-task",
-      "label": "Focused Task",
+      "label": "Gezielte Aufgabe",
       "example": null
     }
   ],

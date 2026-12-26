@@ -1,4 +1,4 @@
-# Divider — Bauanregung (Entwurf)
+# Trennlinie — Bauanregung (Entwurf)
 
 Ziel: Markiere einen verständlichen Übergang zwischen Inhaltsgruppen.
 

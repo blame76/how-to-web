@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "navigation-drawer",
-      "label": "Navigation Drawer",
+      "label": "Navigationsleiste",
       "example": "../index.html#example"
     },
     {
       "id": "filter-drawer",
-      "label": "Filter Drawer",
+      "label": "Filterleiste",
       "example": null
     },
     {
       "id": "details-drawer",
-      "label": "Details Drawer",
+      "label": "Detailleiste",
       "example": null
     }
   ],

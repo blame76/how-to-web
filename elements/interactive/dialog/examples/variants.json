@@ -5,7 +5,7 @@
   "variants": [
     {
       "id": "information",
-      "label": "Information / Long Content",
+      "label": "Informationen / längere Inhalte",
       "description": "Strukturierter Inhalt; Initialfokus auf einen statischen Startpunkt.",
       "example": "information.html",
       "status": "ready"
@@ -19,7 +19,7 @@
     },
     {
       "id": "confirmation",
-      "label": "Destructive Confirmation",
+      "label": "Destruktive Bestätigung",
       "description": "Schwer rückgängig zu machende Aktion; Initialfokus auf Cancel.",
       "example": "confirmation.html",
       "status": "ready"

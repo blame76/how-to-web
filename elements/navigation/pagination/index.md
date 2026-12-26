@@ -1,4 +1,4 @@
-# Pagination — Bauanregung (Entwurf)
+# Seitennavigation — Bauanregung (Entwurf)
 
 Ziel: Teile große Ergebnismengen in nachvollziehbare Seiten.
 

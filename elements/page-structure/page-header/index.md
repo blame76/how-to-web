@@ -1,4 +1,4 @@
-# Page Header — Bauanregung (Entwurf)
+# Seitenkopf — Bauanregung (Entwurf)
 
 Ziel: Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.
 

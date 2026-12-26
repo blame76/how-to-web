@@ -5,19 +5,19 @@
   "variants": [
     {
       "id": "premium-retail",
-      "label": "Premium Retail",
+      "label": "Bildorientierter Handel",
       "example": "premium-retail.html",
       "status": "ready"
     },
     {
       "id": "technical-retail",
-      "label": "Technical Retail",
+      "label": "Technischer Handel",
       "example": "technical-retail.html",
       "status": "ready"
     },
     {
       "id": "compact",
-      "label": "Compact",
+      "label": "Kompakt",
       "example": "compact.html",
       "status": "ready"
     }

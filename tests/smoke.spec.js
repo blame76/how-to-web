@@ -1,13 +1,13 @@
 const { test, expect } = require('@playwright/test');
 
 const references = [
-  ['/blocks/product-card/', 'Product Card'],
-  ['/elements/navigation/navbar/', 'Navbar'],
-  ['/elements/interactive/carousel/', 'Carousel'],
+  ['/blocks/product-card/', 'Produktkarte'],
+  ['/elements/navigation/navbar/', 'Hauptnavigation (Navbar)'],
+  ['/elements/interactive/carousel/', 'Karussell'],
   ['/elements/interactive/dialog/', 'Dialog'],
-  ['/elements/navigation/mega-menu/', 'Mega Menu'],
-  ['/elements/interactive/combobox/', 'Combobox'],
-  ['/patterns/form-submission/', 'Form Submission'],
+  ['/elements/navigation/mega-menu/', 'Großes Navigationsmenü (Mega-Menü)'],
+  ['/elements/interactive/combobox/', 'Kombinationsfeld (Combobox)'],
+  ['/patterns/form-submission/', 'Formulare absenden'],
 ];
 
 for (const [path, heading] of references) {

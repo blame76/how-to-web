@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "single-image",
-      "label": "Single Image",
+      "label": "Einzelbild",
       "example": "../index.html#example"
     },
     {
       "id": "gallery",
-      "label": "Gallery",
+      "label": "Galerie",
       "example": null
     },
     {
       "id": "media-detail",
-      "label": "Media Detail",
+      "label": "Mediendetail",
       "example": null
     }
   ],

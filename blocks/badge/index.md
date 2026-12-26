@@ -1,4 +1,4 @@
-# Badge — Bauanregung (Entwurf)
+# Statuskennzeichen — Bauanregung (Entwurf)
 
 Ziel: Kennzeichne einen nachvollziehbaren Status direkt am Objekt.
 

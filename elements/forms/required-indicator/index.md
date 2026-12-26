@@ -1,4 +1,4 @@
-# Required Indicator — Bauanregung (Entwurf)
+# Pflichtfeldkennzeichnung — Bauanregung (Entwurf)
 
 Ziel: Kennzeichne Pflichtangaben vor der Eingabe sichtbar und programmatisch.
 

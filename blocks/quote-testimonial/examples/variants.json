@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "portrait",
-      "label": "Portrait",
+      "label": "Porträt",
       "example": null
     },
     {
       "id": "text-only",
-      "label": "Text Only",
+      "label": "Nur Text",
       "example": "../index.html#example"
     },
     {
       "id": "attribution-led",
-      "label": "Attribution Led",
+      "label": "Quellenorientiert",
       "example": null
     }
   ],

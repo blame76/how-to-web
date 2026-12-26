@@ -1,4 +1,4 @@
-# Error Summary — Bauanregung (Entwurf)
+# Fehlerübersicht — Bauanregung (Entwurf)
 
 Ziel: Fasse Fehler zusammen und ermögliche gezielte Korrektur.
 

@@ -1,4 +1,4 @@
-# Toggle Button — Bauanregung (Entwurf)
+# Umschalttaste — Bauanregung (Entwurf)
 
 Ziel: Schalte einen stabil benannten Zustand um, zum Beispiel Auswahl oder Darstellung.
 

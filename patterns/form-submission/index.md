@@ -1,91 +1,91 @@
-# Form Submission
+# Formulare absenden
 
-> A form is not finished when the user presses Submit. It is finished when the outcome is clear and the next step is safe.
+> Ein Formularvorgang ist nicht abgeschlossen, wenn jemand auf Absenden klickt. Er ist abgeschlossen, wenn das Ergebnis klar und der nächste Schritt sicher ist.
 
-## What this pattern covers
+## Umfang dieses Ablaufmusters
 
-This pattern starts at **submit intent** and follows the task until a clear outcome:
+Das Muster beginnt mit dem **Absendevorhaben** und begleitet die Aufgabe bis zu einem klaren Ergebnis:
 
-- input can be corrected,
-- valid data can be submitted,
-- the user can see when work is in progress,
-- success is explicit,
-- validation failure is not confused with service failure,
-- retry is defined instead of guessed.
+- Eingaben können korrigiert werden.
+- Gültige Daten können übermittelt werden.
+- Menschen erkennen, wenn Verarbeitung läuft.
+- Erfolg ist ausdrücklich benannt.
+- Validierungsfehler werden nicht mit Dienstfehlern verwechselt.
+- Wiederholungsverhalten wird definiert, nicht erraten.
 
-The contact form in the human reference is only a demonstration. It is not the generic contract.
+Das Kontaktformular der interaktiven Referenz ist nur eine Demonstration. Es ist nicht der allgemeine Vertrag.
 
-## The core flow
+## Kernablauf
 
 ```text
-editing
-  ├─ invalid → correction → editing
-  └─ submitting
-       ├─ success
-       ├─ validation_error → correction
-       ├─ submission_error → recovery
-       └─ outcome_unknown → domain-specific recovery
+editing (Eingabe)
+  ├─ invalid (ungültig) → Korrektur → editing
+  └─ submitting (wird verarbeitet)
+       ├─ success (Erfolg)
+       ├─ validation_error → Korrektur
+       ├─ submission_error → Wiederherstellung
+       └─ outcome_unknown → fachliche Klärung
 ```
 
-Not every implementation needs to render every state visually. A normal server-rendered form may let the browser handle navigation while an asynchronous enhancement makes `submitting` visible.
+Nicht jede Implementierung muss jeden Zustand sichtbar darstellen. Bei einem normalen serverseitig gerenderten Formular kann der Browser die Navigation übernehmen, während eine asynchrone Erweiterung `submitting` sichtbar macht.
 
-## Four outcomes people should be able to distinguish
+## Vier unterscheidbare Ergebnisse
 
-### Success
+### Erfolg
 
-The task completed. Tell the user what happened in task language.
+Die Aufgabe ist abgeschlossen. Informiere Menschen in der Sprache der Aufgabe darüber, was passiert ist.
 
-### Validation error
+### Validierungsfehler
 
-Something in the submitted data can be corrected by the user. Identify the problem and preserve entered values.
+Etwas in den übermittelten Daten kann der Nutzer korrigieren. Benenne das Problem und erhalte die Eingabewerte.
 
-### Submission error
+### Absende- oder Dienstfehler
 
-The data may be fine, but the service could not complete the task. Do not blame a form field for a server problem.
+Die Daten können korrekt sein, aber der Dienst konnte die Aufgabe nicht abschließen. Mache kein Formularfeld für ein Serverproblem verantwortlich.
 
-### Outcome unknown
+### Ungewisser Ausgang
 
-The client lost certainty about whether the server completed the action. Do not automatically claim failure or encourage an unsafe retry.
+Der Client kann nicht mehr sicher feststellen, ob der Server die Aktion abgeschlossen hat. Behaupte nicht automatisch einen Fehlschlag und empfehle keine unsichere Wiederholung.
 
-## Validation
+## Validierung
 
-Client-side validation helps the user.
+Clientseitige Validierung hilft Menschen.
 
-Server-side validation remains authoritative.
+Serverseitige Validierung bleibt maßgeblich.
 
-Native HTML validation, fully controlled server-rendered validation and enhanced validation can all be valid choices. Timing and presentation should be deliberate rather than copied as a universal rule.
+Native HTML-Validierung, vollständig gesteuerte serverseitig gerenderte Validierung und erweiterte Validierung können gültige Optionen sein. Wähle Zeitpunkt und Darstellung bewusst, statt eine vermeintlich universelle Regel zu kopieren.
 
-## Submission
+## Absenden
 
-Use the semantics of the task:
+Nutze die Semantik der Aufgabe:
 
-- GET for retrieval/search-like tasks without intended side effects.
-- POST for typical state-changing submissions.
+- GET für Abruf-/Suchaufgaben ohne beabsichtigte Nebenwirkungen.
+- POST für typische zustandsändernde Vorgänge.
 
-Native form submission is a useful baseline. Asynchronous submission is an enhancement that creates extra visible state and error handling; it must not silently change the underlying task contract.
+Natives Absenden ist eine nützliche Grundlage. Asynchrones Absenden ist eine Erweiterung mit zusätzlichen sichtbaren Zuständen und Fehlerbehandlung; sie darf den zugrunde liegenden Aufgabenvertrag nicht stillschweigend ändern.
 
-## Retry and duplicates
+## Wiederholung und Duplikate
 
-A disabled button is not a complete duplicate-submission strategy.
+Eine deaktivierte Schaltfläche ist keine vollständige Strategie gegen mehrfaches Absenden.
 
-For state-changing requests, decide whether repeated processing is harmless, whether the server can deduplicate, and what the user should do when the result is uncertain.
+Entscheide für zustandsändernde Anfragen, ob wiederholte Verarbeitung unschädlich ist, ob der Server Duplikate erkennen kann und was Menschen bei ungewissem Ergebnis tun sollen.
 
-## Accessibility
+## Barrierefreiheit
 
-The flow must make errors, progress and completion understandable without relying only on visual styling.
+Der Ablauf muss Fehler, Fortschritt und Abschluss verständlich machen, ohne sich ausschließlich auf visuelle Gestaltung zu stützen.
 
-For dynamic flows:
+Bei dynamischen Abläufen:
 
-- status changes should be programmatically exposed,
-- focus behavior after errors should be deliberate,
-- error messages should identify the problem in text,
-- recoverable errors should keep the user's input.
+- Statusänderungen sollen programmatisch erkennbar sein.
+- Fokusverhalten nach Fehlern bewusst gestalten.
+- Fehlermeldungen sollen das Problem in Text beschreiben.
+- Bei behebbaren Fehlern sollen die Eingaben erhalten bleiben.
 
 ## Build DNA
 
 - [Build DNA](./build-dna.json)
-- [Agent discovery](./llms.txt)
-- [Human reference](./)
-- [Research](./RESEARCH.md)
+- [Agentenreferenz](./llms.txt)
+- [Interaktive Referenz](./)
+- [Recherche](./RESEARCH.md)
 
-The Build DNA is normative. Research, examples and explanatory prose are informative unless the contract explicitly incorporates them.
+Build DNA ist verbindlich. Recherche, Beispiele und erläuternde Texte sind informativ, sofern der Vertrag sie nicht ausdrücklich einbezieht.

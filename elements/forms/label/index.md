@@ -1,4 +1,4 @@
-# Label — Bauanregung (Entwurf)
+# Feldbeschriftung — Bauanregung (Entwurf)
 
 Ziel: Benenne ein Eingabefeld so, dass sein Zweck ohne Kontextverlust verständlich ist.
 

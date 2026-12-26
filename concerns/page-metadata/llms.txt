@@ -1,20 +1,35 @@
-# Page Metadata
+# how-to-web – Seitenmetadaten
 
-> Cross-cutting how-to-web concern for keeping browser, search, social, structured-data and coding-agent representations of a page factually consistent.
+> Halte das für Menschen sichtbare Dokument und seine maschinenlesbaren Darstellungen konsistent: Browseridentität, Such- und Indexierungssignale, Teilen in sozialen Medien, strukturierte Daten und Auffindbarkeit für KI-Agenten.
 
-Use Build DNA as the normative reconstruction contract. The inspector and prose teach the concern but do not override the contract.
+## Verbindlicher Vertrag
 
-## Contract
+Rekonstruiere die Metadatenanforderungen anhand dieser Build DNA. Kläre zuerst Seitenfakten und veröffentlichte URLs und leite dann Browser-, Such-, Vorschau-, strukturierte Daten- und Agentendarstellungen ab, ohne Fakten zu erfinden.
 
-- [Build DNA](./build-dna.json): Canonical reconstruction and consistency contract.
-- [LLM-friendly reference](./index.md): Concise explanation.
-- [Research](./RESEARCH.md): Sources and scope decisions.
-- [Human reference](./): Dogfoods its own metadata.
+Sachliche Konsistenz, Regeln zur maßgeblichen Datenquelle und Einschränkungen haben Vorrang vor optischer Ähnlichkeit oder SEO-Mythen.
 
-## Constraints
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- Do not add meta keywords as a Google Search optimization.
-- Do not describe robots metadata as access control.
-- Do not invent canonical/public URLs or structured-data facts.
-- Treat llms.txt as an agent-discovery proposal, not a mandatory web standard.
-- Keep JSON-LD, Build DNA and demo JSON conceptually separate.
+## Ressourcen
+
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktive Referenz](./)
+
+## Einstiegspunkte für KI
+
+- Rekonstruktion anhand der verbindlichen Build DNA
+
+## Abnahmekriterien
+
+- Die Seite hat einen aussagekräftigen Dokumenttitel und eine aussagekräftige Beschreibung.
+- Entscheidungen zu kanonischer und öffentlicher URL sind ausdrücklich getroffen und konsistent mit Open Graph und strukturierter Identität.
+- Robots-Metadaten werden nie als Zugriffskontrolle dargestellt.
+- Die Open-Graph-Kernmetadaten stellen dieselbe Seite dar; bei angegebenem Bild ist ein Alternativtext vorhanden.
+- Die JSON-LD-Fakten stimmen mit der sichtbaren Seite überein.
+- Meta-Keywords erscheinen nur als klar gekennzeichnetes Negativbeispiel.
+- Verweise auf Markdown, llms.txt und Build DNA sind vorhanden.
+- Die Inspektoransicht funktioniert für Kerninhalte ohne JavaScript und erweitert sie, ohne Informationen zu verbergen.
+- Die Referenz hat bei 320 CSS-Pixeln keinen horizontalen Überlauf auf Seitenebene.
+- Die Referenz weist keine automatisiert erkennbaren WCAG-A/AA-Verstöße auf.

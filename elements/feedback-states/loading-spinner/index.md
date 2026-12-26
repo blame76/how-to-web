@@ -1,4 +1,4 @@
-# Loading Spinner — Bauanregung (Entwurf)
+# Ladeanzeige — Bauanregung (Entwurf)
 
 Ziel: Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.
 

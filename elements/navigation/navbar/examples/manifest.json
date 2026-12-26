@@ -2,17 +2,17 @@
   "examples": [
     {
       "id": "simple",
-      "label": "Simple",
+      "label": "Einfach",
       "file": "simple.html"
     },
     {
       "id": "with-disclosures",
-      "label": "With Disclosures",
+      "label": "Mit Aufklappgruppen",
       "file": "with-disclosures.html"
     },
     {
       "id": "utility-plus-primary",
-      "label": "Utility + Primary",
+      "label": "Haupt- und Servicenavigation",
       "file": "utility-plus-primary.html"
     }
   ]

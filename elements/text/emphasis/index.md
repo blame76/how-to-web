@@ -1,4 +1,4 @@
-# Emphasis — Bauanregung (Entwurf)
+# Hervorhebung — Bauanregung (Entwurf)
 
 Ziel: Hebe Bedeutung und Betonung semantisch nachvollziehbar hervor.
 

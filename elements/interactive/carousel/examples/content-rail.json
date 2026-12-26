@@ -1,10 +1,10 @@
 {
   "id": "content-rail",
-  "label": "Content Rail",
+  "label": "Inhaltsleiste",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "carousel": {
-    "label": "Future Objects Content Rail",
+    "label": "Future Objects Inhaltsleiste",
     "autoplay": false,
     "wrap": false,
     "items": [

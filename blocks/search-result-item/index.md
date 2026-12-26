@@ -1,4 +1,4 @@
-# Search Result Item — Bauanregung (Entwurf)
+# Suchtreffer — Bauanregung (Entwurf)
 
 Ziel: Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.
 

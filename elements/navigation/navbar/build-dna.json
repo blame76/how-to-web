@@ -3,9 +3,9 @@
   "version": "0.1",
   "id": "navbar",
   "kind": "organism",
-  "title": "Navbar",
+  "title": "Hauptnavigation (Navbar)",
   "status": "ready",
-  "purpose": "Provide consistent global navigation to the site's most important destinations while preserving orientation and operability across responsive states.",
+  "purpose": "Biete konsistente globale Navigation zu den wichtigsten Zielen der Webseite und erhalte Orientierung und Bedienbarkeit über responsive Zustände hinweg.",
   "reconstruction_priority": [
     "purpose",
     "constraints",
@@ -18,45 +18,45 @@
   "composition": [
     {
       "id": "navigation-landmark",
-      "role": "global primary navigation region",
+      "role": "Globaler Hauptnavigationsbereich",
       "required": true,
       "semantics": "nav"
     },
     {
       "id": "home-link",
-      "role": "site or brand home destination",
+      "role": "Startseitenziel der Webseite oder Marke",
       "required": true,
       "semantics": "link"
     },
     {
       "id": "primary-links",
-      "role": "ordered global destinations",
+      "role": "Geordnete globale Ziele",
       "required": true,
-      "semantics": "list of links"
+      "semantics": "Linkliste"
     },
     {
       "id": "current-page",
-      "role": "orientation within global destinations",
+      "role": "Orientierung innerhalb globaler Ziele",
       "required": false,
-      "semantics": "aria-current on the current link"
+      "semantics": "aria-current auf dem aktuellen Link"
     },
     {
       "id": "disclosure-trigger",
-      "role": "show or hide an optional child link group",
+      "role": "Optionale untergeordnete Linkgruppe ein- oder ausblenden",
       "required": false,
-      "semantics": "button controlling a list of links"
+      "semantics": "Schaltfläche zur Steuerung einer Linkliste"
     },
     {
       "id": "mobile-trigger",
-      "role": "show or hide the same navigation at narrow widths",
+      "role": "Dieselbe Navigation bei schmalen Ansichten ein- oder ausblenden",
       "required": false,
-      "semantics": "button controlling the navigation panel"
+      "semantics": "Schaltfläche zur Steuerung des Navigationsfelds"
     },
     {
       "id": "utility-links",
-      "role": "secondary service destinations that remain navigation",
+      "role": "Ergänzende Serviceziele, die Navigation bleiben",
       "required": false,
-      "semantics": "separate link group"
+      "semantics": "Getrennte Linkgruppe"
     }
   ],
   "data_contract": {
@@ -65,7 +65,7 @@
       "navigation.home.label",
       "navigation.home.href",
       "navigation.primary[0..n].label",
-      "navigation.primary[0..n].href or navigation.primary[0..n].children"
+      "navigation.primary[0..n].href oder navigation.primary[0..n].children"
     ],
     "optional": [
       "navigation.primary[].current",
@@ -76,24 +76,24 @@
       "decisions.sticky"
     ],
     "prohibit_invention": [
-      "navigation destinations",
-      "information hierarchy",
-      "current page",
-      "utility actions",
-      "child groups",
-      "sticky behavior"
+      "Navigationsziele",
+      "Informationshierarchie",
+      "Aktuelle Seite",
+      "Serviceaktionen",
+      "Untergeordnete Gruppen",
+      "Haftendes Verhalten"
     ]
   },
   "layout": {
-    "wide_state": "home link and global navigation presented in a horizontal or otherwise immediately visible composition",
-    "narrow_state": "the same information architecture may collapse behind one explicit disclosure trigger",
-    "hierarchy": "primary and utility navigation must remain distinguishable",
+    "wide_state": "Startseitenlink und globale Navigation in horizontaler oder sonst unmittelbar sichtbarer Anordnung.",
+    "narrow_state": "Dieselbe Informationsarchitektur kann hinter einem ausdrücklichen Aufklappauslöser zusammengefasst werden.",
+    "hierarchy": "Haupt- und Servicenavigation müssen unterscheidbar bleiben.",
     "order_invariant": true,
     "destination_invariant": true,
     "wording_invariant": true
   },
   "visual": {
-    "preserve": "clear hierarchy, current-state visibility and distinguishable interactive states",
+    "preserve": "Klare Hierarchie, sichtbarer aktueller Zustand und unterscheidbare Interaktionszustände.",
     "adaptable_tokens": [
       "color",
       "typeface",
@@ -107,14 +107,14 @@
     ]
   },
   "behavior": {
-    "navigation_targets": "Links navigate; buttons disclose. Do not combine both behaviors in one control.",
-    "site_navigation_role": "Use normal site-navigation semantics by default; do not apply menu or menubar roles unless intentionally implementing the complete widget contract.",
-    "current_page": "At most one relevant destination in the rendered navigation should expose aria-current=\"page\".",
+    "navigation_targets": "Links navigieren; Schaltflächen klappen Inhalte auf. Verbinde nicht beide Verhaltensweisen in einem Bedienelement.",
+    "site_navigation_role": "Verwende standardmäßig normale Navigationssemantik; nutze menu- oder menubar-Rollen nur bei bewusster Umsetzung des vollständigen Widget-Vertrags.",
+    "current_page": "Höchstens ein relevantes Ziel der dargestellten Navigation soll aria-current=\"page\" ausweisen.",
     "disclosures": {
-      "enabled_when": "a global navigation item owns a real group of child destinations",
-      "trigger": "native button",
+      "enabled_when": "Ein globaler Navigationseintrag besitzt eine tatsächliche Gruppe untergeordneter Ziele.",
+      "trigger": "Native Schaltfläche",
       "required_state": "aria-expanded",
-      "relationship": "aria-controls when a stable controlled element id is available",
+      "relationship": "aria-controls, wenn eine stabile ID des gesteuerten Elements verfügbar ist",
       "hover_only": false,
       "keyboard_baseline": [
         "Tab",
@@ -122,22 +122,22 @@
         "Enter",
         "Space"
       ],
-      "escape": "When a disclosed group is open, Escape closes it and focus returns to or remains on its controlling trigger.",
-      "arrow_keys": "optional enhancement; never a replacement for normal Tab order",
+      "escape": "Bei geöffneter Gruppe schließt Escape diese und der Fokus kehrt zu ihrem Auslöser zurück oder bleibt dort.",
+      "arrow_keys": "Optionale Verbesserung; ersetzt nie normale Tab-Reihenfolge.",
       "default_multiple_open": false
     },
     "responsive_navigation": {
       "mobile_is_variant": false,
-      "trigger": "native button when collapse is necessary",
+      "trigger": "Native Schaltfläche, wenn Zusammenfassen erforderlich ist",
       "required_state": "aria-expanded",
-      "escape": "When the narrow navigation panel is open, Escape closes it and returns focus to the mobile trigger.",
+      "escape": "Bei geöffnetem schmalem Navigationsfeld schließt Escape dieses und gibt den Fokus an den mobilen Auslöser zurück.",
       "content_change": false,
       "reorder": false
     },
-    "outside_pointer": "A transient wide-screen disclosure may close on pointer interaction outside the navigation, provided keyboard behavior remains independent."
+    "outside_pointer": "Eine vorübergehend aufgeklappte breite Navigation kann bei Zeigerinteraktion außerhalb schließen, sofern Tastaturverhalten unabhängig bleibt."
   },
   "responsive": {
-    "principle": "Transform presentation, not information architecture.",
+    "principle": "Verändere die Darstellung, nicht die Informationsarchitektur.",
     "minimum_test_viewport_css_px": 320,
     "zoom_test_percent": 200,
     "horizontal_scroll": false,
@@ -150,93 +150,93 @@
   "accessibility": {
     "native_controls": true,
     "navigation_landmark": true,
-    "landmark_label": "Required when needed to distinguish this navigation landmark from other navigation landmarks on the page.",
+    "landmark_label": "Erforderlich, wenn der Navigationsbereich von anderen Navigationsbereichen der Seite unterschieden werden muss.",
     "list_semantics": true,
     "visible_focus": true,
     "keyboard_operable": true,
     "hover_required": false,
-    "current_page_state": "aria-current=\"page\" when a rendered link represents the current page",
-    "disclosure_state": "aria-expanded on disclosure controls",
+    "current_page_state": "aria-current=\"page\", wenn ein dargestellter Link die aktuelle Seite repräsentiert",
+    "disclosure_state": "aria-expanded an Aufklappsteuerungen",
     "minimum_pointer_target_css_px": 24,
-    "focus_obscuring": "Author-created sticky or overlay behavior must not completely obscure a focused component.",
+    "focus_obscuring": "Durch Autoren erzeugtes haftendes oder überlagerndes Verhalten darf fokussierte Komponenten nicht vollständig verdecken.",
     "page_integration": [
-      "The host page provides a bypass mechanism for repeated global navigation, commonly a skip link before the header/navigation.",
-      "If sticky positioning is enabled, test focused descendants and subsequent page controls against WCAG 2.4.11."
+      "Die umgebende Seite stellt einen Mechanismus zum Überspringen wiederholter globaler Navigation bereit, meist einen Sprunglink vor dem Kopf-/Navigationsbereich.",
+      "Bei haftender Positionierung prüfe fokussierte Nachfahren und folgende Bedienelemente gegen WCAG 2.4.11."
     ]
   },
   "constraints": [
-    "Do not use role=\"menu\" or role=\"menubar\" for ordinary website navigation unless the full widget interaction model is intentionally implemented.",
-    "Do not make a control both navigate and disclose at the same time.",
-    "Do not make child navigation hover-only.",
-    "Do not silently change labels, destinations or ordering between wide and narrow states.",
-    "Do not remove essential destinations at narrower widths; collapse them into an operable disclosure instead.",
-    "Do not invent site hierarchy or utility destinations from the visual example.",
-    "Do not treat mobile navigation as a separate content variant.",
-    "Do not expand the Navbar into a full Site Header: promotional bars, complete search systems, cart/account workflows and mega menus are separate concerns."
+    "Verwende role=\"menu\" oder role=\"menubar\" nicht für gewöhnliche Webseiten-Navigation, sofern nicht bewusst das vollständige Interaktionsmodell dieses Widgets umgesetzt wird.",
+    "Lass ein Bedienelement nicht gleichzeitig navigieren und Inhalte aufklappen.",
+    "Mache untergeordnete Navigation nicht nur beim Überfahren mit der Maus verfügbar.",
+    "Ändere Beschriftungen, Ziele oder Reihenfolge zwischen breiten und schmalen Zuständen nicht stillschweigend.",
+    "Entferne keine wesentlichen Ziele bei schmalen Ansichten; fasse sie stattdessen in einem bedienbaren Aufklappbereich zusammen.",
+    "Erfinde Seitenhierarchie oder Serviceziele nicht anhand des visuellen Beispiels.",
+    "Behandle mobile Navigation nicht als eigene Inhaltsvariante.",
+    "Erweitere die Hauptnavigation nicht zum vollständigen Seitenkopf: Werbebanner, vollständige Suchsysteme, Warenkorb-/Kontovorgänge und große Menüs sind getrennte Themen."
   ],
   "adaptation_contract": {
     "may_change": [
       "framework",
-      "template language",
-      "CSS architecture",
-      "class names",
-      "design tokens",
+      "Vorlagensprache",
+      "CSS-Architektur",
+      "Klassennamen",
+      "Gestaltungsvariablen",
       "colors",
       "typography",
       "spacing",
-      "exact breakpoint",
-      "wide-layout alignment",
+      "Genauer Umbruchpunkt",
+      "Ausrichtung im breiten Layout",
       "animation"
     ],
     "must_preserve": [
-      "global navigation purpose",
-      "destination labels and targets",
-      "information hierarchy and ordering",
-      "native link versus disclosure-button semantics",
-      "current-page orientation",
-      "disclosure state contract",
-      "responsive information continuity",
-      "keyboard operability",
-      "focus visibility",
-      "page-level bypass requirement"
+      "Zweck der globalen Navigation",
+      "Zielbeschriftungen und Linkziele",
+      "Informationshierarchie und Reihenfolge",
+      "Semantik nativer Links gegenüber Aufklappschaltflächen",
+      "Orientierung zur aktuellen Seite",
+      "Vertrag der Aufklappzustände",
+      "Responsive Kontinuität der Information",
+      "Tastaturbedienbarkeit",
+      "Fokussichtbarkeit",
+      "Anforderung zum Überspringen auf Seitenebene"
     ]
   },
   "agent_contract": {
-    "instruction": "Reconstruct the Navbar from this Build DNA rather than copying reference HTML. Adapt implementation details to the target stack. Preserve the supplied information architecture and ask for missing navigation decisions instead of inventing them.",
-    "when_conflicting": "Purpose, constraints, behavior and accessibility override visual resemblance.",
-    "output_expectation": "Production-appropriate navigation code for the requested stack, plus explicitly listed unresolved information-architecture decisions.",
+    "instruction": "Rekonstruiere die Hauptnavigation anhand dieser Build DNA, statt Referenz-HTML zu kopieren. Passe Umsetzungsdetails an die Zieltechnik an. Bewahre die bereitgestellte Informationsarchitektur und frage nach fehlenden Navigationsentscheidungen, statt sie zu erfinden.",
+    "when_conflicting": "Zweck, Einschränkungen, Verhalten und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.",
+    "output_expectation": "Für den Produktiveinsatz geeigneter Navigationscode für die gewünschte Zieltechnik sowie ausdrücklich aufgelistete offene Entscheidungen zur Informationsarchitektur.",
     "request_examples": [
       {
         "id": "generic-reconstruction",
-        "intent": "Build a Navbar from the generic how-to-web contract.",
-        "prompt": "Baue mir eine Navbar nach https://blame76.github.io/how-to-web/elements/navigation/navbar/ und nutze die Build DNA als Rekonstruktionsvertrag."
+        "intent": "Baue eine Hauptnavigation anhand des allgemeinen how-to-web-Vertrags.",
+        "prompt": "Baue mir eine Hauptnavigation nach https://blame76.github.io/how-to-web/elements/navigation/navbar/ und nutze die Build DNA als Rekonstruktionsvertrag."
       },
       {
         "id": "variant-reconstruction",
-        "intent": "Build one documented variant while keeping the generic contract normative.",
-        "prompt": "Baue mir die Variante \"With Disclosures\" nach der how-to-web Navbar-Referenz. Nutze die Build DNA als Vertrag und das Beispiel nur als Ausprägung."
+        "intent": "Baue eine dokumentierte Variante und erhalte den allgemeinen Vertrag als verbindlich.",
+        "prompt": "Baue mir die Variante \"Mit Aufklappgruppen\" nach der how-to-web Hauptnavigation-Referenz. Nutze die Build DNA als Vertrag und das Beispiel nur als Ausprägung."
       },
       {
         "id": "project-adaptation",
-        "intent": "Adapt the Navbar contract to an existing stack and design system.",
-        "prompt": "Übertrage die how-to-web Navbar in mein bestehendes Projekt. Bewahre Semantik, Responsive-, Focus- und Disclosure-Regeln; nutze vorhandene Tokens und Komponenten und erfinde fehlende IA-Entscheidungen nicht."
+        "intent": "Passe den Navigationsvertrag an bestehende Technik und Gestaltung an.",
+        "prompt": "Übertrage die how-to-web Hauptnavigation in mein bestehendes Projekt. Bewahre Semantik, Responsive-, Focus- und Disclosure-Regeln; nutze vorhandene Tokens und Komponenten und erfinde fehlende IA-Entscheidungen nicht."
       }
     ]
   },
   "acceptance": [
-    "Every supplied global destination is reachable as a real link.",
-    "The home/brand destination is a real link.",
-    "The current page is visibly distinguishable and programmatically exposed when supplied.",
-    "Disclosure groups use buttons with exposed expanded state and do not require hover.",
-    "Normal Tab and Shift+Tab navigation reaches all operable controls and links.",
-    "Escape closes an open disclosure or narrow navigation panel and restores logical focus.",
-    "Wide and narrow states preserve labels, destination targets and order.",
-    "No essential navigation destination disappears at narrow widths.",
-    "There is no horizontal overflow at 320 CSS px.",
-    "The navigation remains usable at 200% zoom.",
-    "Pointer targets satisfy WCAG 2.2 target-size minimum or a documented exception.",
-    "Sticky or overlay behavior does not completely obscure focused components.",
-    "The host page has a bypass mechanism for repeated navigation."
+    "Jedes bereitgestellte globale Ziel ist als echter Link erreichbar.",
+    "Das Startseiten-/Markenziel ist ein echter Link.",
+    "Die aktuelle Seite ist sichtbar unterscheidbar und programmatisch erkennbar, wenn sie vorgegeben ist.",
+    "Aufklappgruppen verwenden Schaltflächen mit erkennbarem Öffnungszustand und benötigen kein Überfahren mit der Maus.",
+    "Normale Navigation mit Tab und Shift+Tab erreicht alle bedienbaren Steuerelemente und Links.",
+    "Escape schließt einen geöffneten Aufklappbereich oder das schmale Navigationsfeld und stellt logischen Fokus wieder her.",
+    "Breite und schmale Zustände bewahren Beschriftungen, Linkziele und Reihenfolge.",
+    "Bei schmalen Ansichten verschwindet kein wesentliches Navigationsziel.",
+    "Bei 320 CSS-Pixeln entsteht kein horizontaler Überlauf.",
+    "Die Navigation bleibt bei 200 % Zoom nutzbar.",
+    "Zeiger-Zielgrößen erfüllen das WCAG-2.2-Minimum oder eine dokumentierte Ausnahme.",
+    "Haftende oder überlagernde Elemente verdecken fokussierte Komponenten nicht vollständig.",
+    "Die umgebende Seite bietet eine Möglichkeit zum Überspringen wiederholter Navigation."
   ],
   "public": {
     "human_page": "./",
@@ -250,19 +250,19 @@
       "id": "simple",
       "data": "./examples/simple.json",
       "human": "./examples/simple.html",
-      "note": "Direct global links with a narrow disclosure state."
+      "note": "Direkte globale Links mit Aufklappzustand bei schmaler Ansicht."
     },
     {
       "id": "with-disclosures",
       "data": "./examples/with-disclosures.json",
       "human": "./examples/with-disclosures.html",
-      "note": "Global navigation with explicit disclosure groups and nested links."
+      "note": "Globale Navigation mit ausdrücklichen Aufklappgruppen und verschachtelten Links."
     },
     {
       "id": "utility-plus-primary",
       "data": "./examples/utility-plus-primary.json",
       "human": "./examples/utility-plus-primary.html",
-      "note": "Primary and utility navigation kept distinct within one Navbar organism."
+      "note": "Haupt- und Servicenavigation bleiben innerhalb einer Hauptnavigation getrennt."
     }
   ]
 }

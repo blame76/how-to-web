@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "grid",
-      "label": "Grid",
+      "label": "Raster",
       "example": "../index.html#example"
     },
     {
       "id": "strip",
-      "label": "Strip",
+      "label": "Leiste",
       "example": null
     },
     {
       "id": "grouped",
-      "label": "Grouped",
+      "label": "Gruppiert",
       "example": null
     }
   ],

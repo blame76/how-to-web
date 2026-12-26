@@ -1,6 +1,6 @@
 {
   "id": "task-based",
-  "label": "Task Based",
+  "label": "Aufgabenorientiert",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "navigation": {

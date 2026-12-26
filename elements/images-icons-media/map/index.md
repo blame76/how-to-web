@@ -1,4 +1,4 @@
-# Map — Bauanregung (Entwurf)
+# Karte — Bauanregung (Entwurf)
 
 Ziel: Zeige räumliche Orientierung und eine nutzbare textliche Alternative.
 

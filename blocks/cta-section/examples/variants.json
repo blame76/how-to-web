@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "centered",
-      "label": "Centered",
+      "label": "Zentriert",
       "example": "../index.html#example"
     },
     {
       "id": "split",
-      "label": "Split",
+      "label": "Geteilt",
       "example": null
     },
     {
       "id": "compact",
-      "label": "Compact",
+      "label": "Kompakt",
       "example": null
     }
   ],

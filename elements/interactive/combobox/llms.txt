@@ -1,25 +1,47 @@
-# how-to-web Combobox
+# how-to-web – Kombinationsfeld (Combobox)
 
-> Reconstruction guidance for an editable Combobox with a listbox popup.
+> Hilf Menschen, einen Wert über ein editierbares Textfeld mit zugehöriger Vorschlagsliste einzugeben oder auszuwählen, wenn ein einfacheres natives Auswahlfeld die Aufgabe nicht erfüllt.
 
-Use [Build DNA](./build-dna.json) as the normative contract. If the control type is still a product/design decision, evaluate `selection_gate` before implementing custom ARIA.
+## Verbindlicher Vertrag
 
-## Primary
+Wenn die Art des Bedienelements noch offen ist, prüfe selection_gate (Auswahlprüfung), bevor du ein eigenes Kombinationsfeld baust. Ist es gerechtfertigt, rekonstruiere anhand dieser Build DNA, anstatt Referenz-HTML zu kopieren. Halte Abfrage, aktive Option und ausgewählten Wert als getrennte Zustände und frage nach fehlenden Entscheidungen zur Wertregel.
 
-- [Build DNA](./build-dna.json)
-- [Combobox reference](./index.md)
-- [Research](./RESEARCH.md)
-- [Human reference](./)
+Zweck, Einschränkungen, Verhalten, Zustandsvertrag und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.
 
-## Variants
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- [Free Text data](./examples/free-text.json)
-- [Free Text example](./examples/free-text.html)
-- [Restricted Selection data](./examples/restricted.json)
-- [Restricted Selection example](./examples/restricted.html)
-- [Rich Suggestions data](./examples/rich-suggestions.json)
-- [Rich Suggestions example](./examples/rich-suggestions.html)
+## Ressourcen
 
-## Agent instruction
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktive Referenz](./)
+- [Beispieldaten](./examples/free-text.json)
+- [Interaktives Beispiel](./examples/free-text.html)
+- [Beispieldaten](./examples/restricted.json)
+- [Interaktives Beispiel](./examples/restricted.html)
+- [Beispieldaten](./examples/rich-suggestions.json)
+- [Interaktives Beispiel](./examples/rich-suggestions.html)
 
-Keep query, popup state, active option, selected value and value policy distinct. Preserve DOM focus on the editable input while navigating the listbox, keep aria-activedescendant valid and visible, and do not override native text-editing behavior unnecessarily. Do not invent automatic selection or free-text/restricted policy.
+## Einstiegspunkte für KI
+
+- Entscheide, ob select, datalist oder ein eigenes Kombinationsfeld zur Aufgabe passt.
+- Baue das dokumentierte editierbare Kombinationsfeld mit manueller Auswahl.
+- Baue Vorschläge, bei denen beliebiger Text gültig bleibt.
+- Baue Filterung, bei der ein Listenwert ausdrücklich übernommen werden muss.
+- Baue Listenvorschläge mit ergänzenden beschreibenden Metadaten.
+- Passe den Vertrag des Kombinationsfelds an ein bestehendes Projekt an.
+
+## Abnahmekriterien
+
+- Solange die Musterwahl offen ist, wird sie gegenüber select und datalist begründet.
+- Abfrage, aktive Option und ausgewählter Wert sind in der Implementierungslogik als verschiedene Zustände erkennbar.
+- Bei Navigation durch Listenoptionen bleibt der DOM-Fokus im Eingabefeld.
+- aria-expanded entspricht der Sichtbarkeit der Vorschlagsliste und aria-controls verweist auf sie.
+- aria-activedescendant verweist nur auf die aktuell sichtbare aktive Option und wird entfernt, wenn keine aktiv ist.
+- Pfeiltastennavigation hält die aktive Option sichtbar.
+- Enter übernimmt nur die aktive Option; Escape schließt, ohne sie zu übernehmen.
+- Tab bleibt die normale Seitennavigation für den Fokus.
+- Native Textbearbeitung bleibt erhalten.
+- Varianten mit freiem Text und eingeschränkter Auswahl setzen ihre dokumentierten Wertregeln durch.
+- Der Baustein bleibt bei 320 CSS-Pixeln und 200 % Zoom nutzbar.

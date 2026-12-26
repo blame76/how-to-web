@@ -1,10 +1,10 @@
 {
   "id": "media-gallery",
-  "label": "Media Gallery",
+  "label": "Mediengalerie",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "carousel": {
-    "label": "Future Objects Media Gallery",
+    "label": "Future Objects Mediengalerie",
     "autoplay": false,
     "wrap": false,
     "items": [

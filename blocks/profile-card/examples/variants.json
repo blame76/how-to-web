@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "formal",
-      "label": "Formal",
+      "label": "Formell",
       "example": "../index.html#example"
     },
     {
       "id": "creative",
-      "label": "Creative",
+      "label": "Kreativ",
       "example": null
     },
     {
       "id": "direct-contact",
-      "label": "Direct Contact",
+      "label": "Direkter Kontakt",
       "example": null
     }
   ],

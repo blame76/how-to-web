@@ -1,4 +1,4 @@
-# Skip Link — Bauanregung (Entwurf)
+# Sprunglink — Bauanregung (Entwurf)
 
 Ziel: Ermögliche schnelleren Zugang zum Hauptinhalt.
 

@@ -13,13 +13,13 @@ test('library separates canonical references from illustrated drafts and searche
     await expect(page.locator('[data-preview-id="'+entry.id+'"] a')).toHaveAttribute('href',entry.reference);
     expect(catalog.entries.some(c=>c.id===entry.id)).toBe(false);
   }
-  await page.getByLabel('Find a building block').fill('pricing');
-  await expect(page.getByRole('heading',{name:'Pricing Card',exact:true})).toBeVisible();
+  await page.getByLabel('Baustein suchen').fill('pricing');
+  await expect(page.getByRole('heading',{name:'Preiskarte',exact:true})).toBeVisible();
   await expect(page.locator('#contract-group')).toBeHidden();
-  await page.getByLabel('Find a building block').fill('nav');
-  await expect(page.getByRole('heading',{name:'Help people navigate',exact:true})).toBeVisible();
-  await expect(page.getByRole('heading',{name:'Drawer / Off-Canvas',exact:true})).toBeVisible();
-  await page.getByLabel('Find a building block').fill('');
+  await page.getByLabel('Baustein suchen').fill('nav');
+  await expect(page.getByRole('heading',{name:'Orientierung ermöglichen',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Aufklappbare Seitenleiste',exact:true})).toBeVisible();
+  await page.getByLabel('Baustein suchen').fill('');
   await expect(page.locator('#previews')).toBeVisible();
   await expect(page.locator('#contract-group')).toBeVisible();
 });
@@ -38,6 +38,7 @@ for (const entry of previews.entries) {
   test(entry.id+' illustrative page is usable and honestly distinguishes the draft from Build DNA at 320px',async({page,request})=>{
     await page.setViewportSize({width:320,height:900});
     await page.goto('/'+entry.reference);
+    await expect(page.locator('html')).toHaveAttribute('lang','de');
     await expect(page.getByRole('heading',{level:1})).toHaveText(entry.title);
     await expect(page.locator('[data-illustrative-example]')).toBeVisible();
     await expect(page.locator('#draft-prompt')).toHaveValue(/kein(?:en)? eigenen freigegebenen Build-DNA-Vertrag/);
@@ -84,10 +85,10 @@ test('all 120 study drafts occur in exactly ten browseable collections and searc
   await topic.locator('summary').click();
   await expect(topic.locator('[data-preview-id="datepicker"]')).toBeVisible();
   await topic.locator('summary').click();
-  await page.getByLabel('Find a building block').fill('datepicker');
+  await page.getByLabel('Baustein suchen').fill('datepicker');
   await expect(topic.locator('[data-preview-id="datepicker"]')).toBeVisible();
   await expect(page.locator('#topic-layout')).toBeHidden();
-  await page.getByLabel('Find a building block').fill('');
+  await page.getByLabel('Baustein suchen').fill('');
   await expect(topic).not.toHaveAttribute('open','');
   await page.goto('/#topic-forms');
   await expect(topic.locator('[data-preview-id="datepicker"]')).toBeVisible();

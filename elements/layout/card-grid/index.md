@@ -1,4 +1,4 @@
-# Card Grid — Bauanregung (Entwurf)
+# Kartenraster — Bauanregung (Entwurf)
 
 Ziel: Ordne gleichartige Inhalte in einem responsiven Raster.
 

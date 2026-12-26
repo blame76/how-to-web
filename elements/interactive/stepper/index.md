@@ -1,4 +1,4 @@
-# Stepper — Bauanregung (Entwurf)
+# Schrittanzeige — Bauanregung (Entwurf)
 
 Ziel: Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.
 
