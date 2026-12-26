@@ -5,8 +5,8 @@ The test suite is a **pre-merge human gate**, not an autonomous release decision
 Current baseline:
 
 1. Build DNA drift check
-2. Playwright smoke tests
-3. interaction-contract tests
+2. Catalog, envelope and local-path consistency (dependency-free Python checker)
+3. Playwright smoke, discovery, benchmark-preparation and interaction-contract tests
 4. automated Axe checks
 5. manual human review
 
@@ -15,11 +15,11 @@ Current baseline:
 Use a currently supported Node.js release. Then:
 
 ```bash
-npm install
+npm ci
 npx playwright install chromium
 ```
 
-The first `npm install` creates `package-lock.json`. Commit that lockfile before this baseline branch is merged.
+Use the committed lockfile. Do not silently regenerate it; dependency changes require review. The lockfile originated in PR #14 and was checked against the unchanged pinned dependency versions.
 
 ## Normal gate
 
@@ -31,7 +31,8 @@ This runs:
 
 ```text
 python3 bin/sync-build-dna --check-all
-→ npx playwright test
+→ python3 bin/check-workbench
+→ playwright test
 ```
 
 Playwright starts a local Python HTTP server automatically on `127.0.0.1:4173`.
@@ -41,6 +42,7 @@ Playwright starts a local Python HTTP server automatically on `127.0.0.1:4173`.
 ```bash
 npm run test:smoke
 npm run test:contracts
+npm run test:consistency
 npm run test:a11y
 npm run test:headed
 npm run test:ui
@@ -56,7 +58,7 @@ The contract tests cover behavior that how-to-web explicitly teaches, for exampl
 - stable image switching for Product Card,
 - validation, service failure, unknown outcome and pending behavior for Form Submission.
 
-Axe catches automatically detectable accessibility defects. It does **not** replace manual accessibility review.
+Workbench checks cover the canonical export, missing/wrong contracts, open decisions, source packs and copy/download behavior; preparation checks verify identical A/B fixtures and that only the contract folder has Build DNA, without running a model. Axe catches automatically detectable accessibility defects. It does **not** replace manual accessibility review.
 
 ## Human gate
 
@@ -72,3 +74,4 @@ At minimum check:
 - the interaction that the Build DNA says must be preserved.
 
 Only then merge.
+
