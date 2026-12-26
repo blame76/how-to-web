@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Dependency-free structural and consistency gate (not full JSON Schema validation).
+
+Catalog, canonical contracts and contribution packets must agree and resolve.
+Schema files remain machine-readable documentation; semantic quality is reviewed
+separately. No mutation and no network calls.
+"""
+from pathlib import Path
+from html.parser import HTMLParser
+import json
+import re
+import sys
+from urllib.parse import urlsplit, unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+errors = []
+SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+DIRECTORY = re.compile(r"^(?:[a-z0-9][a-z0-9-]*/)+$")
+
+
+def check(ok, label):
+    if not ok:
+        errors.append(label)
+    return bool(ok)
+
+
+def read(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        errors.append(f"{path.relative_to(ROOT)}: {error}")
+        return {}
+
+
+def text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def text_list(value):
+    return isinstance(value, list) and bool(value) and all(text(x) for x in value)
+
+
+def local(directory, target, label):
+    if not check(text(target), f"{label}: missing target"):
+        return
+    parts = urlsplit(target)
+    if not check(not parts.scheme and not parts.netloc and not parts.query and not parts.fragment and not parts.path.startswith("/"),
+                 f"{label}: expected a relative local path"):
+        return
+    candidate = (directory / unquote(parts.path)).resolve()
+    if not check(candidate.is_relative_to(ROOT), f"{label}: path escapes repository"):
+        return
+    check(candidate.exists(), f"{label}: target missing: {target}")
+    return candidate
+
+
+class CardLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.cards = {}
+        self.current = None
+        self.duplicates = []
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if tag == "article" and "data-contract-id" in values:
+            self.current = values["data-contract-id"]
+            if self.current in self.cards:
+                self.duplicates.append(self.current)
+            self.cards.setdefault(self.current, set())
+        if self.current is not None and tag == "a" and "href" in values:
+            self.cards[self.current].add(values["href"])
+
+    def handle_endtag(self, tag):
+        if tag == "article":
+            self.current = None
+
+
+catalog = read(ROOT / "catalog.json")
+schema = read(ROOT / "schemas/build-dna.schema.json")
+brief_schema = read(ROOT / "schemas/build-brief.schema.json")
+check(catalog.get("format") == "how-to-web-catalog" and catalog.get("version") == "0.1", "catalog identity/version")
+check(schema.get("properties", {}).get("format", {}).get("const") == "how-to-web-build-dna", "Build DNA envelope identity")
+check(brief_schema.get("properties", {}).get("format", {}).get("const") == "how-to-web-build-brief", "Build Brief schema identity")
+cards = CardLinks()
+cards.feed((ROOT / "index.html").read_text(encoding="utf-8"))
+check(not cards.duplicates, f"duplicate static catalog cards: {cards.duplicates}")
+ids, registered_paths = set(), set()
+entries = catalog.get("entries", [])
+if not check(isinstance(entries, list) and entries, "catalog has entries"):
+    entries = []
+for entry in entries:
+    if not check(isinstance(entry, dict), "catalog entry is object"):
+        continue
+    ident, reference = entry.get("id"), entry.get("reference")
+    if not check(isinstance(ident, str) and SLUG.fullmatch(ident), f"invalid catalog id {ident!r}"):
+        continue
+    check(ident not in ids, f"duplicate catalog id {ident}")
+    ids.add(ident)
+    if not check(isinstance(reference, str) and DIRECTORY.fullmatch(reference), f"unsafe reference path for {ident}"):
+        continue
+    check(text(entry.get("title")) and text(entry.get("intent")) and text_list(entry.get("keywords")), f"{ident} catalog labels")
+    directory = (ROOT / reference).resolve()
+    if not check(directory.is_relative_to(ROOT), f"{ident} catalog path escapes repository"):
+        continue
+    source = directory / "build-dna.json"
+    check(source not in registered_paths, f"duplicate contract path {source}")
+    registered_paths.add(source)
+    dna = read(source)
+    check(dna.get("format") == "how-to-web-build-dna" and dna.get("version") == "0.1", f"{ident} contract format/version")
+    check(dna.get("id") == ident and dna.get("title") == entry.get("title"), f"{ident} catalog identity drift")
+    for field in schema.get("required", []):
+        check(field in dna, f"{ident}: missing common field {field}")
+    for field in ["title", "status", "purpose"]:
+        check(text(dna.get(field)), f"{ident}.{field} must be nonempty text")
+    for field in ["reconstruction_priority", "constraints", "acceptance"]:
+        check(text_list(dna.get(field)), f"{ident}.{field} must be nonempty text list")
+    check(dna.get("kind") in schema.get("properties", {}).get("kind", {}).get("enum", []), f"{ident}: unknown kind")
+    adaptation = dna.get("adaptation_contract", {})
+    check(isinstance(adaptation, dict) and text_list(adaptation.get("must_preserve")) and text_list(adaptation.get("may_change")), f"{ident} adaptation contract")
+    check(isinstance(dna.get("agent_contract"), dict) and bool(dna["agent_contract"]), f"{ident} agent contract")
+    public = dna.get("public", {})
+    if check(isinstance(public, dict), f"{ident} public object"):
+        for key in ["human_page", "markdown", "llms", "build_dna"]:
+            check(key in public, f"{ident} public.{key} missing")
+        for key, target in public.items():
+            if key == "source_repository":
+                check(isinstance(target, str) and target.startswith("https://"), f"{ident} source repository URL")
+            else:
+                resolved = local(directory, target, f"{ident} public.{key}")
+                if key == "build_dna":
+                    check(resolved == source, f"{ident} canonical self-pointer")
+    examples = dna.get("examples")
+    if check(isinstance(examples, list), f"{ident} examples array"):
+        example_ids = set()
+        for example in examples:
+            if not check(isinstance(example, dict) and text(example.get("id")), f"{ident} example identity"):
+                continue
+            check(example["id"] not in example_ids, f"{ident} duplicate example {example['id']}")
+            example_ids.add(example["id"])
+            for key in ["human", "data"]:
+                if key in example:
+                    local(directory, example[key], f"{ident} example {example['id']}.{key}")
+    local(directory, "RESEARCH.md", f"{ident} research material")
+    links = cards.cards.get(ident, set())
+    check(reference in links and "build/?id=" + ident in links, f"{ident} static catalog missing reference or generic brief")
+    specialized = entry.get("specialized_builder")
+    if specialized is not None:
+        check(isinstance(specialized, str) and DIRECTORY.fullmatch(specialized), f"{ident} specialized builder path")
+        local(ROOT, specialized + "index.html", f"{ident} specialized builder")
+        check(specialized in links, f"{ident} specialized builder link missing")
+check(set(cards.cards) == ids, "static catalog IDs differ from machine-readable catalog")
+discovered = set()
+for category in ["blocks", "elements", "patterns", "concerns", "layouts", "organisms", "references"]:
+    directory = ROOT / category
+    if directory.exists():
+        discovered.update(p.resolve() for p in directory.rglob("build-dna.json"))
+check(discovered == registered_paths, "catalog missing or extra canonical paths: " + str(sorted(str(p.relative_to(ROOT)) for p in discovered ^ registered_paths)))
+
+manifest = read(ROOT / "open-calls/tasks.json")
+check(manifest.get("format") == "how-to-web-open-calls" and manifest.get("version") == "0.1" and text(manifest.get("instructions")), "open calls identity/version/instructions")
+task_ids = set()
+tasks = manifest.get("tasks", [])
+if not check(isinstance(tasks, list) and bool(tasks), "open calls contain tasks"):
+    tasks = []
+for task in tasks:
+    if not check(isinstance(task, dict), "open call is object"):
+        continue
+    task_id = task.get("id")
+    if not check(isinstance(task_id, str) and re.fullmatch(r"HTW-\d{3}", task_id), f"invalid open call ID {task_id!r}"):
+        continue
+    check(task_id not in task_ids, f"duplicate open call {task_id}")
+    task_ids.add(task_id)
+    for field in ["title", "type", "scope", "work", "output"]:
+        check(text(task.get(field)), f"{task_id} missing {field}")
+    check(task.get("output", "").startswith(f"contributions/{task_id}/<unique-run-id>/"), f"{task_id} output must remain isolated")
+    check(text_list(task.get("acceptance")), f"{task_id} acceptance criteria")
+    if check(text_list(task.get("input")), f"{task_id} input paths"):
+        for target in task["input"]:
+            local(ROOT, target, f"{task_id} input")
+
+if errors:
+    for error in errors:
+        print("FAIL:", error, file=sys.stderr)
+    print(f"{len(errors)} consistency errors.", file=sys.stderr)
+    sys.exit(1)
+print(f"PASS: {len(ids)} indexed contracts, {len(task_ids)} isolated open calls; shared envelope, local targets and static catalog consistent.")
