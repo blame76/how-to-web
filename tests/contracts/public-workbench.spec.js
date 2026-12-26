@@ -58,3 +58,42 @@ for (const path of ['/', '/build/product-card/', '/open-calls/']) {
     expect(results.violations, JSON.stringify(results.violations, null, 2)).toEqual([]);
   });
 }
+
+test('copy buttons deliver full build, review, and open-call prompts', async ({ context, page }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/build/product-card/');
+  await expect(page.getByRole('button', { name: 'Copy build brief' })).toBeEnabled();
+  await page.getByLabel('Technology').selectOption('React');
+  await page.getByRole('button', { name: 'Copy build brief' }).click();
+  await expect(page.locator('#export-status')).toContainText('Copied');
+  const build = await page.evaluate(() => navigator.clipboard.readText());
+  expect(build).toContain('"target_stack": "React"');
+  expect(build).toContain('"format": "how-to-web-build-dna"');
+  await page.getByRole('button', { name: 'Copy review brief' }).click();
+  await expect(page.locator('#check-status')).toContainText('Review brief copied');
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toContain('Independent Product Card review');
+  await page.goto('/open-calls/');
+  await page.getByRole('button', { name: 'Copy task HTW-001' }).click();
+  await expect(page.locator('#task-status')).toContainText('HTW-001 copied');
+  const task = await page.evaluate(() => navigator.clipboard.readText());
+  expect(task).toContain('RECONSTRUCTION-BENCHMARK.md');
+  expect(task).toContain('contributions/HTW-001/');
+  expect(task).toContain('Do not invent results');
+});
+
+test('preview switches images without changing its media geometry', async ({ page }) => {
+  await page.goto('/build/product-card/');
+  const media = page.locator('.sample-media');
+  const before = await media.boundingBox();
+  await page.getByRole('button', { name: 'Back', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Back', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#preview-image')).toHaveAttribute('src', /moon-back/);
+  await page.waitForFunction(() => {
+    const image = document.querySelector('#preview-image');
+    return image.complete && image.naturalWidth > 0;
+  });
+  const after = await media.boundingBox();
+  expect(after.width).toBe(before.width);
+  expect(after.height).toBe(before.height);
+  await expect(page.getByRole('button', { name: 'Back', exact: true })).toBeFocused();
+});
