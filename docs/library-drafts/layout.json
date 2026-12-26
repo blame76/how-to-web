@@ -1,0 +1,156 @@
+[
+  {
+    "id": "aspect-ratio-box",
+    "title": "Aspect Ratio Box",
+    "intent": "Reserve media space with predictable proportions",
+    "purpose": "Reserviere Platz für ein Medium, bevor es geladen ist.",
+    "guidance": "Das Seitenverhältnis folgt dem Inhalt; Abschneiden oder Einpassen bewusst wählen.",
+    "decision": "Welches Verhältnis und welche Fit-Regel sind erforderlich?",
+    "check": "Breite ändert sich, Proportion bleibt stabil.",
+    "mode": "visual",
+    "example": "<div class=\"demo-aspect\">16 : 9</div>"
+  },
+  {
+    "id": "card-grid",
+    "title": "Card Grid",
+    "intent": "Arrange cards across available width",
+    "purpose": "Ordne gleichartige Inhalte in einem responsiven Raster.",
+    "guidance": "Mindestbreite muss zur tatsächlichen Information passen, nicht starre Spaltenzahl erzwingen.",
+    "decision": "Welche Spaltenbreite und Reihenfolge sind sinnvoll?",
+    "check": "Auf schmaler Breite gibt es keinen horizontalen Seitenüberlauf.",
+    "mode": "visual",
+    "example": "<ul class=\"demo-grid demo-plain\"><li>Materialliste</li><li>Aufträge</li><li>Kalender</li><li>Archiv</li></ul>"
+  },
+  {
+    "id": "cluster",
+    "title": "Cluster",
+    "intent": "Group inline items with wrapping",
+    "purpose": "Gruppiere kurze Elemente, die bei Platzmangel in nächste Zeile umbrechen.",
+    "guidance": "Abstände und Umbruch als Layoutregeln; Reihenfolge nicht bloß visuell umsortieren.",
+    "decision": "Wie dicht gehören die Dinge zusammen?",
+    "check": "Lange Labels können ohne Überlauf umbrechen.",
+    "mode": "visual",
+    "example": "<ul class=\"demo-chips\"><li>Recherche</li><li>Fachliche Prüfung</li><li>Entwurf</li><li>Veröffentlichung</li></ul>"
+  },
+  {
+    "id": "container",
+    "title": "Container",
+    "intent": "Limit and center content width",
+    "purpose": "Begrenze die Zeilen- und Inhaltsbreite, ohne kleine Geräte auszuschließen.",
+    "guidance": "Maximalbreite plus flexible Außenabstände statt fester Pixelbreite verwenden.",
+    "decision": "Welche Lesebreite und Ränder sind für Inhalt und Kontext sinnvoll?",
+    "check": "Der Innenbereich schrumpft bei kleinerem Viewport.",
+    "mode": "visual",
+    "example": "<div class=\"demo-container\"><p>Ein begrenzter Lesebereich im größeren Rahmen.</p></div>"
+  },
+  {
+    "id": "divider",
+    "title": "Divider",
+    "intent": "Separate content groups",
+    "purpose": "Markiere einen verständlichen Übergang zwischen Inhaltsgruppen.",
+    "guidance": "Ein hr ist thematischer Wechsel; rein visuelle Linie kann ein CSS-Rahmen sein.",
+    "decision": "Ist die Trennung semantisch oder nur Gestaltung?",
+    "check": "Inhalte bleiben auch ohne Linie voneinander unterscheidbar.",
+    "mode": "visual",
+    "example": "<p>Material und Vorbereitung</p><hr><p>Durchführung und Ergebnis</p>"
+  },
+  {
+    "id": "fixed",
+    "title": "Fixed Position",
+    "intent": "Keep a control at a stable viewport position",
+    "purpose": "Halte eine Funktion beim Scrollen erreichbar, ohne Inhalt zu verdecken.",
+    "guidance": "Fixierte Elemente können Fokus, Zoom und kleine Viewports beeinträchtigen; reserviere Platz und vermeide erzwungene Überdeckung.",
+    "decision": "Muss das Element wirklich dauerhaft im Viewport stehen?",
+    "check": "Bei Zoom bleiben Inhalt und Fokus sichtbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-window\"><div class=\"demo-box\">Inhaltsbereich<br>Weitere Inhalte</div><div class=\"demo-fixed\">Fest positionierte Leiste (Skizze)</div></div><p>Illustration eines Viewports, keine fixierte Leiste auf dieser Seite.</p>"
+  },
+  {
+    "id": "grid",
+    "title": "Grid",
+    "intent": "Align two-dimensional content",
+    "purpose": "Definiere Spalten und Zeilen für zusammengehörige Inhalte.",
+    "guidance": "CSS Grid darf Lesereihenfolge und Fokusreihenfolge nicht entkoppeln.",
+    "decision": "Welche Spalten dürfen zusammenfallen?",
+    "check": "Bei kleiner Breite folgt die Lesereihenfolge dem DOM.",
+    "mode": "visual",
+    "example": "<div class=\"demo-grid\"><div>01 Planung</div><div>02 Material</div><div>03 Umsetzung</div><div>04 Prüfung</div></div>"
+  },
+  {
+    "id": "overlay-layer",
+    "title": "Overlay Layer",
+    "intent": "Place information above a local surface",
+    "purpose": "Lege Informationen über eine Fläche, wenn der Inhalt dadurch verständlicher wird.",
+    "guidance": "Überlagerung darf keinen Fokus oder wesentliche Inhalte verdecken; Modalität ist eigene Verhaltensentscheidung.",
+    "decision": "Ist das Overlay rein visuell, nichtmodal oder modal?",
+    "check": "Der darunterliegende Inhalt bleibt nachvollziehbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-layer\"><p>Fiktive Medienfläche</p><span class=\"demo-tag\">Bildbeschreibung</span></div>"
+  },
+  {
+    "id": "scroll-container",
+    "title": "Scroll Container",
+    "intent": "Scroll bounded content without losing context",
+    "purpose": "Begrenze eine lange Liste auf einen klar benannten Bereich.",
+    "guidance": "Scrollbereich nicht als Tastaturfalle; für relevante überlaufende Inhalte fokussierbaren Zugang und sichtbare Grenzen bieten.",
+    "decision": "Braucht es einen eigenen Scrollbereich statt Seiten-Scrollen?",
+    "check": "Der Bereich kann mit der Tastatur gescrollt und verlassen werden.",
+    "mode": "native",
+    "example": "<div class=\"demo-scroll\" role=\"region\" aria-label=\"Beispielnotizen\" tabindex=\"0\"><p>Notiz 1 – Planung</p><p>Notiz 2 – Material</p><p>Notiz 3 – Durchführung</p><p>Notiz 4 – Dokumentation</p><p>Notiz 5 – Abschluss</p></div>"
+  },
+  {
+    "id": "sidebar-layout",
+    "title": "Sidebar Layout",
+    "intent": "Place supporting content beside the main area",
+    "purpose": "Kombiniere Hauptinhalt und ergänzende Seitenleiste.",
+    "guidance": "Auf schmaler Breite logisch stapeln; Seitenleiste darf keine Pflichtinformation unerreichbar machen.",
+    "decision": "Ist Seitenleiste Navigation, Zusatzinformation oder Arbeitsbereich?",
+    "check": "Die Reihenfolge bleibt auf einem schmalen Bildschirm sinnvoll.",
+    "mode": "visual",
+    "example": "<div class=\"demo-sidebar\"><div><strong>Hauptinhalt</strong><p>Beschreibung des Auftrags.</p></div><aside><strong>Zusatz</strong><p>Materialliste</p></aside></div>"
+  },
+  {
+    "id": "split",
+    "title": "Split Layout",
+    "intent": "Present related content side by side",
+    "purpose": "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
+    "guidance": "Unterschiedliche Inhaltsmengen und schmale Viewports berücksichtigen.",
+    "decision": "Sind Bereiche gleichrangig oder führt einer den Leser?",
+    "check": "Bei Umbruch bleibt die Reihenfolge erklärbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-split\"><div><strong>Aufgabe</strong><p>Ein Regal bauen.</p></div><div><strong>Ergebnis</strong><p>Ein Platz für Werkzeug.</p></div></div>"
+  },
+  {
+    "id": "stack",
+    "title": "Stack",
+    "intent": "Arrange items vertically with consistent spacing",
+    "purpose": "Forme eine vertikale Gruppe mit nachvollziehbarem Abstand.",
+    "guidance": "Reihenfolge im DOM entspricht dem Lesefluss; keine Erste/Letzte-Kind-Ausnahmen nötig, wenn gap passt.",
+    "decision": "Welche Elemente bilden eine Gruppe?",
+    "check": "Uneinheitliche Textlängen verändern nicht die Gruppenstruktur.",
+    "mode": "visual",
+    "example": "<div class=\"demo-stack\"><div class=\"demo-box\">Titel</div><div class=\"demo-box\">Beschreibung</div><div class=\"demo-box\">Nächster Schritt</div></div>"
+  },
+  {
+    "id": "sticky",
+    "title": "Sticky Position",
+    "intent": "Keep a local header visible while scrolling",
+    "purpose": "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
+    "guidance": "Sticky braucht Platz und passende Scrollgrenzen; überdeckte Ziele und Fokus bei Zoom vermeiden.",
+    "decision": "In welchem Container gilt das Haften und wann endet es?",
+    "check": "Beim Scrollen bleibt die Überschrift lesbar, andere Inhalte bleiben erreichbar.",
+    "mode": "native",
+    "example": "<div class=\"demo-scroll\" role=\"region\" aria-label=\"Liste mit fixierter Gruppenüberschrift\" tabindex=\"0\"><h3 class=\"demo-sticky\">Materialliste</h3><p>Holz</p><p>Schrauben</p><p>Leim</p><p>Schleifpapier</p><p>Werkzeug</p></div>"
+  },
+  {
+    "id": "switcher",
+    "title": "Switcher",
+    "intent": "Change layout when available space runs out",
+    "purpose": "Wechsle ohne feste Gerätekategorie zwischen nebeneinander und untereinander.",
+    "guidance": "Intrinsische Mindestbreiten und natürliche Umbrüche statt ausschließlich Geräteklassen nutzen.",
+    "decision": "Bei welcher nutzbaren Breite können beide Bereiche sinnvoll nebeneinander stehen?",
+    "check": "Langer Text führt zum Umbruch statt abgeschnittenem Inhalt.",
+    "mode": "visual",
+    "example": "<div class=\"demo-switcher\"><div>Übersicht des Auftrags</div><div>Details mit längerer Beschreibung</div></div>"
+  }
+]

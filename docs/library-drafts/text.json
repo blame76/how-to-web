@@ -1,0 +1,134 @@
+[
+  {
+    "id": "abbreviation",
+    "title": "Abbreviation",
+    "intent": "Explain an unfamiliar abbreviation",
+    "purpose": "Mache Abkürzungen beim ersten Auftreten verständlich.",
+    "guidance": "Expansion nicht nur im title verstecken; relevante Erklärung sichtbar machen.",
+    "decision": "Welche Abkürzung kennt die Zielgruppe wahrscheinlich nicht?",
+    "check": "Bedeutung ist auf Touch-Geräten ohne Hover verständlich.",
+    "mode": "visual",
+    "example": "<p>Eine <abbr title=\"Application Programming Interface\">API</abbr> (Application Programming Interface, Programmierschnittstelle) ermöglicht den Austausch zwischen Anwendungen.</p>"
+  },
+  {
+    "id": "address",
+    "title": "Address",
+    "intent": "Mark relevant contact information",
+    "purpose": "Kennzeichne Kontaktinformationen zu einer Seite oder einem eigenständigen Artikel.",
+    "guidance": "address nicht für jede geografische Ortsangabe verwenden; Kontaktangaben aktuell und zweckgebunden halten.",
+    "decision": "Wessen Kontakt ist es, und welche Angaben sollen öffentlich sein?",
+    "check": "Kontaktkontext ist ohne Schrägschrift eindeutig.",
+    "mode": "visual",
+    "example": "<address><strong>Fiktive Redaktion</strong><br>Werkstattjournal (Beispiel)<br>Kontakt: redaktion@example.invalid</address>"
+  },
+  {
+    "id": "blockquote",
+    "title": "Blockquote",
+    "intent": "Distinguish a longer quotation",
+    "purpose": "Setze eine längere zitierte Passage vom eigenen Text ab.",
+    "guidance": "Quelle und Attribution sichtbar angeben; keine echten Zitate erfinden.",
+    "decision": "Ist es ein Zitat, ein Auszug oder ein eigenes Statement?",
+    "check": "Passage und Zuordnung sind unterscheidbar.",
+    "mode": "visual",
+    "example": "<figure><blockquote>Ein guter Entwurf erklärt, was noch offen ist.</blockquote><figcaption>Fiktiver Beispieltext, keine reale Person.</figcaption></figure>"
+  },
+  {
+    "id": "code",
+    "title": "Code",
+    "intent": "Present literal code and commands",
+    "purpose": "Stelle Code als Code dar, ohne ihn auszuführen.",
+    "guidance": "Kurze Fragmente in code, Blöcke in pre; HTML-Zeichen korrekt escapen, lange Zeilen lokal scrollen lassen.",
+    "decision": "Ist Code zum Lesen, Kopieren oder Ausführen gedacht?",
+    "check": "Beispiel-HTML wird als Text und nicht als Schaltfläche dargestellt.",
+    "mode": "visual",
+    "example": "<pre class=\"demo-code\"><code>&lt;button type=\"button\"&gt;Aktion&lt;/button&gt;</code></pre>"
+  },
+  {
+    "id": "emphasis",
+    "title": "Emphasis",
+    "intent": "Communicate emphasis and importance",
+    "purpose": "Hebe Bedeutung und Betonung semantisch nachvollziehbar hervor.",
+    "guidance": "em für Betonung, strong für Wichtigkeit; nicht jede visuelle Hervorhebung hat diese semantische Bedeutung.",
+    "decision": "Was soll betont oder als wichtig markiert werden?",
+    "check": "Der Satz bleibt auch ohne Fett- und Kursivschrift verständlich.",
+    "mode": "visual",
+    "example": "<p>Prüfe <em>zuerst</em> den Inhalt. <strong>Keine echten Kundendaten in der Demo verwenden.</strong></p>"
+  },
+  {
+    "id": "footnote-note",
+    "title": "Footnote / Note",
+    "intent": "Connect a detail or source with its reference",
+    "purpose": "Verknüpfe ergänzende Angaben mit der Textstelle, auf die sie sich beziehen.",
+    "guidance": "Fußnote braucht eindeutiges Sprungziel und Rückweg; zentrale Informationen gehören nicht in Kleindruck.",
+    "decision": "Ist die Anmerkung Quelle oder notwendige Erläuterung?",
+    "check": "Hin- und Rücklink funktionieren.",
+    "mode": "native",
+    "example": "<p id=\"demo-note-ref\">Die Werkstatt hat einen Beispielplan.<sup><a href=\"#demo-note\">1</a></sup></p><p id=\"demo-note\"><small>1. Fiktive Erklärung. <a href=\"#demo-note-ref\">Zurück zur Textstelle</a></small></p>"
+  },
+  {
+    "id": "heading",
+    "title": "Heading",
+    "intent": "Structure content with meaningful headings",
+    "purpose": "Gliedere Inhalt durch aussagekräftige Überschriften.",
+    "guidance": "Ebenen folgen dem Dokument, nicht gewünschter Schriftgröße. Verwende keine Überschrift nur zur visuellen Hervorhebung.",
+    "decision": "Welche Themen und Unterthemen braucht der Text?",
+    "check": "Die Beispielüberschrift folgt logisch auf die Abschnittsüberschrift.",
+    "mode": "visual",
+    "example": "<section><h3>Werkzeuge vorbereiten</h3><p>Benötigte Dinge zusammenstellen.</p><h4>Checkliste</h4><p>Messgerät und Schraubendreher prüfen.</p></section>"
+  },
+  {
+    "id": "lead-intro",
+    "title": "Lead / Intro",
+    "intent": "Explain the point before the detail",
+    "purpose": "Gib am Anfang kurz Orientierung zu Inhalt und Nutzen.",
+    "guidance": "Eine Einleitung ergänzt die Überschrift, statt sie zu wiederholen; keine unbegründeten Versprechen.",
+    "decision": "Welche Frage beantwortet der folgende Text?",
+    "check": "Leser versteht das Thema vor dem ersten Detailabschnitt.",
+    "mode": "visual",
+    "example": "<h3>Materialplanung</h3><p class=\"demo-lead\">Wie aus einer einfachen Aufgabenliste eine nachvollziehbare Vorbereitung entsteht.</p><p>Im Folgenden geht es um Reihenfolge und Zuständigkeit.</p>"
+  },
+  {
+    "id": "list",
+    "title": "List",
+    "intent": "Explain sequences or related items",
+    "purpose": "Ordne zusammengehörige Dinge in einer semantischen Liste.",
+    "guidance": "ol wenn Reihenfolge zählt, ul wenn nicht, dl für Begriffe und Beschreibungen.",
+    "decision": "Ist die Reihenfolge verbindlich oder nur Gruppierung?",
+    "check": "Die Schritte werden in richtiger Reihenfolge gelesen.",
+    "mode": "visual",
+    "example": "<ol><li>Aufgabe klären</li><li>Material prüfen</li><li>Ergebnis dokumentieren</li></ol><ul><li>Notizblock</li><li>Stift</li></ul>"
+  },
+  {
+    "id": "paragraph",
+    "title": "Paragraph",
+    "intent": "Group sentences around one thought",
+    "purpose": "Forme gut lesbare Absätze um einen zusammengehörigen Gedanken.",
+    "guidance": "p für Absätze, CSS für Abstände; keine Zeilenumbrüche als Ersatz für Absatzstruktur.",
+    "decision": "Welche Aussage gehört in einen eigenen Absatz?",
+    "check": "Die Absätze bleiben bei größerer Schrift getrennt.",
+    "mode": "visual",
+    "example": "<p>Zuerst definieren wir, was ein Auftrag leisten soll.</p><p>Danach prüfen wir, welche Materialien und Schritte dafür erforderlich sind.</p>"
+  },
+  {
+    "id": "table",
+    "title": "Table",
+    "intent": "Compare structured data across columns and rows",
+    "purpose": "Stelle echte tabellarische Beziehungen verständlich dar.",
+    "guidance": "Caption und passende Kopfzellen benennen Struktur; Tabellen nicht für Layout nutzen. Bei Breite lokal scrollen, ohne Daten abzuschneiden.",
+    "decision": "Welche Einheiten und Kopfbeziehungen braucht die Tabelle?",
+    "check": "Zeile und Spalte identifizieren jede Stückzahl eindeutig.",
+    "mode": "visual",
+    "example": "<table class=\"demo-table\"><caption>Fiktive Materialliste</caption><thead><tr><th scope=\"col\">Material</th><th scope=\"col\">Anzahl</th></tr></thead><tbody><tr><th scope=\"row\">Stift</th><td>2</td></tr><tr><th scope=\"row\">Block</th><td>4</td></tr></tbody></table>"
+  },
+  {
+    "id": "time-date",
+    "title": "Time & Date",
+    "intent": "Present dates in readable and machine-friendly form",
+    "purpose": "Zeige Datum oder Zeitpunkt verständlich und bei Bedarf maschinenlesbar.",
+    "guidance": "time mit zutreffendem datetime; Zeitpunkte brauchen bei verteilten Systemen eine klare Zeitzone. Relative Zeit allein kann unklar werden.",
+    "decision": "Ist ein Kalendertag, Zeitpunkt oder Zeitraum gemeint?",
+    "check": "Sichtbares Datum und datetime bezeichnen dasselbe Datum.",
+    "mode": "visual",
+    "example": "<p>Fiktiver Termin: <time datetime=\"2027-01-12\">12. Januar 2027</time>.</p><p>Beispieluhrzeit: <time datetime=\"2027-01-12T10:00:00+01:00\">10 Uhr (MEZ)</time>.</p>"
+  }
+]

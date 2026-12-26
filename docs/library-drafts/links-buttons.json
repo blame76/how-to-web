@@ -1,0 +1,68 @@
+[
+  {
+    "id": "button-group",
+    "title": "Button Group",
+    "intent": "Group related actions",
+    "purpose": "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
+    "guidance": "Jede Aktion bleibt eigenständig erreichbar; Gruppe ist nicht automatisch Toolbar mit Pfeiltastensteuerung.",
+    "decision": "Welche Aktionen gehören zusammen, und welche ist primär?",
+    "check": "Jeder Button löst nur die benannte lokale Aktion aus.",
+    "mode": "local",
+    "example": "<div class=\"demo-flex\" role=\"group\" aria-label=\"Beispielansicht\"><button type=\"button\" data-demo-action=\"message\" data-message=\"Listenansicht gewählt (Demo)\">Liste</button><button type=\"button\" data-demo-action=\"message\" data-message=\"Rasteransicht gewählt (Demo)\">Raster</button></div><p role=\"status\" data-demo-status></p>"
+  },
+  {
+    "id": "button",
+    "title": "Button",
+    "intent": "Trigger a named action",
+    "purpose": "Löse eine klar benannte Handlung aus.",
+    "guidance": "Für eine Aktion nativen Button, für Navigation Link. type bewusst setzen; Erfolg erst nach Ausführung melden.",
+    "decision": "Was ändert die Aktion und welche Zustände sind nötig?",
+    "check": "Enter und Leertaste lösen die lokale Aktion aus.",
+    "mode": "local",
+    "example": "<button type=\"button\" data-demo-action=\"message\" data-message=\"Beispielaktion ausgeführt.\">Beispielaktion ausführen</button><p role=\"status\" data-demo-status></p>"
+  },
+  {
+    "id": "icon-button",
+    "title": "Icon Button",
+    "intent": "Trigger an action with a compact symbol",
+    "purpose": "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
+    "guidance": "Symbol ist dekorativ, der Button hat einen programmatischen Namen; ausreichend große Zielfläche und sichtbarer Fokus.",
+    "decision": "Ist das Symbol ohne Text bekannt genug für die Zielgruppe?",
+    "check": "Das Bedienelement heißt auch ohne Symbol „Hinweis anzeigen“.",
+    "mode": "local",
+    "example": "<button type=\"button\" aria-label=\"Hinweis anzeigen\" data-demo-action=\"message\" data-message=\"Dies ist der lokale Beispielhinweis.\"><span aria-hidden=\"true\">ⓘ</span></button><p role=\"status\" data-demo-status></p>"
+  },
+  {
+    "id": "icon-link",
+    "title": "Icon Link",
+    "intent": "Navigate with a compact symbol",
+    "purpose": "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
+    "guidance": "Ein Link braucht echtes href; Symbol nicht als einziger zugänglicher Name.",
+    "decision": "Welches Ziel öffnet sich und sollte es als sichtbarer Text angegeben werden?",
+    "check": "Der Linkname identifiziert das Ziel ohne Symbol.",
+    "mode": "native",
+    "example": "<a class=\"button\" href=\"#details\"><span aria-hidden=\"true\">↗</span> &nbsp; Details ansehen</a>"
+  },
+  {
+    "id": "link",
+    "title": "Link",
+    "intent": "Navigate to a meaningful destination",
+    "purpose": "Führe zu einer anderen Seite oder einem Abschnitt.",
+    "guidance": "Echtes href, verständlicher Linktext und sichtbarer Fokus; keine Aktion mit Pseudolink ausführen.",
+    "decision": "Welches Ziel ist stabil und öffnet es im selben Kontext?",
+    "check": "Der Link führt zum benannten Abschnitt.",
+    "mode": "native",
+    "example": "<p>Mehr zur Umsetzung: <a href=\"#details\">Anatomie und Entscheidungen</a>.</p>"
+  },
+  {
+    "id": "split-button",
+    "title": "Split Button",
+    "intent": "Offer a primary action plus alternatives",
+    "purpose": "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
+    "guidance": "Zwei eigenständig benannte Auslöser; zusätzliche Aktionen nicht mit der Hauptaktion verwechseln.",
+    "decision": "Welche Aktion ist Standard, und sind Alternativen wirklich nötig?",
+    "check": "Alternative lässt sich öffnen, ohne Hauptaktion auszuführen.",
+    "mode": "local",
+    "example": "<div class=\"demo-flex\"><button type=\"button\" class=\"primary\" data-demo-action=\"message\" data-message=\"Beispiel: Lokal gespeichert.\">Lokal speichern</button><details><summary>Weitere Aktionen</summary><button type=\"button\" data-demo-action=\"message\" data-message=\"Beispiel: Export ausgewählt.\">Export (Demo)</button></details></div><p role=\"status\" data-demo-status></p>"
+  }
+]

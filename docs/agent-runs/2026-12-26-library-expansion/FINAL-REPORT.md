@@ -1,0 +1,2 @@
+# Handoff
+120 previously empty topic paths now have a unique illustrative study, Markdown instruction, local agent index and machine-readable example variant. Categorized searchable collection contains 134 previews and eight canonical contracts. No new canonical contract or publication approval implied. 57 visual, 43 native HTML and 20 local-interaction study examples. The earlier 14 preview entries and their planned variants remain unchanged; PR #14, independent benchmarks and manual quality review remain open.

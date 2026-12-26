@@ -1,0 +1,13 @@
+{
+  "id": "error-message",
+  "status": "illustrative-preview",
+  "preview": "../index.html#example",
+  "variants": [
+    {
+      "id": "native-example",
+      "title": "Bedienbares HTML-Beispiel",
+      "example": "../index.html#example",
+      "mode": "native"
+    }
+  ]
+}

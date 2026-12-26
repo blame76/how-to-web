@@ -1,0 +1,123 @@
+[
+  {
+    "id": "anchor-navigation",
+    "title": "Anchor Navigation",
+    "intent": "Jump to sections on the same page",
+    "purpose": "Führe gezielt zu Abschnitten derselben Seite.",
+    "guidance": "Echte Fragmentlinks verwenden, Überschriften verständlich benennen und verdeckte Ziele vermeiden.",
+    "decision": "Welche Abschnitte brauchen direkten Zugriff?",
+    "check": "Links springen zum tatsächlichen Abschnitt.",
+    "mode": "native",
+    "example": "<nav aria-label=\"Beispiel-Inhaltsnavigation\"><ul><li><a href=\"#details\">Details</a></li><li><a href=\"#prompt\">KI-Bauanregung</a></li><li><a href=\"#review\">Ergebnis prüfen</a></li></ul></nav>"
+  },
+  {
+    "id": "back-to-top",
+    "title": "Back to Top",
+    "intent": "Return to the beginning of a long page",
+    "purpose": "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
+    "guidance": "Ein Fragmentlink braucht keine JavaScript-Animation; bei kurzen Seiten ist er oft überflüssig.",
+    "decision": "Wo ist Anfang und ist der zusätzliche Link sinnvoll?",
+    "check": "Link führt zurück zum Hauptinhalt.",
+    "mode": "native",
+    "example": "<a class=\"button\" href=\"#main\">↑ Zum Anfang des Inhalts</a>"
+  },
+  {
+    "id": "breadcrumb",
+    "title": "Breadcrumb",
+    "intent": "Explain where a page sits in a hierarchy",
+    "purpose": "Zeige eine nachvollziehbare Seitenhierarchie und Elternziele.",
+    "guidance": "Breadcrumb ist keine Browserhistorie; aktuelle Seite erkennbar, Trennzeichen dekorativ.",
+    "decision": "Welche stabile Hierarchie entspricht dem Inhalt?",
+    "check": "Aktuelle Seite ist auch ohne Farbe eindeutig.",
+    "mode": "native",
+    "example": "<nav aria-label=\"Beispiel-Breadcrumb\"><ol class=\"demo-breadcrumb\"><li><a href=\"@ROOT@\">Bibliothek</a></li><li><a href=\"@ROOT@#previews\">Beispiele</a></li><li aria-current=\"page\">Breadcrumb</li></ol></nav>"
+  },
+  {
+    "id": "burger-button",
+    "title": "Burger Button",
+    "intent": "Reveal compact navigation",
+    "purpose": "Öffne eine Navigation bei begrenztem Platz über einen klar benannten Auslöser.",
+    "guidance": "Nicht nur Hamburger-Symbol: Name und offener Zustand sind entscheidend. Native Details als einfache nichtmodale Umsetzung.",
+    "decision": "Bleibt die Navigation inline oder wird sie ein Overlay?",
+    "check": "Offen und geschlossen sind sichtbar und per Tastatur bedienbar.",
+    "mode": "native",
+    "example": "<details><summary>☰ Menü</summary><nav aria-label=\"Kompakte Beispielnavigation\"><ul><li><a href=\"#details\">Details</a></li><li><a href=\"#prompt\">Bauanregung</a></li></ul></nav></details>"
+  },
+  {
+    "id": "dropdown-menu",
+    "title": "Dropdown Menu",
+    "intent": "Show grouped navigation destinations",
+    "purpose": "Blende unter einem Navigationsauslöser Ziele ein.",
+    "guidance": "Für normale Webnavigation Links und Disclosure bevorzugen; kein Anwendungsmenü nachahmen.",
+    "decision": "Welche Ebene und welche Zielgruppen brauchen Gruppierung?",
+    "check": "Linkziele bleiben mit Tastatur erreichbar.",
+    "mode": "native",
+    "example": "<nav aria-label=\"Beispiel-Dropdown\"><details><summary>Ressourcen</summary><ul><li><a href=\"@ROOT@\">Bibliothek</a></li><li><a href=\"#prompt\">Bauanregung</a></li></ul></details></nav>"
+  },
+  {
+    "id": "footer-navigation",
+    "title": "Footer Navigation",
+    "intent": "Provide supporting destinations at the end",
+    "purpose": "Biete am Seitenende dauerhaft nützliche Ziele an.",
+    "guidance": "Links nach Aufgaben gruppieren; rechtliche und Kontaktziele nicht durch Dekoration verschleiern.",
+    "decision": "Welche unterstützenden Ziele sind für die konkrete Website erforderlich?",
+    "check": "Linktexte sind ohne visuelle Gruppierung verständlich.",
+    "mode": "native",
+    "example": "<nav class=\"demo-box\" aria-label=\"Beispiel-Footernavigation\"><h3>Ressourcen</h3><ul><li><a href=\"@ROOT@\">Bibliothek</a></li><li><a href=\"@ROOT@llms.txt\">Agenten-Index</a></li></ul></nav>"
+  },
+  {
+    "id": "nav",
+    "title": "Navigation Landmark",
+    "intent": "Identify a meaningful navigation region",
+    "purpose": "Kennzeichne eine Gruppe wichtiger Navigationslinks.",
+    "guidance": "nav nicht um jede beliebige Linkliste legen; mehrere Navigationsbereiche unterscheidbar benennen.",
+    "decision": "Welche Linkgruppe ist eine zentrale Navigation?",
+    "check": "Die Navigationsregion hat einen verständlichen Namen.",
+    "mode": "native",
+    "example": "<nav aria-label=\"Beispiel: Themen\"><ul><li><a href=\"#details\">Aufbau</a></li><li><a href=\"#prompt\">KI</a></li></ul></nav>"
+  },
+  {
+    "id": "pagination",
+    "title": "Pagination",
+    "intent": "Navigate stable pages of a result list",
+    "purpose": "Teile große Ergebnismengen in nachvollziehbare Seiten.",
+    "guidance": "Aktuelle Seite, Gesamtzahl soweit bekannt, vorher/nachher und stabile URLs für echte Daten. Lokale Demo nutzt vorhandene Inhalte.",
+    "decision": "Seitenbasiert oder Cursor-basiert, und ist die Gesamtzahl bekannt?",
+    "check": "Aktiver Seitenwert und Inhalt bleiben synchron.",
+    "mode": "local",
+    "example": "<p data-demo-page>Seite 1: Werkstattnotiz</p><div class=\"demo-flex\" role=\"group\" aria-label=\"Beispielseiten\"><button type=\"button\" data-demo-action=\"page\" data-page=\"1\" aria-current=\"page\">1</button><button type=\"button\" data-demo-action=\"page\" data-page=\"2\">2</button><button type=\"button\" data-demo-action=\"page\" data-page=\"3\">3</button></div><p role=\"status\" data-demo-status></p>"
+  },
+  {
+    "id": "primary-navigation",
+    "title": "Primary Navigation",
+    "intent": "Offer the main destinations",
+    "purpose": "Zeige die wichtigsten Ziele für typische Aufgaben.",
+    "guidance": "Wenige klare Ziele, aktuelle Seite kennzeichnen und mobile Nutzung ohne Hover planen.",
+    "decision": "Welche Ziele decken die häufigsten Absichten ab?",
+    "check": "Beispielziele sind klar benannt und tatsächlich erreichbar.",
+    "mode": "native",
+    "example": "<nav aria-label=\"Beispiel-Hauptnavigation\" class=\"demo-flex\"><a href=\"@ROOT@\">Start</a><a href=\"@ROOT@#catalog\">Bibliothek</a><a href=\"@ROOT@build/\">Mit KI bauen</a></nav>"
+  },
+  {
+    "id": "secondary-navigation",
+    "title": "Secondary Navigation",
+    "intent": "Navigate within a section or context",
+    "purpose": "Biete Ziele innerhalb eines bereits gewählten Themenbereichs.",
+    "guidance": "Primäre und sekundäre Navigation unterschiedlich benennen; aktueller Kontext bleibt erkennbar.",
+    "decision": "Welche Ziele sind nur in diesem Kontext relevant?",
+    "check": "Nutzer erkennt den Bezug zwischen Abschnitt und Zielen.",
+    "mode": "native",
+    "example": "<nav aria-label=\"Beispiel: Innerhalb der Referenz\"><p><strong>Navigation verstehen</strong></p><ul><li><a href=\"#details\">Aufbau</a></li><li><a href=\"#review\">Prüfung</a></li></ul></nav>"
+  },
+  {
+    "id": "sidebar-navigation",
+    "title": "Sidebar Navigation",
+    "intent": "Browse a stable section list",
+    "purpose": "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
+    "guidance": "Linkliste statt unnötigem Tree-Widget; auf Mobilgeräten zugänglichen alternativen Zugang bieten.",
+    "decision": "Wie tief ist die Hierarchie und welche Gruppen bleiben offen?",
+    "check": "Alle Ziele bleiben im schmalen Layout erreichbar.",
+    "mode": "native",
+    "example": "<div class=\"demo-sidebar\"><nav aria-label=\"Beispiel-Seitennavigation\"><ul><li><a href=\"#details\">Aufbau</a></li><li><a href=\"#prompt\">Bauanregung</a></li></ul></nav><div>Inhalt der gewählten Referenz</div></div>"
+  }
+]

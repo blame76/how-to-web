@@ -1,0 +1,13 @@
+{
+  "id": "form",
+  "status": "illustrative-preview",
+  "preview": "../index.html#example",
+  "variants": [
+    {
+      "id": "local-demo",
+      "title": "Lokale Interaktionsdemo",
+      "example": "../index.html#example",
+      "mode": "local"
+    }
+  ]
+}

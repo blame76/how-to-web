@@ -1,0 +1,222 @@
+[
+  {
+    "id": "checkbox",
+    "title": "Checkbox",
+    "intent": "Let people independently select options",
+    "purpose": "Erlaube eine oder mehrere unabhängig auswählbare Optionen.",
+    "guidance": "Native Checkbox mit sichtbarer Beschriftung; Vorbelegung muss fachlich begründet sein, nicht versteckte Zustimmung.",
+    "decision": "Welche Optionen sind unabhängig, verpflichtend oder ausgeschlossen?",
+    "check": "Labelklick und Leertaste wechseln denselben Zustand.",
+    "mode": "native",
+    "example": "<fieldset><legend>Berichtsformat</legend><label class=\"choice\"><input type=\"checkbox\" checked> PDF</label><label class=\"choice\"><input type=\"checkbox\"> CSV</label></fieldset>"
+  },
+  {
+    "id": "datepicker",
+    "title": "Date Picker",
+    "intent": "Choose a calendar date",
+    "purpose": "Ermögliche eine Datumsangabe als Datum statt frei formatiertem Text.",
+    "guidance": "Native Datumseingabe bevorzugen, wenn sie den Bedarf deckt; Grenzen und Zeitzonen für Termine getrennt klären.",
+    "decision": "Welcher Zeitraum ist zulässig und handelt es sich um Datum oder Zeitpunkt?",
+    "check": "Das Feld ist beschriftet und akzeptiert das erlaubte Datum.",
+    "mode": "native",
+    "example": "<label for=\"demo-date\">Beispieltermin</label><input type=\"date\" id=\"demo-date\" min=\"2027-01-01\" max=\"2027-12-31\" value=\"2027-01-12\"><p>Demo: Termine im Jahr 2027.</p>"
+  },
+  {
+    "id": "drag-drop-upload",
+    "title": "Drag & Drop Upload",
+    "intent": "Offer a drop zone with accessible fallback",
+    "purpose": "Lasse Dateien bequem auswählen, ohne ausschließlich Ziehen zu verlangen.",
+    "guidance": "Dateiauswahl bleibt per Tastatur verfügbar; Typ, Größe und Inhalt müssen serverseitig kontrolliert werden.",
+    "decision": "Welche Formate, Grenzen und Fehlerzustände gelten?",
+    "check": "Datei lässt sich auch ausschließlich über den Dateiauswahldialog auswählen.",
+    "mode": "native",
+    "example": "<div class=\"demo-drop\"><label for=\"demo-drop-file\">Datei auswählen</label><input id=\"demo-drop-file\" type=\"file\" accept=\".pdf\"><p>Demo des alternativen Auswahlwegs; kein Drag-and-drop und kein Upload.</p></div>"
+  },
+  {
+    "id": "error-message",
+    "title": "Error Message",
+    "intent": "Make a field error understandable",
+    "purpose": "Beschreibe den konkreten Fehler und eine Korrekturmöglichkeit.",
+    "guidance": "Kein roter Rahmen als alleinige Meldung; ordne Fehler dem Eingabefeld zu.",
+    "decision": "Welche Regeln sind verbindlich und welche Eingaben lassen sich korrigieren?",
+    "check": "Die Meldung nennt eine verständliche Korrektur.",
+    "mode": "native",
+    "example": "<label for=\"demo-size\">Anzahl (1–10)</label><input id=\"demo-size\" type=\"number\" min=\"1\" max=\"10\" value=\"12\" aria-invalid=\"true\" aria-describedby=\"demo-range-error\"><p class=\"demo-error\" id=\"demo-range-error\">Wähle eine Zahl zwischen 1 und 10.</p>"
+  },
+  {
+    "id": "fieldset-legend",
+    "title": "Fieldset & Legend",
+    "intent": "Group related form choices",
+    "purpose": "Verbinde zusammengehörige Felder mit einer verständlichen Gruppenfrage.",
+    "guidance": "Fieldset und Legend geben einer Gruppe Kontext; einzelne Felder brauchen weiterhin ihre Namen.",
+    "decision": "Welche Eingaben beantworten gemeinsam eine Frage?",
+    "check": "Jede Radio-Option ist im Kontext „Abholung“ verständlich.",
+    "mode": "native",
+    "example": "<fieldset><legend>Abholung</legend><label class=\"choice\"><input type=\"radio\" name=\"pickup\" checked> Vormittag</label><label class=\"choice\"><input type=\"radio\" name=\"pickup\"> Nachmittag</label></fieldset>"
+  },
+  {
+    "id": "file-input",
+    "title": "File Input",
+    "intent": "Select local files safely",
+    "purpose": "Ermögliche die Auswahl einer Datei mit klaren Einschränkungen.",
+    "guidance": "accept ist eine Auswahlhilfe und keine Sicherheitsgrenze; Dateien erst nach eindeutiger Aktion übertragen und serverseitig prüfen.",
+    "decision": "Welche Anzahl, Größe, Typen und Zwecke sind zulässig?",
+    "check": "Die Datei kann ausgewählt werden, ohne dass die Demo etwas überträgt.",
+    "mode": "native",
+    "example": "<label for=\"demo-file\">Beispieldokument (PDF)</label><input id=\"demo-file\" type=\"file\" accept=\".pdf\"><p>Nur lokale Auswahl. Es wird nichts hochgeladen.</p>"
+  },
+  {
+    "id": "form-actions",
+    "title": "Form Actions",
+    "intent": "Provide clear save and cancel actions",
+    "purpose": "Trenne die eigentliche Aktion von ungefährlichen Alternativen.",
+    "guidance": "Buttons benennen ihre Folgen; Abbruch darf Daten nicht unbemerkt löschen.",
+    "decision": "Was bedeutet Speichern, und wie werden ungespeicherte Eingaben behandelt?",
+    "check": "Nutzer kann lokale Demo speichern oder auf den Anfang zurücksetzen.",
+    "mode": "local",
+    "example": "<form data-demo-form><label for=\"demo-draft\">Beispielnotiz</label><input id=\"demo-draft\" value=\"Skizze\"><div class=\"demo-flex\"><button class=\"primary\" type=\"submit\">Lokal prüfen</button><button type=\"reset\">Zurücksetzen</button></div><p role=\"status\" data-demo-status></p></form>"
+  },
+  {
+    "id": "form",
+    "title": "Form",
+    "intent": "Collect related information for a task",
+    "purpose": "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
+    "guidance": "Beschrifte alle Felder, nutze native Validierung wo passend und prüfe auf dem Server. Das Submission-Pattern ergänzt den Ablauf.",
+    "decision": "Welche Daten braucht der Empfänger wirklich und was passiert bei Fehlern?",
+    "check": "Pflichtfeld fehlt: Browser verhindert lokale Bestätigung.",
+    "mode": "local",
+    "example": "<form data-demo-form><label for=\"demo-form-topic\">Thema (Pflichtfeld)</label><input id=\"demo-form-topic\" required><label for=\"demo-form-note\">Notiz (optional)</label><textarea id=\"demo-form-note\" rows=\"2\"></textarea><button type=\"submit\" class=\"primary\">Lokal prüfen</button><p role=\"status\" data-demo-status></p></form>"
+  },
+  {
+    "id": "help-text",
+    "title": "Help Text",
+    "intent": "Provide instructions before an error occurs",
+    "purpose": "Erkläre Format, Umfang oder Konsequenz einer Eingabe vorab.",
+    "guidance": "Hilfetext mit aria-describedby zuordnen und sichtbar lassen; Placeholder nicht als einzige Hilfe verwenden.",
+    "decision": "Welche Einschränkung braucht der Nutzer vor Beginn?",
+    "check": "Beschriftung und Hilfe bleiben bei der Eingabe sichtbar.",
+    "mode": "native",
+    "example": "<label for=\"demo-slug\">Kurzname</label><input id=\"demo-slug\" aria-describedby=\"demo-help-text\"><p id=\"demo-help-text\">Beispiel: werkstatt-notiz. Verwende Kleinbuchstaben und Bindestriche.</p>"
+  },
+  {
+    "id": "input-group",
+    "title": "Input Group",
+    "intent": "Show an input with an adjacent unit",
+    "purpose": "Kombiniere Eingabe und ergänzende Einheit oder Aktion.",
+    "guidance": "Zusätze dürfen den Namen des Feldes nicht ersetzen; die Einheit muss klar zugeordnet sein.",
+    "decision": "Ist der Zusatz feste Einheit, Währung oder wirklich eine Aktion?",
+    "check": "Auch ohne visuelle Gruppierung ist der Betrag in Euro verständlich.",
+    "mode": "native",
+    "example": "<label for=\"demo-amount\">Beispielbetrag in Euro</label><div class=\"demo-input-group\"><input id=\"demo-amount\" type=\"number\" min=\"0\" step=\"0.01\"><span aria-hidden=\"true\">€</span></div>"
+  },
+  {
+    "id": "input",
+    "title": "Input",
+    "intent": "Enter a short text value",
+    "purpose": "Ermögliche eine kurze Eingabe mit passendem Feldtyp.",
+    "guidance": "Label bleibt immer sichtbar; inputmode und autocomplete an fachlichen Zweck anpassen, nicht unnötig Daten sammeln.",
+    "decision": "Was ist der Datentyp und welche Regeln gelten?",
+    "check": "Das Feld lässt sich über sein sichtbares Label fokussieren.",
+    "mode": "native",
+    "example": "<label for=\"demo-title\">Titel der Notiz</label><input id=\"demo-title\" type=\"text\" maxlength=\"80\" placeholder=\"z. B. Materialliste\">"
+  },
+  {
+    "id": "label",
+    "title": "Label",
+    "intent": "Give a control a persistent name",
+    "purpose": "Benenne ein Eingabefeld so, dass sein Zweck ohne Kontextverlust verständlich ist.",
+    "guidance": "for und id stimmen überein; sichtbare Beschriftung nicht durch Placeholder ersetzen.",
+    "decision": "Welchen eindeutigen Namen braucht das Feld?",
+    "check": "Ein Klick auf die Beschriftung setzt den Fokus ins Feld.",
+    "mode": "native",
+    "example": "<label for=\"demo-label-target\">Projektname</label><input id=\"demo-label-target\" type=\"text\">"
+  },
+  {
+    "id": "multi-select",
+    "title": "Multi-select",
+    "intent": "Select several items from a set",
+    "purpose": "Erlaube mehrere Auswahlen, ohne die vorhandene Auswahl unklar zu machen.",
+    "guidance": "Bei wenigen Optionen sind Checkboxen oft übersichtlicher; bei langen Listen Suche und Entfernen getrennt gestalten.",
+    "decision": "Wie viele Optionen gibt es und wie viele dürfen gewählt werden?",
+    "check": "Zwei Auswahlen können gleichzeitig gesetzt und einzeln geändert werden.",
+    "mode": "native",
+    "example": "<fieldset><legend>Themen (Mehrfachauswahl)</legend><label class=\"choice\"><input type=\"checkbox\" checked> Layout</label><label class=\"choice\"><input type=\"checkbox\"> Formulare</label><label class=\"choice\"><input type=\"checkbox\" checked> Navigation</label></fieldset>"
+  },
+  {
+    "id": "otp-input",
+    "title": "One-time Code Input",
+    "intent": "Enter a one-time verification code",
+    "purpose": "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
+    "guidance": "Ein zusammenhängendes Textfeld erleichtert Einfügen; inputmode und autocomplete sind Hilfen. Demo ist keine Authentifizierung; keine echten Codes eingeben.",
+    "decision": "Wie lange gilt der Code, wie funktionieren Neuanforderung und Fehlerbehandlung?",
+    "check": "Ein fiktiver sechsstelliger Code lässt sich als Ganzes einfügen.",
+    "mode": "native",
+    "example": "<label for=\"demo-code\">Fiktiver Code (123456)</label><input id=\"demo-code\" type=\"text\" inputmode=\"numeric\" maxlength=\"6\" pattern=\"[0-9]{6}\" autocomplete=\"off\" placeholder=\"123456\"><p>Nur Beispieldaten, keine echten Zugangscodes.</p>"
+  },
+  {
+    "id": "radio",
+    "title": "Radio Button",
+    "intent": "Choose exactly one option",
+    "purpose": "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
+    "guidance": "Native Radios mit gleichem Namen und einer Gruppenbeschriftung verwenden.",
+    "decision": "Ist eine Vorauswahl sinnvoll oder muss ausdrücklich gewählt werden?",
+    "check": "Pfeiltasten wechseln innerhalb der Gruppe, nie sind zwei Optionen aktiv.",
+    "mode": "native",
+    "example": "<fieldset><legend>Lieferintervall (fiktiv)</legend><label class=\"choice\"><input type=\"radio\" name=\"interval\" checked> Wöchentlich</label><label class=\"choice\"><input type=\"radio\" name=\"interval\"> Monatlich</label></fieldset>"
+  },
+  {
+    "id": "range-slider",
+    "title": "Range Slider",
+    "intent": "Adjust a value within a range",
+    "purpose": "Ermögliche eine kontinuierliche oder gestufte Auswahl in einem Zahlenbereich.",
+    "guidance": "Beschrifte den Zweck und zeige den aktuellen Wert und die Einheit; für präzise Werte alternative Eingabe erwägen.",
+    "decision": "Welche Grenzen, Schritte und Einheiten sind sinnvoll?",
+    "check": "Pfeiltaste ändert Wert, Ausgabe folgt dem tatsächlichen Wert.",
+    "mode": "local",
+    "example": "<label for=\"demo-range\">Vorschaugröße in Prozent</label><input id=\"demo-range\" type=\"range\" min=\"50\" max=\"150\" step=\"10\" value=\"100\" data-demo-range><output for=\"demo-range\" data-demo-value>100 %</output>"
+  },
+  {
+    "id": "required-indicator",
+    "title": "Required Indicator",
+    "intent": "Explain mandatory fields",
+    "purpose": "Kennzeichne Pflichtangaben vor der Eingabe sichtbar und programmatisch.",
+    "guidance": "Stern allein reicht nicht; required ist keine serverseitige Prüfung. Optionale Felder nach einheitlicher Konvention benennen.",
+    "decision": "Welche Angaben sind wirklich notwendig?",
+    "check": "Pflichtangabe ist auch ohne Farbe und Symbol verständlich.",
+    "mode": "native",
+    "example": "<label for=\"demo-required\">Projektname (Pflichtfeld)</label><input id=\"demo-required\" required><label for=\"demo-optional\">Notiz (optional)</label><input id=\"demo-optional\">"
+  },
+  {
+    "id": "select",
+    "title": "Select",
+    "intent": "Choose one option from a list",
+    "purpose": "Biete eine nachvollziehbare Liste bekannter Optionen.",
+    "guidance": "Native Select bevorzugen wenn ausreichend; Optionsnamen klar, nicht nur Codes.",
+    "decision": "Gibt es einen neutralen Anfangswert und wie werden ungültige Optionen behandelt?",
+    "check": "Auswahl funktioniert mit Tastatur und zeigt die aktuelle Option.",
+    "mode": "native",
+    "example": "<label for=\"demo-select\">Ansicht</label><select id=\"demo-select\"><option>Liste</option><option>Raster</option><option>Kalender</option></select>"
+  },
+  {
+    "id": "switch-toggle",
+    "title": "Switch / Toggle",
+    "intent": "Turn a setting on or off",
+    "purpose": "Zeige eine binäre Einstellung mit stabilem Namen.",
+    "guidance": "Schalter für unmittelbare Einstellungen; Checkbox bei späterer Bestätigung. Programmatischer Zustand muss zur Anzeige passen.",
+    "decision": "Wirkt die Änderung sofort und kann sie widerrufen werden?",
+    "check": "Der Zustand ist per Tastatur veränderbar und sichtbar.",
+    "mode": "native",
+    "example": "<label class=\"choice demo-switch\"><input type=\"checkbox\" role=\"switch\"> Kompakte Ansicht (Demo)</label>"
+  },
+  {
+    "id": "textarea",
+    "title": "Textarea",
+    "intent": "Enter multi-line text",
+    "purpose": "Biete ausreichend Platz für längere freie Eingaben.",
+    "guidance": "Sichtbare Beschriftung, sinnvolle Zeilenhöhe, keine unnötigen Zeichenlimits; bei Absenden Datenerhalt beachten.",
+    "decision": "Welche maximale Länge ist fachlich begründet?",
+    "check": "Mehrzeilige Eingabe, Auswahl und Vergrößerung bleiben möglich.",
+    "mode": "native",
+    "example": "<label for=\"demo-textarea\">Beispielbeschreibung</label><textarea id=\"demo-textarea\" rows=\"4\">Erste Zeile\\nZweite Zeile</textarea>"
+  }
+]

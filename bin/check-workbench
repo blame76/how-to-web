@@ -184,7 +184,12 @@ for entry in previews.get("entries", []):
     check(text(entry.get("title")) and text(entry.get("intent")) and text_list(entry.get("keywords")), f"{ident} preview labels")
     check(not (directory / "build-dna.json").exists(), f"{ident} preview must not shadow a canonical contract")
     local(ROOT, reference + "index.html", f"{ident} example page")
-    local(directory, "RESEARCH.md", f"{ident} research material")
+    if "draft_source" in entry:
+        check(entry.get("example_mode") in {"native", "local", "visual"}, f"{ident} draft example mode")
+        for field in ("markdown", "llms", "source_notes"):
+            local(directory, entry.get(field), f"{ident} draft {field}")
+    else:
+        local(directory, "RESEARCH.md", f"{ident} research material")
     variants = read(directory / "examples/variants.json")
     check(variants.get("id") == ident and variants.get("status") == "illustrative-preview", f"{ident} variants identity")
     check(variants.get("preview") == "../index.html#example", f"{ident} preview locator")

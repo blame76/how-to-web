@@ -1,0 +1,101 @@
+[
+  {
+    "id": "badge",
+    "title": "Badge",
+    "intent": "Label an item with a short status",
+    "purpose": "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
+    "guidance": "Text muss die Bedeutung tragen; ein Badge ist nicht automatisch ein Button.",
+    "decision": "Welche Zustände gibt es wirklich, und wer liefert sie?",
+    "check": "Ohne Farbe bleibt „Entwurf“ eindeutig.",
+    "mode": "visual",
+    "example": "<p class=\"demo-line\">Artikel <span class=\"demo-tag\">Entwurf</span></p><p class=\"demo-line\">Handbuch <span class=\"demo-tag neutral\">Freigegeben</span></p>"
+  },
+  {
+    "id": "feature-list",
+    "title": "Feature List",
+    "intent": "Compare useful capabilities",
+    "purpose": "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
+    "guidance": "Nutze eine Liste mit konsistentem Detailgrad; Symbole ergänzen den Text.",
+    "decision": "Welche Eigenschaften sind nachweisbar und für die Zielgruppe relevant?",
+    "check": "Bei langen Bezeichnungen bleiben Liste und Reihenfolge verständlich.",
+    "mode": "visual",
+    "example": "<h3>Werkstattplan</h3><ul class=\"demo-list\"><li>Termine in einer Wochenansicht</li><li>Notizen pro Auftrag</li><li>Export als CSV</li></ul>"
+  },
+  {
+    "id": "feed-item",
+    "title": "Feed Item",
+    "intent": "Summarize an update",
+    "purpose": "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
+    "guidance": "Autor und Zeit sind Inhalt, keine rein dekorativen Metadaten; vermeide erfundene Aktivitätszahlen.",
+    "decision": "Welche Aktionen sind nötig und welche Daten sind öffentlich?",
+    "check": "Der Beitrag ist ohne Avatar und ohne Interaktionen vollständig verständlich.",
+    "mode": "visual",
+    "example": "<article><p class=\"demo-kicker\">Werkstatt · <time datetime=\"2026-12-20\">20. Dez.</time></p><h3>Neue Öffnungszeiten</h3><p>Die Werkstatt öffnet im Januar auch am Samstag.</p></article>"
+  },
+  {
+    "id": "info-box",
+    "title": "Info Box",
+    "intent": "Explain a contextual detail",
+    "purpose": "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
+    "guidance": "Überschrift und Text nennen den Inhalt; nicht jede Info braucht eine Warnrolle.",
+    "decision": "Ist die Information ergänzend, zwingend oder zeitkritisch?",
+    "check": "Der Hinweis ist ohne Rahmenfarbe verständlich.",
+    "mode": "visual",
+    "example": "<aside class=\"demo-notice\" aria-label=\"Hinweis zum Termin\"><strong>Gut zu wissen</strong><p>Für die Beispielwerkstatt ist keine Anmeldung nötig.</p></aside>"
+  },
+  {
+    "id": "ribbon-stoerer",
+    "title": "Ribbon / Störer",
+    "intent": "Highlight a temporary message",
+    "purpose": "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
+    "guidance": "Der Störer bleibt im Lesefluss; keine verdeckten Schaltflächen oder künstliche Dringlichkeit.",
+    "decision": "Ist die Hervorhebung sachlich begründet, und wann entfällt sie?",
+    "check": "Bei 320 Pixeln bleibt der vollständige Hinweis sichtbar.",
+    "mode": "visual",
+    "example": "<article class=\"demo-ribbon\"><span class=\"demo-tag\">Neue Ausgabe</span><h3>Werkstattjournal</h3><p>Einblicke in den Arbeitsalltag.</p></article>"
+  },
+  {
+    "id": "search-result-item",
+    "title": "Search Result Item",
+    "intent": "Help people choose a search result",
+    "purpose": "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
+    "guidance": "Echte Ziele als Links; Ausschnitte dürfen keine falschen Aussagen über die Zielseite erzeugen.",
+    "decision": "Welche Metadaten und Trefferkontexte sind verfügbar?",
+    "check": "Der Linkname identifiziert das Ziel ohne den Auszug.",
+    "mode": "visual",
+    "example": "<article><p class=\"demo-kicker\">Bibliothek / Web</p><h3><a href=\"#details\">Formulare verständlich gestalten</a></h3><p>Wie Beschriftungen, Hilfetexte und Fehler zusammenwirken.</p></article>"
+  },
+  {
+    "id": "stat-kpi",
+    "title": "Stat / KPI",
+    "intent": "Explain a measured value",
+    "purpose": "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
+    "guidance": "Ohne Ausgangsdaten keine Trends behaupten; Zahlen niemals nur durch Farbe interpretieren lassen.",
+    "decision": "Was wird gemessen, wie definiert und wann aktualisiert?",
+    "check": "„24 Aufträge im November“ ist ohne Grafik eindeutig.",
+    "mode": "visual",
+    "example": "<p class=\"demo-kicker\">Fiktive Monatsstatistik · November</p><p class=\"demo-number\">24 <small>Aufträge</small></p><p>Oktober: 18 Aufträge. Unterschied: +6.</p>"
+  },
+  {
+    "id": "tag-chip",
+    "title": "Tag / Chip",
+    "intent": "Classify content with tags",
+    "purpose": "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
+    "guidance": "Statische Tags und interaktive Filter dürfen nicht gleich behandelt werden; bei Entfernung braucht es einen benannten Button.",
+    "decision": "Sind Tags Information, Filter oder entfernbare Auswahl?",
+    "check": "Statische Tags sind nicht als Bedienelemente getarnt.",
+    "mode": "visual",
+    "example": "<p>Fiktiver Artikel über Webentwicklung</p><ul class=\"demo-chips\"><li>HTML</li><li>Accessibility</li><li>Praxis</li></ul>"
+  },
+  {
+    "id": "timeline-item",
+    "title": "Timeline Item",
+    "intent": "Explain an event in time",
+    "purpose": "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
+    "guidance": "Das Datum ist maschinenlesbar; Reihenfolge ist auch ohne Verbindungslinie verständlich.",
+    "decision": "Welche Zeitzone und welche Sortierung gelten?",
+    "check": "Die Zeitachse lässt sich ohne visuelle Linie lesen.",
+    "mode": "visual",
+    "example": "<ol class=\"demo-timeline\"><li><time datetime=\"2026-12-20\">20. Dezember</time><h3>Planung begonnen</h3><p>Beispielauftrag erfasst.</p></li><li><time datetime=\"2026-12-22\">22. Dezember</time><h3>Entwurf geprüft</h3></li></ol>"
+  }
+]

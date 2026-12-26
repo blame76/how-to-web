@@ -1,0 +1,15 @@
+# Secondary Navigation — Bauanregung (Entwurf)
+
+Ziel: Biete Ziele innerhalb eines bereits gewählten Themenbereichs.
+
+Beispieltyp: Bedienbares HTML-Beispiel. Das Beispiel nutzt native HTML-Funktionen; es ist keine vollständige Produktimplementierung.
+
+Erhalte bei der Umsetzung: Primäre und sekundäre Navigation unterschiedlich benennen; aktueller Kontext bleibt erkennbar.
+
+Kläre vor der Umsetzung: Welche Ziele sind nur in diesem Kontext relevant?
+
+Konkrete Abnahme: Nutzer erkennt den Bezug zwischen Abschnitt und Zielen.
+Prüfe auch lange/fehlende Inhalte, schmale Ansichten, Tastaturpfad, sinnvollen Fokus und die tatsächlichen Zustände, soweit sie auf diesen Baustein zutreffen. Wenn Angaben oder fachliche Voraussetzungen fehlen, frage nach. Fiktive Demo-Inhalte sind keine Produktdaten; keine externen Dienste oder Zugangsdaten voraussetzen.
+
+Quelle: https://blame76.github.io/how-to-web/elements/navigation/secondary-navigation/
+Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.

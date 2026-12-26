@@ -12,7 +12,7 @@ Use the most specific `llms.txt` available for a component path. Build DNA is th
 - [Build DNA shared envelope schema](./schemas/build-dna.schema.json): structural validation only; kind-specific clauses remain authoritative.
 - [Build Brief schema](./schemas/build-brief.schema.json): portable export containing exact canonical contract.
 - [Product Card builder](./build/product-card/index.html): export complete canonical DNA plus selected decisions; review checklist.
-- [Illustrated previews](./previews.json): 14 examples with draft instructions, not canonical contracts. Do not treat them as equivalent to Build DNA.
+- [Illustrated previews](./previews.json): 134 examples with draft instructions, not canonical contracts. The 120 expansion entries identify example_mode, markdown, llms and source_notes; follow those local paths relative to reference. Do not treat them as equivalent to Build DNA.
 - [Reconstruction benchmark](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): pilot method and isolated input preparation for Product Card and Form Submission. No independent results yet.
 - [Workbench architecture](./docs/architecture/WORKBENCH.md): relationship between catalog, canonical contracts, exports, checks and contribution packets.
 
