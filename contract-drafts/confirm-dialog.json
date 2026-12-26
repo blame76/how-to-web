@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "confirm-dialog",
+  "kind": "element",
+  "title": "Bestätigungsdialog",
+  "status": "draft",
+  "purpose": "Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Modales Fenster mit Konsequenz, Abbruch und ausdrücklicher Bestätigung",
+    "rule": "Konsequenz klar benennen; sichere Abbruchoption und Fokus-Rückgabe planen. Die lokale Demo ändert keine gespeicherten Daten."
+  },
+  "data_contract": {
+    "required_decision": "Welche Aktion ist riskant und lässt sie sich stattdessen rückgängig machen?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Konsequenz klar benennen; sichere Abbruchoption und Fokus-Rückgabe planen. Die lokale Demo ändert keine gespeicherten Daten.",
+    "failure_or_boundary": "Destruktive Aktion nicht initial fokussieren; Escape bricht ab.",
+    "verification": "Öffne, drücke Escape, prüfe unveränderte Daten und Fokus am Auslöser."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Destruktive Aktion nicht initial fokussieren; Escape bricht ab.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.",
+      "Modales Fenster mit Konsequenz, Abbruch und ausdrücklicher Bestätigung",
+      "Konsequenz klar benennen; sichere Abbruchoption und Fokus-Rückgabe planen. Die lokale Demo ändert keine gespeicherten Daten.",
+      "Destruktive Aktion nicht initial fokussieren; Escape bricht ab."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Escape verwirft die Auswahl und Fokus kehrt zurück.",
+    "Öffne, drücke Escape, prüfe unveränderte Daten und Fokus am Auslöser.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/interactive/confirm-dialog/",
+    "markdown": "../elements/interactive/confirm-dialog/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./confirm-dialog.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/interactive/confirm-dialog/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/interactive.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "dialog"
+  ]
+}

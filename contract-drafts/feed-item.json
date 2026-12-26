@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "feed-item",
+  "kind": "block",
+  "title": "Feed-Beitrag",
+  "status": "draft",
+  "purpose": "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Beitrag, Autor, Veröffentlichungszeit und optionales Ziel",
+    "rule": "Autor und Zeit sind Inhalt, keine rein dekorativen Metadaten; vermeide erfundene Aktivitätszahlen."
+  },
+  "data_contract": {
+    "required_decision": "Welche Aktionen sind nötig und welche Daten sind öffentlich?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Autor und Zeit sind Inhalt, keine rein dekorativen Metadaten; vermeide erfundene Aktivitätszahlen.",
+    "failure_or_boundary": "Änderungsdatum nicht als Veröffentlichungsdatum ausgeben.",
+    "verification": "Entferne Autorbild und Reaktionen; der Beitrag bleibt verständlich."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Änderungsdatum nicht als Veröffentlichungsdatum ausgeben.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
+      "Beitrag, Autor, Veröffentlichungszeit und optionales Ziel",
+      "Autor und Zeit sind Inhalt, keine rein dekorativen Metadaten; vermeide erfundene Aktivitätszahlen.",
+      "Änderungsdatum nicht als Veröffentlichungsdatum ausgeben."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Der Beitrag ist ohne Avatar und ohne Interaktionen vollständig verständlich.",
+    "Entferne Autorbild und Reaktionen; der Beitrag bleibt verständlich.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../blocks/feed-item/",
+    "markdown": "../blocks/feed-item/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./feed-item.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../blocks/feed-item/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/blocks.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

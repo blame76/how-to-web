@@ -21,6 +21,12 @@ For coding agents it provides **Build DNA**: a portable reconstruction contract 
 
 The workbench is an additional user-facing layer. Existing canonical references and Build DNA remain authoritative. Product Card is the first specialized builder; all eight references have a generic build/review export. An envelope-valid contract is not proof of semantic correctness or reconstruction effectiveness.
 
+## Project library expansion
+
+- [Projektkonfigurator](project/index.html): combines complete, hash-checked contracts, with explicit opt-in for drafts and offline text/JSON exports.
+- [Agent index](agents/index.json): eight canonical contracts and 134 individual unapproved candidates. [Authoring and review rules](docs/contracts/README.md).
+- [Practical reconstruction probe](benchmarks/practice/index.html): integrated AI-authored example for all eight; [scope and limitations](benchmarks/practice/REPORT.md). No independent A/B claim.
+
 ## Reference feature
 
 ### Product Card

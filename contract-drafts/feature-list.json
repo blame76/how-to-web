@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "feature-list",
+  "kind": "block",
+  "title": "Eigenschaftenliste",
+  "status": "draft",
+  "purpose": "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Liste mit Titel und je einem Nutzen pro Eintrag",
+    "rule": "Nutze eine Liste mit konsistentem Detailgrad; Symbole ergänzen den Text."
+  },
+  "data_contract": {
+    "required_decision": "Welche Eigenschaften sind nachweisbar und für die Zielgruppe relevant?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Nutze eine Liste mit konsistentem Detailgrad; Symbole ergänzen den Text.",
+    "failure_or_boundary": "Fehlende Leistungsdaten nicht durch Zahlen ersetzen.",
+    "verification": "Ergänze einen langen Nutzen und entferne ein Symbol; jede Aussage bleibt lesbar."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Fehlende Leistungsdaten nicht durch Zahlen ersetzen.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
+      "Liste mit Titel und je einem Nutzen pro Eintrag",
+      "Nutze eine Liste mit konsistentem Detailgrad; Symbole ergänzen den Text.",
+      "Fehlende Leistungsdaten nicht durch Zahlen ersetzen."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Bei langen Bezeichnungen bleiben Liste und Reihenfolge verständlich.",
+    "Ergänze einen langen Nutzen und entferne ein Symbol; jede Aussage bleibt lesbar.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../blocks/feature-list/",
+    "markdown": "../blocks/feature-list/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./feature-list.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../blocks/feature-list/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/blocks.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

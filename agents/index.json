@@ -1,0 +1,2875 @@
+{
+  "format": "how-to-web-agent-index",
+  "version": "0.1",
+  "base": "../",
+  "description": "Verträge und ungeprüfte Vertragsentwürfe; Pfade relativ zur Wurzel der Bibliothek. Entwürfe sind keine freigegebenen Verträge.",
+  "entries": [
+    {
+      "id": "product-card",
+      "title": "Produktkarte",
+      "intent": "Produkte zeigen und vergleichen",
+      "keywords": [
+        "shop",
+        "ecommerce",
+        "products",
+        "Produkte",
+        "Karte"
+      ],
+      "kind": "block",
+      "maturity": "canonical",
+      "status": "ready",
+      "reference": "blocks/product-card/",
+      "contract": "blocks/product-card/build-dna.json",
+      "sha256": "4b3e2ca9044c9d5de063831e49fc7f571bba5a794788272cc93240386fc02600",
+      "related": []
+    },
+    {
+      "id": "form-submission",
+      "title": "Formulare absenden",
+      "intent": "Anfragen entgegennehmen und Formulare sicher absenden",
+      "keywords": [
+        "forms",
+        "contact",
+        "validation",
+        "Formular",
+        "Anfrage"
+      ],
+      "kind": "pattern",
+      "maturity": "canonical",
+      "status": "ready-for-review",
+      "reference": "patterns/form-submission/",
+      "contract": "patterns/form-submission/build-dna.json",
+      "sha256": "1c2078b54af2299eaac596b14bd54b3e998ddff06d1c0c0bcd008918d9ca9da7",
+      "related": []
+    },
+    {
+      "id": "navbar",
+      "title": "Hauptnavigation (Navbar)",
+      "intent": "Orientierung auf einer Webseite ermöglichen",
+      "keywords": [
+        "navigation",
+        "header",
+        "links",
+        "Menü"
+      ],
+      "kind": "organism",
+      "maturity": "canonical",
+      "status": "ready",
+      "reference": "elements/navigation/navbar/",
+      "contract": "elements/navigation/navbar/build-dna.json",
+      "sha256": "f7925443309ff55491bb7ace8ebf17591286e270caecb83d4d81a72f081529c3",
+      "related": []
+    },
+    {
+      "id": "mega-menu",
+      "title": "Großes Navigationsmenü (Mega-Menü)",
+      "intent": "Viele Navigationsziele strukturieren",
+      "keywords": [
+        "menu",
+        "navigation",
+        "categories",
+        "Kategorien"
+      ],
+      "kind": "organism",
+      "maturity": "canonical",
+      "status": "ready",
+      "reference": "elements/navigation/mega-menu/",
+      "contract": "elements/navigation/mega-menu/build-dna.json",
+      "sha256": "75a7b0a2e4536f08a0404f7aef1b01ce9253def721f5f3af68135fd7ace5b2da",
+      "related": []
+    },
+    {
+      "id": "combobox",
+      "title": "Kombinationsfeld (Combobox)",
+      "intent": "Einträge finden und auswählen",
+      "keywords": [
+        "search",
+        "filter",
+        "autocomplete",
+        "Suche",
+        "Auswahl"
+      ],
+      "kind": "organism",
+      "maturity": "canonical",
+      "status": "ready",
+      "reference": "elements/interactive/combobox/",
+      "contract": "elements/interactive/combobox/build-dna.json",
+      "sha256": "4eb02d41efc66176c1dd5dc29d58d138b1bdbbeff60d5ce4d94b87fec35b48ae",
+      "related": []
+    },
+    {
+      "id": "dialog",
+      "title": "Dialog",
+      "intent": "Entscheidungen einholen oder Informationen zeigen",
+      "keywords": [
+        "modal",
+        "confirmation",
+        "popup",
+        "Bestätigung"
+      ],
+      "kind": "organism",
+      "maturity": "canonical",
+      "status": "ready",
+      "reference": "elements/interactive/dialog/",
+      "contract": "elements/interactive/dialog/build-dna.json",
+      "sha256": "aa94f39bd1bbdb98e94632ac9f753d9b92fba6f12d91732dbda2f43fec91b0ec",
+      "related": []
+    },
+    {
+      "id": "carousel",
+      "title": "Karussell",
+      "intent": "Inhalte kontrolliert nacheinander anzeigen",
+      "keywords": [
+        "slides",
+        "gallery",
+        "images",
+        "Galerie",
+        "Bilder"
+      ],
+      "kind": "organism",
+      "maturity": "canonical",
+      "status": "ready",
+      "reference": "elements/interactive/carousel/",
+      "contract": "elements/interactive/carousel/build-dna.json",
+      "sha256": "dbc167a4608b5a2c1aa9b997447fdcaf41272cb11b585d922c068b9096efd60a",
+      "related": []
+    },
+    {
+      "id": "page-metadata",
+      "title": "Seitenmetadaten",
+      "intent": "Seiten auffindbar machen und konsistent beschreiben",
+      "keywords": [
+        "search",
+        "seo",
+        "social",
+        "metadata",
+        "Metadaten",
+        "Suchmaschine"
+      ],
+      "kind": "concern",
+      "maturity": "canonical",
+      "status": "ready-for-review",
+      "reference": "concerns/page-metadata/",
+      "contract": "concerns/page-metadata/build-dna.json",
+      "sha256": "acb255b7f505cbbdde58d411979e87d8046cf964156ea56c803d56842eacda46",
+      "related": []
+    },
+    {
+      "id": "alert-banner",
+      "title": "Hinweisbanner",
+      "intent": "Wichtigen Hinweis anzeigen",
+      "keywords": [
+        "notice",
+        "alert",
+        "banner",
+        "notification",
+        "hinweis",
+        "meldung"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/alert-banner/",
+      "contract": "contract-drafts/alert-banner.json",
+      "sha256": "c1c4d462e4195a7bac612e53af3abcd14171af16303112f9a152fb5d400b0f17",
+      "related": []
+    },
+    {
+      "id": "article-teaser",
+      "title": "Artikelvorschau",
+      "intent": "Einen Artikel vor dem Öffnen vorstellen",
+      "keywords": [
+        "article",
+        "teaser",
+        "content",
+        "editorial",
+        "artikel",
+        "beitrag",
+        "magazin"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/article-teaser/",
+      "contract": "contract-drafts/article-teaser.json",
+      "sha256": "b71af231662312400bd25ecda5213bb0a92283a28fe6ffc3e532f146e364c82e",
+      "related": []
+    },
+    {
+      "id": "card",
+      "title": "Informationskarte",
+      "intent": "Zusammengehörige Informationen als Karte gruppieren",
+      "keywords": [
+        "card",
+        "content",
+        "information",
+        "karte",
+        "informationen"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/card/",
+      "contract": "contract-drafts/card.json",
+      "sha256": "4c1d8c33cbd4dcb4971bf743393eee67cf44f66b74514874dea16e82fe7e9f4d",
+      "related": []
+    },
+    {
+      "id": "cta-section",
+      "title": "Handlungsaufforderung (CTA)",
+      "intent": "Zur nächsten Handlung führen",
+      "keywords": [
+        "cta",
+        "call",
+        "to",
+        "action",
+        "action",
+        "start",
+        "aufruf",
+        "handlung"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/cta-section/",
+      "contract": "contract-drafts/cta-section.json",
+      "sha256": "085d43133e86ffc70c65ee8c1e391d162d13559ab7049b22bc02dfb740772d0c",
+      "related": []
+    },
+    {
+      "id": "event-card",
+      "title": "Veranstaltungskarte",
+      "intent": "Eine Veranstaltung zusammenfassen",
+      "keywords": [
+        "event",
+        "appointment",
+        "dates",
+        "location",
+        "veranstaltung",
+        "termin"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/event-card/",
+      "contract": "contract-drafts/event-card.json",
+      "sha256": "515fe9d457b44b99a6bd97ad4dfcf58afda02702fa2fe301eda50e9048eb21b2",
+      "related": []
+    },
+    {
+      "id": "feature-card",
+      "title": "Nutzenkarte",
+      "intent": "Einen Produktnutzen erklären",
+      "keywords": [
+        "feature",
+        "benefit",
+        "product",
+        "capability",
+        "funktion",
+        "nutzen"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/feature-card/",
+      "contract": "contract-drafts/feature-card.json",
+      "sha256": "8809028d8ef0d7bd682c59e38ee2ded55c9049e49055f2021bea8eaff922a02c",
+      "related": []
+    },
+    {
+      "id": "hero",
+      "title": "Seiteneinstieg (Hero)",
+      "intent": "Eine Seite mit einer klaren Botschaft einleiten",
+      "keywords": [
+        "hero",
+        "header",
+        "landing",
+        "intro",
+        "startseite",
+        "einstieg"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/hero/",
+      "contract": "contract-drafts/hero.json",
+      "sha256": "4b4bcdf4973b985252c48dcc4a1fb20d5d5abb3fc5e03c750456a0b73df4f3ad",
+      "related": []
+    },
+    {
+      "id": "logo-wall",
+      "title": "Logowand",
+      "intent": "Zusammengehörige Marken oder Partner gruppieren",
+      "keywords": [
+        "logo",
+        "brand",
+        "partner",
+        "group",
+        "logos",
+        "marken",
+        "partner"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/logo-wall/",
+      "contract": "contract-drafts/logo-wall.json",
+      "sha256": "838a1f5b773d61bafbe4998a43974bd5a0691e6a96de52443253dc7379739fc0",
+      "related": []
+    },
+    {
+      "id": "pricing-card",
+      "title": "Preiskarte",
+      "intent": "Tarif und Abrechnungsbedingungen zeigen",
+      "keywords": [
+        "pricing",
+        "plan",
+        "price",
+        "subscription",
+        "tarife",
+        "preise",
+        "abo"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/pricing-card/",
+      "contract": "contract-drafts/pricing-card.json",
+      "sha256": "9cce18462d808a9035aacfd4ced4bf1e9a71ae8c20341a5d8f518e94083c529e",
+      "related": []
+    },
+    {
+      "id": "profile-card",
+      "title": "Profilkarte",
+      "intent": "Eine Person oder Rolle vorstellen",
+      "keywords": [
+        "profile",
+        "person",
+        "role",
+        "team",
+        "profil",
+        "person",
+        "mitarbeiter"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/profile-card/",
+      "contract": "contract-drafts/profile-card.json",
+      "sha256": "a2e37bcffda89784dad5a41a598957b3cd6e8fd00662ee3a90d3c291874c6561",
+      "related": []
+    },
+    {
+      "id": "quote-testimonial",
+      "title": "Zitat / Kundenstimme",
+      "intent": "Ein Zitat mit Quellenzuordnung zeigen",
+      "keywords": [
+        "quote",
+        "testimonial",
+        "statement",
+        "zitat",
+        "stimmen"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/quote-testimonial/",
+      "contract": "contract-drafts/quote-testimonial.json",
+      "sha256": "eeea96c335f5f990bdfcfeedb9a6feedbe993396748e043784f41652471f2e9e",
+      "related": []
+    },
+    {
+      "id": "lightbox",
+      "title": "Medienvergrößerung (Lightbox)",
+      "intent": "Ein Medium vergrößert betrachten",
+      "keywords": [
+        "lightbox",
+        "image",
+        "gallery",
+        "media",
+        "bild",
+        "galerie",
+        "detail"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/lightbox/",
+      "contract": "contract-drafts/lightbox.json",
+      "sha256": "4f4e30f3bc529ad693fa8fe1aaa431967d81b599f73a036c29883ae9d094f8a5",
+      "related": [
+        "dialog",
+        "carousel"
+      ]
+    },
+    {
+      "id": "modal",
+      "title": "Modales Fenster",
+      "intent": "Eine Aufgabe für eine gezielte Entscheidung unterbrechen",
+      "keywords": [
+        "modal",
+        "overlay",
+        "dialog",
+        "confirm",
+        "popup",
+        "bestätigung",
+        "fenster"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/modal/",
+      "contract": "contract-drafts/modal.json",
+      "sha256": "da0349981bea74144dcbe5cbce65ca2d9b182ffde4cba43ae0839f899942e56a",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "drawer-off-canvas",
+      "title": "Aufklappbare Seitenleiste",
+      "intent": "Navigation in einer Seitenleiste öffnen",
+      "keywords": [
+        "drawer",
+        "off",
+        "canvas",
+        "sidebar",
+        "navigation",
+        "menu",
+        "seitenleiste"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/drawer-off-canvas/",
+      "contract": "contract-drafts/drawer-off-canvas.json",
+      "sha256": "bc7bb918299b191aa1fb79d1b7d68e8f2e7bd8536414a01872208b1fd50a2989",
+      "related": [
+        "navbar",
+        "dialog"
+      ]
+    },
+    {
+      "id": "badge",
+      "title": "Statuskennzeichen",
+      "intent": "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
+      "keywords": [
+        "badge",
+        "Statuskennzeichen",
+        "Kennzeichne einen nachvollziehbaren Status direkt am Objekt.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/badge/",
+      "contract": "contract-drafts/badge.json",
+      "sha256": "e4e8e824f5f5f4a92d9045af98d8e48fa80aae6e05486f304198c9364a33db9b",
+      "related": []
+    },
+    {
+      "id": "feature-list",
+      "title": "Eigenschaftenliste",
+      "intent": "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
+      "keywords": [
+        "feature list",
+        "Eigenschaftenliste",
+        "Zeige konkrete Eigenschaften übersichtlich statt pauschaler Werbeversprechen.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/feature-list/",
+      "contract": "contract-drafts/feature-list.json",
+      "sha256": "b0cee7bee676e643158512f1e0b76fb93d06fd1f8a4b64b19454f793c59e1829",
+      "related": []
+    },
+    {
+      "id": "feed-item",
+      "title": "Feed-Beitrag",
+      "intent": "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
+      "keywords": [
+        "feed item",
+        "Feed-Beitrag",
+        "Stelle einen einzelnen Beitrag mit Absender, Zeit und Inhalt dar.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/feed-item/",
+      "contract": "contract-drafts/feed-item.json",
+      "sha256": "38d9140e416771272130f2d0f06dd4efd1cc4dcdcb2bad35990d5e917d06df85",
+      "related": []
+    },
+    {
+      "id": "info-box",
+      "title": "Infokasten",
+      "intent": "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
+      "keywords": [
+        "info box",
+        "Infokasten",
+        "Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/info-box/",
+      "contract": "contract-drafts/info-box.json",
+      "sha256": "2153b0628382a749823785b6353633dc1fe6cfa522d6704be89f2ede60fe66ba",
+      "related": []
+    },
+    {
+      "id": "ribbon-stoerer",
+      "title": "Störer",
+      "intent": "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
+      "keywords": [
+        "ribbon stoerer",
+        "Störer",
+        "Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/ribbon-stoerer/",
+      "contract": "contract-drafts/ribbon-stoerer.json",
+      "sha256": "d149cd9f0ee16479726a9b7e4444a2189eb3bdbfc441ca10099fe574183ed54b",
+      "related": []
+    },
+    {
+      "id": "search-result-item",
+      "title": "Suchtreffer",
+      "intent": "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
+      "keywords": [
+        "search result item",
+        "Suchtreffer",
+        "Zeige Titel, Kontext und Trefferbeschreibung so, dass die Auswahl begründet ist.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/search-result-item/",
+      "contract": "contract-drafts/search-result-item.json",
+      "sha256": "ca1750f94824b5647879d52abddb1afe082586211150d3ede135b4c045b27da5",
+      "related": []
+    },
+    {
+      "id": "stat-kpi",
+      "title": "Kennzahl (KPI)",
+      "intent": "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
+      "keywords": [
+        "stat kpi",
+        "Kennzahl (KPI)",
+        "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/stat-kpi/",
+      "contract": "contract-drafts/stat-kpi.json",
+      "sha256": "9a2fe75f4f08949d41b91561fb0d177ad5e481cc55b627a5f8cbe1fabc860f0a",
+      "related": []
+    },
+    {
+      "id": "tag-chip",
+      "title": "Schlagwort",
+      "intent": "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
+      "keywords": [
+        "tag chip",
+        "Schlagwort",
+        "Ordne Inhalte nach nachvollziehbaren Kategorien ein.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/tag-chip/",
+      "contract": "contract-drafts/tag-chip.json",
+      "sha256": "5b1b01a5167b4e320158444f7b6133789aaa27114c1c06e78611453b268d03a4",
+      "related": []
+    },
+    {
+      "id": "timeline-item",
+      "title": "Chronikeintrag",
+      "intent": "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
+      "keywords": [
+        "timeline item",
+        "Chronikeintrag",
+        "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
+        "Content blocks",
+        "Inhalte und Karten"
+      ],
+      "kind": "block",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "blocks/timeline-item/",
+      "contract": "contract-drafts/timeline-item.json",
+      "sha256": "44b416dcd5e863f337dfc20e188d32942ad0480cba629cf445e1e224161115ba",
+      "related": []
+    },
+    {
+      "id": "empty-state",
+      "title": "Leerer Zustand",
+      "intent": "Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.",
+      "keywords": [
+        "empty state",
+        "Leerer Zustand",
+        "Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/empty-state/",
+      "contract": "contract-drafts/empty-state.json",
+      "sha256": "f3199b664f5a63c32f86cdcd7928b505cdcad2d69721256eaa1f3727c51fc83a",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "error-summary",
+      "title": "Fehlerübersicht",
+      "intent": "Fasse Fehler zusammen und ermögliche gezielte Korrektur.",
+      "keywords": [
+        "error summary",
+        "Fehlerübersicht",
+        "Fasse Fehler zusammen und ermögliche gezielte Korrektur.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/error-summary/",
+      "contract": "contract-drafts/error-summary.json",
+      "sha256": "cb916310b21e582d1ccd7aaa7eb3f170425662cf83f15dfcc4e287a94169a5fe",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "inline-validation",
+      "title": "Prüfung am Eingabefeld",
+      "intent": "Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.",
+      "keywords": [
+        "inline validation",
+        "Prüfung am Eingabefeld",
+        "Hilf Nutzern, ein konkretes Eingabeproblem direkt am Feld zu beheben.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/inline-validation/",
+      "contract": "contract-drafts/inline-validation.json",
+      "sha256": "22eb2966fc0d2772fdc39cb71032d84b451c0683038d179f6ec9ffe57c5bd314",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "loading-spinner",
+      "title": "Ladeanzeige",
+      "intent": "Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.",
+      "keywords": [
+        "loading spinner",
+        "Ladeanzeige",
+        "Zeige laufende Arbeit ohne ein Ergebnis vorzutäuschen.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/loading-spinner/",
+      "contract": "contract-drafts/loading-spinner.json",
+      "sha256": "bf614e616c786debe2f7516c71fec2363496fbd4c81118d4c6faa75b8bf051f1",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "notification",
+      "title": "Benachrichtigung",
+      "intent": "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
+      "keywords": [
+        "notification",
+        "Benachrichtigung",
+        "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/notification/",
+      "contract": "contract-drafts/notification.json",
+      "sha256": "fe26b2a1f4974cadaebb073364704fa0768ee805a2aaf6e75ab6a59268062443",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "title": "Fortschrittsbalken",
+      "intent": "Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.",
+      "keywords": [
+        "progress bar",
+        "Fortschrittsbalken",
+        "Vermittle ermittelbaren Fortschritt einer einzelnen Aufgabe.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/progress-bar/",
+      "contract": "contract-drafts/progress-bar.json",
+      "sha256": "6a46c4634df35d38fc5aa706acd5c24984c726a4c0d3314454e9a5869ee00771",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "skeleton",
+      "title": "Ladeplatzhalter",
+      "intent": "Reserviere beim Laden Platz für die spätere Darstellung.",
+      "keywords": [
+        "skeleton",
+        "Ladeplatzhalter",
+        "Reserviere beim Laden Platz für die spätere Darstellung.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/skeleton/",
+      "contract": "contract-drafts/skeleton.json",
+      "sha256": "cef4a248c197619544ee00b6594798d2fb37bacb1550d7b1d28e2ff4235c1f96",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "success-message",
+      "title": "Erfolgsmeldung",
+      "intent": "Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.",
+      "keywords": [
+        "success message",
+        "Erfolgsmeldung",
+        "Melde einen Erfolg erst, wenn die zuständige Verarbeitung ihn bestätigt.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/success-message/",
+      "contract": "contract-drafts/success-message.json",
+      "sha256": "18e0ddc93f85e50c3daacf0a3dd5162d3af234418aa1c737c4aa4453f17041c5",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "toast",
+      "title": "Kurzmeldung (Toast)",
+      "intent": "Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.",
+      "keywords": [
+        "toast",
+        "Kurzmeldung (Toast)",
+        "Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.",
+        "Feedback and states",
+        "Rückmeldung und Zustände"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/feedback-states/toast/",
+      "contract": "contract-drafts/toast.json",
+      "sha256": "0b8eab311b71eaec8fc2a8cff5431a2391e9aa258d54bcbd4af953ceff5c6fdb",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "checkbox",
+      "title": "Kontrollkästchen",
+      "intent": "Erlaube eine oder mehrere unabhängig auswählbare Optionen.",
+      "keywords": [
+        "checkbox",
+        "Kontrollkästchen",
+        "Erlaube eine oder mehrere unabhängig auswählbare Optionen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/checkbox/",
+      "contract": "contract-drafts/checkbox.json",
+      "sha256": "22d6537f712e40d1a27a456751d781d2988639e52f68e148ff6bdb38319675ac",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "datepicker",
+      "title": "Datumsauswahl",
+      "intent": "Ermögliche eine Datumsangabe als Datum statt frei formatiertem Text.",
+      "keywords": [
+        "datepicker",
+        "Datumsauswahl",
+        "Ermögliche eine Datumsangabe als Datum statt frei formatiertem Text.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/datepicker/",
+      "contract": "contract-drafts/datepicker.json",
+      "sha256": "02a70bff5c529111bb82161956784bb001ce6d3f918a92cf124a3b743e047b38",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "drag-drop-upload",
+      "title": "Dateien per Ziehen hochladen",
+      "intent": "Lasse Dateien bequem auswählen, ohne ausschließlich Ziehen zu verlangen.",
+      "keywords": [
+        "drag drop upload",
+        "Dateien per Ziehen hochladen",
+        "Lasse Dateien bequem auswählen, ohne ausschließlich Ziehen zu verlangen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "pattern",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/drag-drop-upload/",
+      "contract": "contract-drafts/drag-drop-upload.json",
+      "sha256": "eae47efde0c657c7757c8bd9646f8637c99dd45795773852f851cbf06d045a7c",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "error-message",
+      "title": "Fehlermeldung",
+      "intent": "Beschreibe den konkreten Fehler und eine Korrekturmöglichkeit.",
+      "keywords": [
+        "error message",
+        "Fehlermeldung",
+        "Beschreibe den konkreten Fehler und eine Korrekturmöglichkeit.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/error-message/",
+      "contract": "contract-drafts/error-message.json",
+      "sha256": "6871311afdfd080efc181a3c5b6041e36452b693137ff8bcdba217b9eafb3df5",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "fieldset-legend",
+      "title": "Feldgruppe und Gruppenbeschriftung",
+      "intent": "Verbinde zusammengehörige Felder mit einer verständlichen Gruppenfrage.",
+      "keywords": [
+        "fieldset legend",
+        "Feldgruppe und Gruppenbeschriftung",
+        "Verbinde zusammengehörige Felder mit einer verständlichen Gruppenfrage.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/fieldset-legend/",
+      "contract": "contract-drafts/fieldset-legend.json",
+      "sha256": "2c854ce31cf8b26a85f4c42c7fd1a51fa05453fc2f52a6dc9fdd798770d8cfea",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "file-input",
+      "title": "Dateiauswahl",
+      "intent": "Ermögliche die Auswahl einer Datei mit klaren Einschränkungen.",
+      "keywords": [
+        "file input",
+        "Dateiauswahl",
+        "Ermögliche die Auswahl einer Datei mit klaren Einschränkungen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/file-input/",
+      "contract": "contract-drafts/file-input.json",
+      "sha256": "dc15f845cfd78887494388f622f21fdc578dff6da4156dfcf40c455ce695729e",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "form-actions",
+      "title": "Formularaktionen",
+      "intent": "Trenne die eigentliche Aktion von ungefährlichen Alternativen.",
+      "keywords": [
+        "form actions",
+        "Formularaktionen",
+        "Trenne die eigentliche Aktion von ungefährlichen Alternativen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/form-actions/",
+      "contract": "contract-drafts/form-actions.json",
+      "sha256": "70959703e53b2e543d7efddbfb021f23bca418651ec2d305702cbffef11198de",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "form",
+      "title": "Formular",
+      "intent": "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
+      "keywords": [
+        "form",
+        "Formular",
+        "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "pattern",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/form/",
+      "contract": "contract-drafts/form.json",
+      "sha256": "04e89b806e9f4e91924b0b34bdfc61f33521086190969c744cafce59b981f7ed",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "help-text",
+      "title": "Hilfetext",
+      "intent": "Erkläre Format, Umfang oder Konsequenz einer Eingabe vorab.",
+      "keywords": [
+        "help text",
+        "Hilfetext",
+        "Erkläre Format, Umfang oder Konsequenz einer Eingabe vorab.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/help-text/",
+      "contract": "contract-drafts/help-text.json",
+      "sha256": "08834911df530f6e25d246e6930342c6603410e43b8aa6c5fabd435a53c33735",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "input-group",
+      "title": "Eingabegruppe",
+      "intent": "Kombiniere Eingabe und ergänzende Einheit oder Aktion.",
+      "keywords": [
+        "input group",
+        "Eingabegruppe",
+        "Kombiniere Eingabe und ergänzende Einheit oder Aktion.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/input-group/",
+      "contract": "contract-drafts/input-group.json",
+      "sha256": "ce223945d307e5c632af65257bea8d7284d6ef49e7891f0728e781634bb4c517",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "input",
+      "title": "Eingabefeld",
+      "intent": "Ermögliche eine kurze Eingabe mit passendem Feldtyp.",
+      "keywords": [
+        "input",
+        "Eingabefeld",
+        "Ermögliche eine kurze Eingabe mit passendem Feldtyp.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/input/",
+      "contract": "contract-drafts/input.json",
+      "sha256": "76670b0a40ae747356de3d96df759235d46df472635a36be5cabca2ac8f7a226",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "label",
+      "title": "Feldbeschriftung",
+      "intent": "Benenne ein Eingabefeld so, dass sein Zweck ohne Kontextverlust verständlich ist.",
+      "keywords": [
+        "label",
+        "Feldbeschriftung",
+        "Benenne ein Eingabefeld so, dass sein Zweck ohne Kontextverlust verständlich ist.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/label/",
+      "contract": "contract-drafts/label.json",
+      "sha256": "4daf14a75a466332ba20bb12294f20e538541606edb7710b5eca58f89b164f4d",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "multi-select",
+      "title": "Mehrfachauswahl",
+      "intent": "Erlaube mehrere Auswahlen, ohne die vorhandene Auswahl unklar zu machen.",
+      "keywords": [
+        "multi select",
+        "Mehrfachauswahl",
+        "Erlaube mehrere Auswahlen, ohne die vorhandene Auswahl unklar zu machen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/multi-select/",
+      "contract": "contract-drafts/multi-select.json",
+      "sha256": "1def93bb346cbcf866bb9aed10f418060c1025551a1296005a6f50fd9711fb3f",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "otp-input",
+      "title": "Einmalcode-Eingabe",
+      "intent": "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
+      "keywords": [
+        "otp input",
+        "Einmalcode-Eingabe",
+        "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/otp-input/",
+      "contract": "contract-drafts/otp-input.json",
+      "sha256": "2d970a3ac11b79830b4f43afa299271660b7478f11a40cb18b11e0478b0cc11c",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "radio",
+      "title": "Einzelauswahl (Radiobutton)",
+      "intent": "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
+      "keywords": [
+        "radio",
+        "Einzelauswahl (Radiobutton)",
+        "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/radio/",
+      "contract": "contract-drafts/radio.json",
+      "sha256": "b4c21bdaa59bf8795df28ca6fd9bbae0ed16f57a3433ecee3cd80de08e0c256d",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "range-slider",
+      "title": "Schieberegler",
+      "intent": "Ermögliche eine kontinuierliche oder gestufte Auswahl in einem Zahlenbereich.",
+      "keywords": [
+        "range slider",
+        "Schieberegler",
+        "Ermögliche eine kontinuierliche oder gestufte Auswahl in einem Zahlenbereich.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/range-slider/",
+      "contract": "contract-drafts/range-slider.json",
+      "sha256": "3afcf530502619b11ea6e8d7dd0acc9398a941d8a120c3fe442d9a41118a526e",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "required-indicator",
+      "title": "Pflichtfeldkennzeichnung",
+      "intent": "Kennzeichne Pflichtangaben vor der Eingabe sichtbar und programmatisch.",
+      "keywords": [
+        "required indicator",
+        "Pflichtfeldkennzeichnung",
+        "Kennzeichne Pflichtangaben vor der Eingabe sichtbar und programmatisch.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/required-indicator/",
+      "contract": "contract-drafts/required-indicator.json",
+      "sha256": "e3955a0eb64be6a089d4c952c4705c2e1a69fcc883048edb3f15620bc2d91f3e",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "select",
+      "title": "Auswahlliste",
+      "intent": "Biete eine nachvollziehbare Liste bekannter Optionen.",
+      "keywords": [
+        "select",
+        "Auswahlliste",
+        "Biete eine nachvollziehbare Liste bekannter Optionen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/select/",
+      "contract": "contract-drafts/select.json",
+      "sha256": "52a13a25cbfa73eedba4438b151a9321dacabe43bf6a2266dd162ec110d53f21",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "switch-toggle",
+      "title": "Ein-/Ausschalter",
+      "intent": "Zeige eine binäre Einstellung mit stabilem Namen.",
+      "keywords": [
+        "switch toggle",
+        "Ein-/Ausschalter",
+        "Zeige eine binäre Einstellung mit stabilem Namen.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/switch-toggle/",
+      "contract": "contract-drafts/switch-toggle.json",
+      "sha256": "9cd220a0c8fbf9c39c3f2c38a73cecb5adf83faec4dd96c16c7a07fd94ad913c",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "textarea",
+      "title": "Mehrzeiliges Textfeld",
+      "intent": "Biete ausreichend Platz für längere freie Eingaben.",
+      "keywords": [
+        "textarea",
+        "Mehrzeiliges Textfeld",
+        "Biete ausreichend Platz für längere freie Eingaben.",
+        "Forms and inputs",
+        "Formulare und Eingaben"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/forms/textarea/",
+      "contract": "contract-drafts/textarea.json",
+      "sha256": "8e7761cde0f6aff8fab7e0ad1accbf6dd71650722338d20bbf7c7c159357757b",
+      "related": [
+        "form-submission"
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "Audio",
+      "intent": "Stelle Audio mit erreichbaren Bedienelementen und Textalternative bereit.",
+      "keywords": [
+        "audio",
+        "Audio",
+        "Stelle Audio mit erreichbaren Bedienelementen und Textalternative bereit.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/audio/",
+      "contract": "contract-drafts/audio.json",
+      "sha256": "4cdd8bb5f450cbd74d9e22487ff8817e1e229f483087df3dc924f6bae2c1e877",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "avatar",
+      "title": "Profilbild (Avatar)",
+      "intent": "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
+      "keywords": [
+        "avatar",
+        "Profilbild (Avatar)",
+        "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/avatar/",
+      "contract": "contract-drafts/avatar.json",
+      "sha256": "07b1fb2412c5ea4d6b4f2d98319cb565fc51911b4a05178ffb0fd068a3364333",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "embed",
+      "title": "Eingebetteter Inhalt",
+      "intent": "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
+      "keywords": [
+        "embed",
+        "Eingebetteter Inhalt",
+        "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/embed/",
+      "contract": "contract-drafts/embed.json",
+      "sha256": "7125b174b44fec7c89c3c995d9fea6c2b9d100a7cf3b7f72b8e76731df07546e",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "figure-figcaption",
+      "title": "Abbildung und Bildunterschrift",
+      "intent": "Verbinde eine Abbildung mit erklärender Bildunterschrift.",
+      "keywords": [
+        "figure figcaption",
+        "Abbildung und Bildunterschrift",
+        "Verbinde eine Abbildung mit erklärender Bildunterschrift.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/figure-figcaption/",
+      "contract": "contract-drafts/figure-figcaption.json",
+      "sha256": "9e7f6ac597bcb70c02a3145bda7f564b505d36b49173f750f46b364c45cf500c",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "Galerie",
+      "intent": "Stelle mehrere Medien übersichtlich dar, ohne einen Karussellzwang.",
+      "keywords": [
+        "gallery",
+        "Galerie",
+        "Stelle mehrere Medien übersichtlich dar, ohne einen Karussellzwang.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/gallery/",
+      "contract": "contract-drafts/gallery.json",
+      "sha256": "c5037ffebbfdf22c168ca8e2c762ac93f4b60f617b6c86a0f51ff787a6aabf78",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "icon",
+      "title": "Symbol (Icon)",
+      "intent": "Ergänze Information mit einem klaren Symbol.",
+      "keywords": [
+        "icon",
+        "Symbol (Icon)",
+        "Ergänze Information mit einem klaren Symbol.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/icon/",
+      "contract": "contract-drafts/icon.json",
+      "sha256": "a9e4e4bb124d95133f7e12a79cdcbe43e2b18707eea277d69570d30ad299ff85",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "illustration",
+      "title": "Illustration",
+      "intent": "Veranschauliche einen Zusammenhang, statt nur Atmosphäre zu erzeugen.",
+      "keywords": [
+        "illustration",
+        "Illustration",
+        "Veranschauliche einen Zusammenhang, statt nur Atmosphäre zu erzeugen.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/illustration/",
+      "contract": "contract-drafts/illustration.json",
+      "sha256": "618c5210cf8989755b3b6af9d2e1ad21b8f439240bbf729567bbf58ea2473eac",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "image",
+      "title": "Bild",
+      "intent": "Zeige ein Bild mit angemessenem Alternativtext und stabiler Geometrie.",
+      "keywords": [
+        "image",
+        "Bild",
+        "Zeige ein Bild mit angemessenem Alternativtext und stabiler Geometrie.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/image/",
+      "contract": "contract-drafts/image.json",
+      "sha256": "37d127449558e5994379b90cfb5b7c78ca3c147b42d41bfeac4aa25141530aae",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "logo",
+      "title": "Logo",
+      "intent": "Zeige eine nachvollziehbare Identität, ohne Navigationszweck zu verschleiern.",
+      "keywords": [
+        "logo",
+        "Logo",
+        "Zeige eine nachvollziehbare Identität, ohne Navigationszweck zu verschleiern.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/logo/",
+      "contract": "contract-drafts/logo.json",
+      "sha256": "54153ed5a232f589aa9bb1d7e0cc6e9dbbbe0a7f327d74dec632a40909a474da",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "map",
+      "title": "Karte",
+      "intent": "Zeige räumliche Orientierung und eine nutzbare textliche Alternative.",
+      "keywords": [
+        "map",
+        "Karte",
+        "Zeige räumliche Orientierung und eine nutzbare textliche Alternative.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/map/",
+      "contract": "contract-drafts/map.json",
+      "sha256": "6331a7149c6977bb2d4915ad35e610e0c3b1392d0d6470612e6aed404b51df36",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "placeholder",
+      "title": "Platzhalter",
+      "intent": "Ersetze fehlendes Medium durch eine ehrliche Darstellung.",
+      "keywords": [
+        "placeholder",
+        "Platzhalter",
+        "Ersetze fehlendes Medium durch eine ehrliche Darstellung.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/placeholder/",
+      "contract": "contract-drafts/placeholder.json",
+      "sha256": "7f5b1f239d555bdc07cff7975c88a72208dffe5530f013d8e0dca0969d341c1f",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "responsive-image",
+      "title": "Responsives Bild",
+      "intent": "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
+      "keywords": [
+        "responsive image",
+        "Responsives Bild",
+        "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/responsive-image/",
+      "contract": "contract-drafts/responsive-image.json",
+      "sha256": "3f0f0c5589088fc6c9ea84294bea8dd804e9f43acdd7136c5d8337c284c6a601",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "video",
+      "title": "Video",
+      "intent": "Vermittle Videoinhalte, ohne Wiedergabe zu erzwingen.",
+      "keywords": [
+        "video",
+        "Video",
+        "Vermittle Videoinhalte, ohne Wiedergabe zu erzwingen.",
+        "Images and media",
+        "Bilder und Medien"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/images-icons-media/video/",
+      "contract": "contract-drafts/video.json",
+      "sha256": "1fc38e02e9b48696b57623b9eca66c045e1a8d46d89c8f18f43f45aee330484f",
+      "related": [
+        "product-card"
+      ]
+    },
+    {
+      "id": "accordion",
+      "title": "Aufklappgruppe (Akkordeon)",
+      "intent": "Reduziere sichtbaren Umfang, ohne wichtige Inhalte unauffindbar zu machen.",
+      "keywords": [
+        "accordion",
+        "Aufklappgruppe (Akkordeon)",
+        "Reduziere sichtbaren Umfang, ohne wichtige Inhalte unauffindbar zu machen.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/accordion/",
+      "contract": "contract-drafts/accordion.json",
+      "sha256": "7cd301f361a9961a7fe275ef1c093dc7a569a2f22856bea2e1c134b01be25405",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "command-palette",
+      "title": "Befehlssuche",
+      "intent": "Lasse Aktionen gezielt suchen, statt alle Menüs durchlaufen zu müssen.",
+      "keywords": [
+        "command palette",
+        "Befehlssuche",
+        "Lasse Aktionen gezielt suchen, statt alle Menüs durchlaufen zu müssen.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/command-palette/",
+      "contract": "contract-drafts/command-palette.json",
+      "sha256": "a899dd2aa8a1267778fd6271536f8ccf64a63d097869f61a8d1e8753a41b0e9f",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "confirm-dialog",
+      "title": "Bestätigungsdialog",
+      "intent": "Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.",
+      "keywords": [
+        "confirm dialog",
+        "Bestätigungsdialog",
+        "Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/confirm-dialog/",
+      "contract": "contract-drafts/confirm-dialog.json",
+      "sha256": "501ef52853f1e317271bed5360e3f2c9c6c1ef750b5f09d7e15029329880e978",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "context-menu",
+      "title": "Kontextmenü",
+      "intent": "Zeige ortsbezogene Aktionen zu einem Objekt.",
+      "keywords": [
+        "context menu",
+        "Kontextmenü",
+        "Zeige ortsbezogene Aktionen zu einem Objekt.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/context-menu/",
+      "contract": "contract-drafts/context-menu.json",
+      "sha256": "e7f6b975470478768fb49aa4efd89a33bcf223cb7e400574801662864a5c0a89",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "copy-to-clipboard",
+      "title": "In die Zwischenablage kopieren",
+      "intent": "Kopiere genau den erkennbaren Inhalt in die Zwischenablage.",
+      "keywords": [
+        "copy to clipboard",
+        "In die Zwischenablage kopieren",
+        "Kopiere genau den erkennbaren Inhalt in die Zwischenablage.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/copy-to-clipboard/",
+      "contract": "contract-drafts/copy-to-clipboard.json",
+      "sha256": "b579955df72160aed582cb477175caf6d4c937d9d680323194594c84fbc741e2",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "disclosure",
+      "title": "Aufklappbarer Inhalt",
+      "intent": "Zeige ergänzenden Inhalt mit einem verständlichen Umschalter.",
+      "keywords": [
+        "disclosure",
+        "Aufklappbarer Inhalt",
+        "Zeige ergänzenden Inhalt mit einem verständlichen Umschalter.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/disclosure/",
+      "contract": "contract-drafts/disclosure.json",
+      "sha256": "88565ed8fdb0a8ec7a364df827afd87c75b01cc811c6ab8d9834cf31f0f3ca9d",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "drag-and-drop",
+      "title": "Ziehen und Ablegen",
+      "intent": "Ermögliche eine Änderung der Reihenfolge oder Zuordnung.",
+      "keywords": [
+        "drag and drop",
+        "Ziehen und Ablegen",
+        "Ermögliche eine Änderung der Reihenfolge oder Zuordnung.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/drag-and-drop/",
+      "contract": "contract-drafts/drag-and-drop.json",
+      "sha256": "854ca57bb73d4193786d7f78a081704ad2784a9601096eb67f69431ff5aa19bd",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "dropdown",
+      "title": "Aufklappbare Auswahl",
+      "intent": "Blende eine begrenzte Auswahl ein, wenn sie benötigt wird.",
+      "keywords": [
+        "dropdown",
+        "Aufklappbare Auswahl",
+        "Blende eine begrenzte Auswahl ein, wenn sie benötigt wird.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/dropdown/",
+      "contract": "contract-drafts/dropdown.json",
+      "sha256": "8cc13bd125c3d79d5053827944d853d6e132ab081228593ad3ca0536dfa1c660",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "infinite-scroll",
+      "title": "Endloses Scrollen",
+      "intent": "Erweitere eine Liste, ohne Orientierung und Seitenende zu verlieren.",
+      "keywords": [
+        "infinite scroll",
+        "Endloses Scrollen",
+        "Erweitere eine Liste, ohne Orientierung und Seitenende zu verlieren.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "pattern",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/infinite-scroll/",
+      "contract": "contract-drafts/infinite-scroll.json",
+      "sha256": "81473e1e4ef7c64032040c14d6edfc977b8f0a0a80e07245ca1f9ac999def5e8",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "load-more",
+      "title": "Mehr laden",
+      "intent": "Lade zusätzliche Einträge bewusst auf Anforderung.",
+      "keywords": [
+        "load more",
+        "Mehr laden",
+        "Lade zusätzliche Einträge bewusst auf Anforderung.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/load-more/",
+      "contract": "contract-drafts/load-more.json",
+      "sha256": "6b42c325b2f724d488998422e1bc6263c199e26025887fdd230483b1889e07fb",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "popover",
+      "title": "Einblendung (Popover)",
+      "intent": "Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.",
+      "keywords": [
+        "popover",
+        "Einblendung (Popover)",
+        "Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/popover/",
+      "contract": "contract-drafts/popover.json",
+      "sha256": "fecd2659a5eb320c30c8b56f562da4e5eec1f5c3bb9a3b0a2fd67b147f4e0a51",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "rating",
+      "title": "Bewertung",
+      "intent": "Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.",
+      "keywords": [
+        "rating",
+        "Bewertung",
+        "Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/rating/",
+      "contract": "contract-drafts/rating.json",
+      "sha256": "f55839b8b9d05420d7ebeec0929f75e2f489a1ec2066170f3a89cda64fcf416a",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "resizable-panel",
+      "title": "Größenverstellbarer Bereich",
+      "intent": "Ermögliche Größenänderung zwischen zwei Arbeitsbereichen.",
+      "keywords": [
+        "resizable panel",
+        "Größenverstellbarer Bereich",
+        "Ermögliche Größenänderung zwischen zwei Arbeitsbereichen.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/resizable-panel/",
+      "contract": "contract-drafts/resizable-panel.json",
+      "sha256": "d80c557cdf8f0ec028450aa882adad8172b8c0c2871da2df05ab013ba76cd829",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "sortable-table",
+      "title": "Sortierbare Tabelle",
+      "intent": "Ermögliche Sortierung bei sichtbarer Spalte und Richtung.",
+      "keywords": [
+        "sortable table",
+        "Sortierbare Tabelle",
+        "Ermögliche Sortierung bei sichtbarer Spalte und Richtung.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/sortable-table/",
+      "contract": "contract-drafts/sortable-table.json",
+      "sha256": "138e8af7bfd4ab235448cdadf74107a8bf340025397afc563e7411580aa34c04",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "stepper",
+      "title": "Schrittanzeige",
+      "intent": "Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.",
+      "keywords": [
+        "stepper",
+        "Schrittanzeige",
+        "Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/stepper/",
+      "contract": "contract-drafts/stepper.json",
+      "sha256": "6d3936736da352a8c590780bbb4656cb30d9b6172d473960377e025859d4df9f",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "tabs",
+      "title": "Registerkarten (Tabs)",
+      "intent": "Wechsle innerhalb einer Ansicht zwischen mehreren gleichrangigen Inhalten.",
+      "keywords": [
+        "tabs",
+        "Registerkarten (Tabs)",
+        "Wechsle innerhalb einer Ansicht zwischen mehreren gleichrangigen Inhalten.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/tabs/",
+      "contract": "contract-drafts/tabs.json",
+      "sha256": "eaab5f8efab1661aa863dc2c7602ab69f8169d2cb072e55e7cf2ce52ba6adb31",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "toggle-button",
+      "title": "Umschalttaste",
+      "intent": "Schalte einen stabil benannten Zustand um, zum Beispiel Auswahl oder Darstellung.",
+      "keywords": [
+        "toggle button",
+        "Umschalttaste",
+        "Schalte einen stabil benannten Zustand um, zum Beispiel Auswahl oder Darstellung.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/toggle-button/",
+      "contract": "contract-drafts/toggle-button.json",
+      "sha256": "b13917ab2b78dd369efef92b48ff93cb1804a9514a6a8ec73266f86d97d6c573",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "tooltip",
+      "title": "Kurzhinweis (Tooltip)",
+      "intent": "Zeige kurze Zusatzinformation an einem Element.",
+      "keywords": [
+        "tooltip",
+        "Kurzhinweis (Tooltip)",
+        "Zeige kurze Zusatzinformation an einem Element.",
+        "Interactive controls",
+        "Interaktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/interactive/tooltip/",
+      "contract": "contract-drafts/tooltip.json",
+      "sha256": "d477865e9eedca025e6088f46cfdc0e6276823727bd02cf869010e93701317a8",
+      "related": [
+        "dialog"
+      ]
+    },
+    {
+      "id": "aspect-ratio-box",
+      "title": "Fläche mit festem Seitenverhältnis",
+      "intent": "Reserviere Platz für ein Medium, bevor es geladen ist.",
+      "keywords": [
+        "aspect ratio box",
+        "Fläche mit festem Seitenverhältnis",
+        "Reserviere Platz für ein Medium, bevor es geladen ist.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/aspect-ratio-box/",
+      "contract": "contract-drafts/aspect-ratio-box.json",
+      "sha256": "789970000338b3b93242b4aa050644686a9704eec860bfaaff8d0cd369c7885e",
+      "related": []
+    },
+    {
+      "id": "card-grid",
+      "title": "Kartenraster",
+      "intent": "Ordne gleichartige Inhalte in einem responsiven Raster.",
+      "keywords": [
+        "card grid",
+        "Kartenraster",
+        "Ordne gleichartige Inhalte in einem responsiven Raster.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/card-grid/",
+      "contract": "contract-drafts/card-grid.json",
+      "sha256": "6f2d07743582b4da19cf33394ffabf36855949720345e4c9c29e17a853f4351d",
+      "related": []
+    },
+    {
+      "id": "cluster",
+      "title": "Flexible Gruppe",
+      "intent": "Gruppiere kurze Elemente, die bei Platzmangel in nächste Zeile umbrechen.",
+      "keywords": [
+        "cluster",
+        "Flexible Gruppe",
+        "Gruppiere kurze Elemente, die bei Platzmangel in nächste Zeile umbrechen.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/cluster/",
+      "contract": "contract-drafts/cluster.json",
+      "sha256": "0200aad28cccba6543549914674d9e9ee9e89aabb140437e995f2df473088523",
+      "related": []
+    },
+    {
+      "id": "container",
+      "title": "Inhaltscontainer",
+      "intent": "Begrenze die Zeilen- und Inhaltsbreite, ohne kleine Geräte auszuschließen.",
+      "keywords": [
+        "container",
+        "Inhaltscontainer",
+        "Begrenze die Zeilen- und Inhaltsbreite, ohne kleine Geräte auszuschließen.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/container/",
+      "contract": "contract-drafts/container.json",
+      "sha256": "2fb447c101640f5ce3a530f40336feb930389f6f34c185fce494d605e05a766e",
+      "related": []
+    },
+    {
+      "id": "divider",
+      "title": "Trennlinie",
+      "intent": "Markiere einen verständlichen Übergang zwischen Inhaltsgruppen.",
+      "keywords": [
+        "divider",
+        "Trennlinie",
+        "Markiere einen verständlichen Übergang zwischen Inhaltsgruppen.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/divider/",
+      "contract": "contract-drafts/divider.json",
+      "sha256": "9ea555dc51d988be247fb355fac0c8a66159fc9e78607a6d4a2041508a589813",
+      "related": []
+    },
+    {
+      "id": "fixed",
+      "title": "Fixierte Position",
+      "intent": "Halte eine Funktion beim Scrollen erreichbar, ohne Inhalt zu verdecken.",
+      "keywords": [
+        "fixed",
+        "Fixierte Position",
+        "Halte eine Funktion beim Scrollen erreichbar, ohne Inhalt zu verdecken.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/fixed/",
+      "contract": "contract-drafts/fixed.json",
+      "sha256": "959d6c9f6f61c01b8c3b4f3fc545e495f4879eb8924dad6edbf8ac12fb85b8c3",
+      "related": []
+    },
+    {
+      "id": "grid",
+      "title": "Raster",
+      "intent": "Definiere Spalten und Zeilen für zusammengehörige Inhalte.",
+      "keywords": [
+        "grid",
+        "Raster",
+        "Definiere Spalten und Zeilen für zusammengehörige Inhalte.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/grid/",
+      "contract": "contract-drafts/grid.json",
+      "sha256": "c2073811e4027cd270ac803d5063dfd5ec79bc2b761bd627cd444747e3884a16",
+      "related": []
+    },
+    {
+      "id": "overlay-layer",
+      "title": "Überlagerung",
+      "intent": "Lege Informationen über eine Fläche, wenn der Inhalt dadurch verständlicher wird.",
+      "keywords": [
+        "overlay layer",
+        "Überlagerung",
+        "Lege Informationen über eine Fläche, wenn der Inhalt dadurch verständlicher wird.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/overlay-layer/",
+      "contract": "contract-drafts/overlay-layer.json",
+      "sha256": "c9ec1214d0504d346d52716ac000eb219933d8aaa2eac2eb9584e86d04a4e6d8",
+      "related": []
+    },
+    {
+      "id": "scroll-container",
+      "title": "Scrollbereich",
+      "intent": "Begrenze eine lange Liste auf einen klar benannten Bereich.",
+      "keywords": [
+        "scroll container",
+        "Scrollbereich",
+        "Begrenze eine lange Liste auf einen klar benannten Bereich.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/scroll-container/",
+      "contract": "contract-drafts/scroll-container.json",
+      "sha256": "1d8e35c6a1221061fee64a8f95ba3669e1e2505ae1160c4d26805f5bc56a47c4",
+      "related": []
+    },
+    {
+      "id": "sidebar-layout",
+      "title": "Layout mit Seitenleiste",
+      "intent": "Kombiniere Hauptinhalt und ergänzende Seitenleiste.",
+      "keywords": [
+        "sidebar layout",
+        "Layout mit Seitenleiste",
+        "Kombiniere Hauptinhalt und ergänzende Seitenleiste.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/sidebar-layout/",
+      "contract": "contract-drafts/sidebar-layout.json",
+      "sha256": "84acff1acceab913491b234d4878b337d05492d3cd6d85b135f7adaa861d75a1",
+      "related": []
+    },
+    {
+      "id": "split",
+      "title": "Geteiltes Layout",
+      "intent": "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
+      "keywords": [
+        "split",
+        "Geteiltes Layout",
+        "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/split/",
+      "contract": "contract-drafts/split.json",
+      "sha256": "858de740dd537d6aa7f936047390c9251feca2b1f88c4b869b0899b15215888e",
+      "related": []
+    },
+    {
+      "id": "stack",
+      "title": "Vertikale Gruppe",
+      "intent": "Forme eine vertikale Gruppe mit nachvollziehbarem Abstand.",
+      "keywords": [
+        "stack",
+        "Vertikale Gruppe",
+        "Forme eine vertikale Gruppe mit nachvollziehbarem Abstand.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/stack/",
+      "contract": "contract-drafts/stack.json",
+      "sha256": "3753ba92d51b03185faebe4c41f25d1b57b9a455feaefc9f7d1fee57c44f046c",
+      "related": []
+    },
+    {
+      "id": "sticky",
+      "title": "Haftende Position",
+      "intent": "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
+      "keywords": [
+        "sticky",
+        "Haftende Position",
+        "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/sticky/",
+      "contract": "contract-drafts/sticky.json",
+      "sha256": "27608f26c068d7e472c16ef37b591689110393810a877b92c09d58f897132e56",
+      "related": []
+    },
+    {
+      "id": "switcher",
+      "title": "Flexibles Spaltenlayout",
+      "intent": "Wechsle ohne feste Gerätekategorie zwischen nebeneinander und untereinander.",
+      "keywords": [
+        "switcher",
+        "Flexibles Spaltenlayout",
+        "Wechsle ohne feste Gerätekategorie zwischen nebeneinander und untereinander.",
+        "Layout",
+        "Anordnung und Layout"
+      ],
+      "kind": "layout",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/layout/switcher/",
+      "contract": "contract-drafts/switcher.json",
+      "sha256": "7f6f7db08864fc1cf273a68bc80fa17c0531c977434971694aa8dd272a69de8d",
+      "related": []
+    },
+    {
+      "id": "button-group",
+      "title": "Schaltflächengruppe",
+      "intent": "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
+      "keywords": [
+        "button group",
+        "Schaltflächengruppe",
+        "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
+        "Links and actions",
+        "Links und Aktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/links-buttons/button-group/",
+      "contract": "contract-drafts/button-group.json",
+      "sha256": "8931f633d987a884ad0d11d479dcf5872e05680e953bc8d024cba9e0096dbeb1",
+      "related": []
+    },
+    {
+      "id": "button",
+      "title": "Schaltfläche",
+      "intent": "Löse eine klar benannte Handlung aus.",
+      "keywords": [
+        "button",
+        "Schaltfläche",
+        "Löse eine klar benannte Handlung aus.",
+        "Links and actions",
+        "Links und Aktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/links-buttons/button/",
+      "contract": "contract-drafts/button.json",
+      "sha256": "61d4bc6ec3f476078b022e52b669bd0bd5be7d409af8280d88456053c7fad3d9",
+      "related": []
+    },
+    {
+      "id": "icon-button",
+      "title": "Symbolschaltfläche",
+      "intent": "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
+      "keywords": [
+        "icon button",
+        "Symbolschaltfläche",
+        "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
+        "Links and actions",
+        "Links und Aktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/links-buttons/icon-button/",
+      "contract": "contract-drafts/icon-button.json",
+      "sha256": "ff4fa9be7ab2683f8349fda6929499556ebeb5b9b1d919259f9f48bf505e6eb7",
+      "related": []
+    },
+    {
+      "id": "icon-link",
+      "title": "Symbol-Link",
+      "intent": "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
+      "keywords": [
+        "icon link",
+        "Symbol-Link",
+        "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
+        "Links and actions",
+        "Links und Aktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/links-buttons/icon-link/",
+      "contract": "contract-drafts/icon-link.json",
+      "sha256": "6dec4933183b5cb03059b9e2dd26207a3ff1a5dfe06a92489b46c2e01172e0ed",
+      "related": []
+    },
+    {
+      "id": "link",
+      "title": "Link",
+      "intent": "Führe zu einer anderen Seite oder einem Abschnitt.",
+      "keywords": [
+        "link",
+        "Link",
+        "Führe zu einer anderen Seite oder einem Abschnitt.",
+        "Links and actions",
+        "Links und Aktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/links-buttons/link/",
+      "contract": "contract-drafts/link.json",
+      "sha256": "e2554cdcf1c520a2fc353d751399cd39047f5f6f0546573843d987148782ef64",
+      "related": []
+    },
+    {
+      "id": "split-button",
+      "title": "Geteilte Schaltfläche",
+      "intent": "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
+      "keywords": [
+        "split button",
+        "Geteilte Schaltfläche",
+        "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
+        "Links and actions",
+        "Links und Aktionen"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/links-buttons/split-button/",
+      "contract": "contract-drafts/split-button.json",
+      "sha256": "7846d4bb3add676a0ec64b2fd842c80e562ba810a0178eb6aebfe64966a6f7e4",
+      "related": []
+    },
+    {
+      "id": "anchor-navigation",
+      "title": "Sprungnavigation",
+      "intent": "Führe gezielt zu Abschnitten derselben Seite.",
+      "keywords": [
+        "anchor navigation",
+        "Sprungnavigation",
+        "Führe gezielt zu Abschnitten derselben Seite.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/anchor-navigation/",
+      "contract": "contract-drafts/anchor-navigation.json",
+      "sha256": "422ca4e170a07e729dac0272f9b6a6fe874faaac318bace6f30cfde05b473d6d",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "back-to-top",
+      "title": "Zurück nach oben",
+      "intent": "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
+      "keywords": [
+        "back to top",
+        "Zurück nach oben",
+        "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/back-to-top/",
+      "contract": "contract-drafts/back-to-top.json",
+      "sha256": "fa03998067e758997d4b027c36edb9dd897d12b853d18c0c292b22932d813635",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "breadcrumb",
+      "title": "Brotkrumennavigation",
+      "intent": "Zeige eine nachvollziehbare Seitenhierarchie und Elternziele.",
+      "keywords": [
+        "breadcrumb",
+        "Brotkrumennavigation",
+        "Zeige eine nachvollziehbare Seitenhierarchie und Elternziele.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/breadcrumb/",
+      "contract": "contract-drafts/breadcrumb.json",
+      "sha256": "418d3ba2a95568134f8c3005599c82cd1400fbd0fb7cf8be72e82b2fbf6a1657",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "burger-button",
+      "title": "Menüschaltfläche",
+      "intent": "Öffne eine Navigation bei begrenztem Platz über einen klar benannten Auslöser.",
+      "keywords": [
+        "burger button",
+        "Menüschaltfläche",
+        "Öffne eine Navigation bei begrenztem Platz über einen klar benannten Auslöser.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/burger-button/",
+      "contract": "contract-drafts/burger-button.json",
+      "sha256": "4a9fd2bd49a2313a9a1faed93cb6f44d35ef3573f369f105446080e4c4847522",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "dropdown-menu",
+      "title": "Aufklappmenü",
+      "intent": "Blende unter einem Navigationsauslöser Ziele ein.",
+      "keywords": [
+        "dropdown menu",
+        "Aufklappmenü",
+        "Blende unter einem Navigationsauslöser Ziele ein.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/dropdown-menu/",
+      "contract": "contract-drafts/dropdown-menu.json",
+      "sha256": "c620589546d2e18ff1491d5617c1f6ceec4c37bd611a3d789243f4cfc3a508f1",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "footer-navigation",
+      "title": "Fußnavigation",
+      "intent": "Biete am Seitenende dauerhaft nützliche Ziele an.",
+      "keywords": [
+        "footer navigation",
+        "Fußnavigation",
+        "Biete am Seitenende dauerhaft nützliche Ziele an.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/footer-navigation/",
+      "contract": "contract-drafts/footer-navigation.json",
+      "sha256": "35abf78793f903c6bb4f49653e7809ccebb42c30bc1510ebc65a2736a007671d",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "nav",
+      "title": "Navigationsbereich",
+      "intent": "Kennzeichne eine Gruppe wichtiger Navigationslinks.",
+      "keywords": [
+        "nav",
+        "Navigationsbereich",
+        "Kennzeichne eine Gruppe wichtiger Navigationslinks.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/nav/",
+      "contract": "contract-drafts/nav.json",
+      "sha256": "b3976d509c964c7f85a40ac75ce803e66b5dddf77bd10fb9213fbb0e15b10e03",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "pagination",
+      "title": "Seitennavigation",
+      "intent": "Teile große Ergebnismengen in nachvollziehbare Seiten.",
+      "keywords": [
+        "pagination",
+        "Seitennavigation",
+        "Teile große Ergebnismengen in nachvollziehbare Seiten.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/pagination/",
+      "contract": "contract-drafts/pagination.json",
+      "sha256": "c6bf5046f69587a591670eff385aa64a7ca464e332c660e0178c054c73a1dd11",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "primary-navigation",
+      "title": "Hauptnavigation",
+      "intent": "Zeige die wichtigsten Ziele für typische Aufgaben.",
+      "keywords": [
+        "primary navigation",
+        "Hauptnavigation",
+        "Zeige die wichtigsten Ziele für typische Aufgaben.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/primary-navigation/",
+      "contract": "contract-drafts/primary-navigation.json",
+      "sha256": "45af096ea2cc78a31ab94f490e718891de866ef413092d9b2d08676b9aec61a7",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "secondary-navigation",
+      "title": "Sekundärnavigation",
+      "intent": "Biete Ziele innerhalb eines bereits gewählten Themenbereichs.",
+      "keywords": [
+        "secondary navigation",
+        "Sekundärnavigation",
+        "Biete Ziele innerhalb eines bereits gewählten Themenbereichs.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/secondary-navigation/",
+      "contract": "contract-drafts/secondary-navigation.json",
+      "sha256": "8b96f310e0ff0d0684d46b8f5fd3c5de633bd443b93f8247735a9a0eb8a02e33",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "sidebar-navigation",
+      "title": "Seitennavigation in der Seitenleiste",
+      "intent": "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
+      "keywords": [
+        "sidebar navigation",
+        "Seitennavigation in der Seitenleiste",
+        "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
+        "Navigation",
+        "Orientierung und Navigation"
+      ],
+      "kind": "organism",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/navigation/sidebar-navigation/",
+      "contract": "contract-drafts/sidebar-navigation.json",
+      "sha256": "00114751cd58631aef782a1b5792674025f49a4bab5c728dbc3d26c6d9dc2388",
+      "related": [
+        "navbar"
+      ]
+    },
+    {
+      "id": "article",
+      "title": "Artikel",
+      "intent": "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
+      "keywords": [
+        "article",
+        "Artikel",
+        "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/article/",
+      "contract": "contract-drafts/article.json",
+      "sha256": "7889ed71bd4f058e06297e6d8a31f310b86ceb5c20ee02991e7330ddcbb33f44",
+      "related": []
+    },
+    {
+      "id": "aside",
+      "title": "Ergänzender Inhalt",
+      "intent": "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
+      "keywords": [
+        "aside",
+        "Ergänzender Inhalt",
+        "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/aside/",
+      "contract": "contract-drafts/aside.json",
+      "sha256": "92e67ea3a7a6e13d70da896f029a08f7f17a16c6a78ec342d9b29a690e155bc5",
+      "related": []
+    },
+    {
+      "id": "landmark-regions",
+      "title": "Semantische Seitenbereiche",
+      "intent": "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
+      "keywords": [
+        "landmark regions",
+        "Semantische Seitenbereiche",
+        "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/landmark-regions/",
+      "contract": "contract-drafts/landmark-regions.json",
+      "sha256": "85aeba3f5477e8f89a8ec433c737d25047ae228bcb8e5bdd974ab5ae693af5d2",
+      "related": []
+    },
+    {
+      "id": "main",
+      "title": "Hauptinhalt",
+      "intent": "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
+      "keywords": [
+        "main",
+        "Hauptinhalt",
+        "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/main/",
+      "contract": "contract-drafts/main.json",
+      "sha256": "07e678d6427458d0467286ad727e6477851e05a4402fb622549a34f4e10efd72",
+      "related": []
+    },
+    {
+      "id": "page-footer",
+      "title": "Seitenfuß",
+      "intent": "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
+      "keywords": [
+        "page footer",
+        "Seitenfuß",
+        "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/page-footer/",
+      "contract": "contract-drafts/page-footer.json",
+      "sha256": "e877e567c07e628849e90ebf3116395b47b2f0cd8ba1e87911027706b4e0fbae",
+      "related": []
+    },
+    {
+      "id": "page-header",
+      "title": "Seitenkopf",
+      "intent": "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
+      "keywords": [
+        "page header",
+        "Seitenkopf",
+        "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/page-header/",
+      "contract": "contract-drafts/page-header.json",
+      "sha256": "ec9fadc1af97fa5ce96facc760b8b65866c4274493dcb013439cc4489f8c6415",
+      "related": []
+    },
+    {
+      "id": "section",
+      "title": "Abschnitt",
+      "intent": "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
+      "keywords": [
+        "section",
+        "Abschnitt",
+        "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/section/",
+      "contract": "contract-drafts/section.json",
+      "sha256": "0e828370adbbecce9ee4215f29f483ef2196b2cab75773fa19403c777627a7e3",
+      "related": []
+    },
+    {
+      "id": "skip-link",
+      "title": "Sprunglink",
+      "intent": "Ermögliche schnelleren Zugang zum Hauptinhalt.",
+      "keywords": [
+        "skip link",
+        "Sprunglink",
+        "Ermögliche schnelleren Zugang zum Hauptinhalt.",
+        "Page structure",
+        "Seitenstruktur"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/page-structure/skip-link/",
+      "contract": "contract-drafts/skip-link.json",
+      "sha256": "f4b63c93f2a2cdb2a5776cbcfe73b262ff02472dedb6b86996dee3ef7018ed73",
+      "related": []
+    },
+    {
+      "id": "abbreviation",
+      "title": "Abkürzung",
+      "intent": "Mache Abkürzungen beim ersten Auftreten verständlich.",
+      "keywords": [
+        "abbreviation",
+        "Abkürzung",
+        "Mache Abkürzungen beim ersten Auftreten verständlich.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/abbreviation/",
+      "contract": "contract-drafts/abbreviation.json",
+      "sha256": "c6f0be6a8be50f8dbd1a2c036dddc6e9b6f2a331054bdc65db7de677e33cf553",
+      "related": []
+    },
+    {
+      "id": "address",
+      "title": "Kontaktangaben",
+      "intent": "Kennzeichne Kontaktinformationen zu einer Seite oder einem eigenständigen Artikel.",
+      "keywords": [
+        "address",
+        "Kontaktangaben",
+        "Kennzeichne Kontaktinformationen zu einer Seite oder einem eigenständigen Artikel.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/address/",
+      "contract": "contract-drafts/address.json",
+      "sha256": "9d98329f6f8d3000f5f7e22d8a0089ef21d68e679cf30087ac272e9e41d05f8a",
+      "related": []
+    },
+    {
+      "id": "blockquote",
+      "title": "Blockzitat",
+      "intent": "Setze eine längere zitierte Passage vom eigenen Text ab.",
+      "keywords": [
+        "blockquote",
+        "Blockzitat",
+        "Setze eine längere zitierte Passage vom eigenen Text ab.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/blockquote/",
+      "contract": "contract-drafts/blockquote.json",
+      "sha256": "f4ff5e7e82d2a0a06b7f1d8d1a5d8e44d4ffc272a0c9cdeab15d363f2f85eeb8",
+      "related": []
+    },
+    {
+      "id": "code",
+      "title": "Quellcode",
+      "intent": "Stelle Code als Code dar, ohne ihn auszuführen.",
+      "keywords": [
+        "code",
+        "Quellcode",
+        "Stelle Code als Code dar, ohne ihn auszuführen.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/code/",
+      "contract": "contract-drafts/code.json",
+      "sha256": "9435bcaec54fe43100db94cedf6f7b90cd6e97fbfd618ef4c63aa094896a9c86",
+      "related": []
+    },
+    {
+      "id": "emphasis",
+      "title": "Hervorhebung",
+      "intent": "Hebe Bedeutung und Betonung semantisch nachvollziehbar hervor.",
+      "keywords": [
+        "emphasis",
+        "Hervorhebung",
+        "Hebe Bedeutung und Betonung semantisch nachvollziehbar hervor.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/emphasis/",
+      "contract": "contract-drafts/emphasis.json",
+      "sha256": "b197c0cdff3ddbb4ac972d2c3f4569a7d6e4d5319ff0dedf4631d0dd78943a1c",
+      "related": []
+    },
+    {
+      "id": "footnote-note",
+      "title": "Fußnote / Anmerkung",
+      "intent": "Verknüpfe ergänzende Angaben mit der Textstelle, auf die sie sich beziehen.",
+      "keywords": [
+        "footnote note",
+        "Fußnote / Anmerkung",
+        "Verknüpfe ergänzende Angaben mit der Textstelle, auf die sie sich beziehen.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/footnote-note/",
+      "contract": "contract-drafts/footnote-note.json",
+      "sha256": "34bae4ba158fea1336bc08fa2e0cd676c405aa826cafbca61a57f7f19ba87394",
+      "related": []
+    },
+    {
+      "id": "heading",
+      "title": "Überschrift",
+      "intent": "Gliedere Inhalt durch aussagekräftige Überschriften.",
+      "keywords": [
+        "heading",
+        "Überschrift",
+        "Gliedere Inhalt durch aussagekräftige Überschriften.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/heading/",
+      "contract": "contract-drafts/heading.json",
+      "sha256": "5bfbdd2f73a24deffe1d40191efb7786ac681b6a31abf514ced3933dafc9a1de",
+      "related": []
+    },
+    {
+      "id": "lead-intro",
+      "title": "Einleitung",
+      "intent": "Gib am Anfang kurz Orientierung zu Inhalt und Nutzen.",
+      "keywords": [
+        "lead intro",
+        "Einleitung",
+        "Gib am Anfang kurz Orientierung zu Inhalt und Nutzen.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/lead-intro/",
+      "contract": "contract-drafts/lead-intro.json",
+      "sha256": "91499568889d3a2596681cfa12c7c92bd15cffffeda7272fd32f9cf8c32ce409",
+      "related": []
+    },
+    {
+      "id": "list",
+      "title": "Liste",
+      "intent": "Ordne zusammengehörige Dinge in einer semantischen Liste.",
+      "keywords": [
+        "list",
+        "Liste",
+        "Ordne zusammengehörige Dinge in einer semantischen Liste.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/list/",
+      "contract": "contract-drafts/list.json",
+      "sha256": "d78a4292be2661908102847005fd9905441dd0ca633eef80ff7cab3ffce5fd96",
+      "related": []
+    },
+    {
+      "id": "paragraph",
+      "title": "Absatz",
+      "intent": "Forme gut lesbare Absätze um einen zusammengehörigen Gedanken.",
+      "keywords": [
+        "paragraph",
+        "Absatz",
+        "Forme gut lesbare Absätze um einen zusammengehörigen Gedanken.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/paragraph/",
+      "contract": "contract-drafts/paragraph.json",
+      "sha256": "6a43092e23e04c326cc502441fb70bd4f7f83c74017df59c389ce9f74b705245",
+      "related": []
+    },
+    {
+      "id": "table",
+      "title": "Tabelle",
+      "intent": "Stelle echte tabellarische Beziehungen verständlich dar.",
+      "keywords": [
+        "table",
+        "Tabelle",
+        "Stelle echte tabellarische Beziehungen verständlich dar.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/table/",
+      "contract": "contract-drafts/table.json",
+      "sha256": "0ae1b7fb5bf5887054032fb966d977d0d3b6e744ff4ad1acb074b83fdacea6dc",
+      "related": []
+    },
+    {
+      "id": "time-date",
+      "title": "Datum und Uhrzeit",
+      "intent": "Zeige Datum oder Zeitpunkt verständlich und bei Bedarf maschinenlesbar.",
+      "keywords": [
+        "time date",
+        "Datum und Uhrzeit",
+        "Zeige Datum oder Zeitpunkt verständlich und bei Bedarf maschinenlesbar.",
+        "Text and data",
+        "Text und Daten"
+      ],
+      "kind": "element",
+      "maturity": "draft",
+      "status": "draft",
+      "reference": "elements/text/time-date/",
+      "contract": "contract-drafts/time-date.json",
+      "sha256": "14f617eb9736d24a389c1e6725a3ae1f4edfa8141048e5410f316b39045a1516",
+      "related": []
+    }
+  ]
+}

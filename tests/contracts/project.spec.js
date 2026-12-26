@@ -1,0 +1,45 @@
+const {test,expect}=require('@playwright/test');
+const AxeBuilder=require('@axe-core/playwright').default;
+test('project composes complete canonical contracts, supports review, invalidates outdated exports',async({page})=>{
+  await page.goto('/project/?id=product-card');
+  await expect(page.getByLabel('Produktkarte', {exact:false}).first()).toBeVisible();
+  await expect(page.locator('#select-product-card')).toBeChecked();
+  await page.locator('#select-form-submission').check();
+  await page.getByLabel('Zieltechnik (optional)').fill('Vanilla HTML');
+  await page.getByRole('button',{name:'Projektanleitung erstellen'}).click();
+  await expect(page.locator('#output')).toHaveValue(/"id": "form-submission"/);
+  await expect(page.locator('#output')).toHaveValue(/"id": "product-card"/);
+  await expect(page.locator('#output')).toHaveValue(/Vanilla HTML/);
+  const download=page.waitForEvent('download');await page.getByRole('button',{name:'JSON herunterladen'}).click(); expect((await download).suggestedFilename()).toBe('projektanleitung.json');
+  await page.getByRole('button',{name:'Prüfanleitung erstellen'}).click();
+  await expect(page.locator('#output')).toHaveValue(/NICHT GEPRÜFT/);
+  await page.getByLabel('Zieltechnik (optional)').fill('Vue');
+  await expect(page.locator('#output')).toHaveValue('');
+  await expect(page.getByRole('button',{name:'JSON herunterladen'})).toBeDisabled();
+});
+test('drafts opt-in, exact source and fail closed',async({page})=>{
+  await page.goto('/project/?id=textarea');
+  await expect(page.locator('#search')).toHaveValue('textarea');
+  await expect(page.locator('#select-textarea')).toHaveCount(0);
+  await page.getByLabel('Auch ungeprüfte Vertragsentwürfe zulassen').check();
+  await page.locator('#select-textarea').check();
+  await page.getByRole('button',{name:'Projektanleitung erstellen'}).click();
+  await expect(page.locator('#output')).toHaveValue(/NICHT FREIGEGEBENER ENTWURF/);
+  await page.route('**/contract-drafts/textarea.json',route=>route.fulfill({json:{id:'textarea'}}));
+  await page.getByRole('button',{name:'Projektanleitung erstellen'}).click();
+  await expect(page.locator('#status')).toContainText('Keine Anleitung erstellt');
+  await expect(page.locator('#output')).toHaveValue('');
+  await page.getByLabel('Auch ungeprüfte Vertragsentwürfe zulassen').uncheck();
+  await expect(page.getByRole('button',{name:'Projektanleitung erstellen'})).toBeDisabled();
+});
+test('project is accessible at 320px and navigation returns from product card',async({page})=>{
+  await page.setViewportSize({width:320,height:900});
+  await page.goto('/blocks/product-card/');
+  await page.getByRole('link',{name:'Zur Hauptseite'}).click();
+  await expect(page).toHaveURL(/\/$/);
+  await page.getByRole('link',{name:'Projekt konfigurieren'}).first().click();
+  await expect(page.locator('#results')).toContainText('8 verfügbare');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(321);
+  const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+  expect(result.violations,JSON.stringify(result.violations)).toEqual([]);
+});

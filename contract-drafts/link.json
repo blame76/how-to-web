@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "link",
+  "kind": "element",
+  "title": "Link",
+  "status": "draft",
+  "purpose": "Führe zu einer anderen Seite oder einem Abschnitt.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Anker mit gültigem href und kontextbezogenem Text",
+    "rule": "Echtes href, verständlicher Linktext und sichtbarer Fokus; keine Aktion mit Pseudolink ausführen."
+  },
+  "data_contract": {
+    "required_decision": "Welches Ziel ist stabil und öffnet es im selben Kontext?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Echtes href, verständlicher Linktext und sichtbarer Fokus; keine Aktion mit Pseudolink ausführen.",
+    "failure_or_boundary": "Keine Zustandsänderung durch GET-Link vortäuschen.",
+    "verification": "Öffne Ziel per Enter und in neuem Tab; Link funktioniert ohne JS."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Zustandsänderung durch GET-Link vortäuschen.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Führe zu einer anderen Seite oder einem Abschnitt.",
+      "Anker mit gültigem href und kontextbezogenem Text",
+      "Echtes href, verständlicher Linktext und sichtbarer Fokus; keine Aktion mit Pseudolink ausführen.",
+      "Keine Zustandsänderung durch GET-Link vortäuschen."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Der Link führt zum benannten Abschnitt.",
+    "Öffne Ziel per Enter und in neuem Tab; Link funktioniert ohne JS.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/links-buttons/link/",
+    "markdown": "../elements/links-buttons/link/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./link.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/links-buttons/link/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/links-buttons.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

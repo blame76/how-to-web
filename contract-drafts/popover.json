@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "popover",
+  "kind": "element",
+  "title": "Einblendung (Popover)",
+  "status": "draft",
+  "purpose": "Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Auslöser, nichtmodaler Inhalt und definierter Schließmechanismus",
+    "rule": "Verhalten bei Fokus, Escape, Klick außerhalb und kleinen Viewports planen; wichtige Informationen nicht ausschließlich im Popover."
+  },
+  "data_contract": {
+    "required_decision": "Ist der Inhalt interaktiv oder nur beschreibend?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Verhalten bei Fokus, Escape, Klick außerhalb und kleinen Viewports planen; wichtige Informationen nicht ausschließlich im Popover.",
+    "failure_or_boundary": "Kein Fokusverlust durch außerhalb liegende Klicks; keine modale Semantik für nichtmodales Fenster.",
+    "verification": "Öffne an schmalem Rand und schließe mit Escape; Fokus bleibt nachvollziehbar."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Kein Fokusverlust durch außerhalb liegende Klicks; keine modale Semantik für nichtmodales Fenster.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.",
+      "Auslöser, nichtmodaler Inhalt und definierter Schließmechanismus",
+      "Verhalten bei Fokus, Escape, Klick außerhalb und kleinen Viewports planen; wichtige Informationen nicht ausschließlich im Popover.",
+      "Kein Fokusverlust durch außerhalb liegende Klicks; keine modale Semantik für nichtmodales Fenster."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Das Popover lässt sich öffnen und wieder schließen.",
+    "Öffne an schmalem Rand und schließe mit Escape; Fokus bleibt nachvollziehbar.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/interactive/popover/",
+    "markdown": "../elements/interactive/popover/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./popover.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/interactive/popover/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/interactive.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "dialog"
+  ]
+}

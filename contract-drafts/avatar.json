@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "avatar",
+  "kind": "element",
+  "title": "Profilbild (Avatar)",
+  "status": "draft",
+  "purpose": "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Bild oder Initialen und Name im Kontext",
+    "rule": "Ist der Name bereits daneben, kann das Bild dekorativ sein; Initialen dürfen keine zusätzliche Identitätsbehauptung erzeugen."
+  },
+  "data_contract": {
+    "required_decision": "Bild, Initialen oder neutraler Platzhalter?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Ist der Name bereits daneben, kann das Bild dekorativ sein; Initialen dürfen keine zusätzliche Identitätsbehauptung erzeugen.",
+    "failure_or_boundary": "Kein Geschlecht oder Identität aus fehlendem Bild ableiten.",
+    "verification": "Simuliere Bildfehler; zugänglicher Name wird nicht doppelt angekündigt."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Kein Geschlecht oder Identität aus fehlendem Bild ableiten.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
+      "Bild oder Initialen und Name im Kontext",
+      "Ist der Name bereits daneben, kann das Bild dekorativ sein; Initialen dürfen keine zusätzliche Identitätsbehauptung erzeugen.",
+      "Kein Geschlecht oder Identität aus fehlendem Bild ableiten."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Die Person ist auch ohne Bild identifizierbar.",
+    "Simuliere Bildfehler; zugänglicher Name wird nicht doppelt angekündigt.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/images-icons-media/avatar/",
+    "markdown": "../elements/images-icons-media/avatar/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./avatar.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/images-icons-media/avatar/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/images-icons-media.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "product-card"
+  ]
+}

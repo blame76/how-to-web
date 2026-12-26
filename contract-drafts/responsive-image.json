@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "responsive-image",
+  "kind": "element",
+  "title": "Responsives Bild",
+  "status": "draft",
+  "purpose": "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Picture/img mit Kandidaten, sizes, Alt-Text und Maßen",
+    "rule": "srcset und sizes müssen zur realen Layoutbreite passen; kein Upscaling als vermeintliche Variante. Intrinsische Maße und Alt-Text erhalten."
+  },
+  "data_contract": {
+    "required_decision": "Braucht es Auflösungsvarianten oder unterschiedliche Ausschnitte?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "srcset und sizes müssen zur realen Layoutbreite passen; kein Upscaling als vermeintliche Variante. Intrinsische Maße und Alt-Text erhalten.",
+    "failure_or_boundary": "Keine Quellen deklarieren, deren tatsächliche Pixelbreite nicht stimmt.",
+    "verification": "Prüfe 320 und 1200 Pixel; Browser wählt eine vorhandene passende Quelle."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Quellen deklarieren, deren tatsächliche Pixelbreite nicht stimmt.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
+      "Picture/img mit Kandidaten, sizes, Alt-Text und Maßen",
+      "srcset und sizes müssen zur realen Layoutbreite passen; kein Upscaling als vermeintliche Variante. Intrinsische Maße und Alt-Text erhalten.",
+      "Keine Quellen deklarieren, deren tatsächliche Pixelbreite nicht stimmt."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Browser kann eine geeignete vorhandene Variante wählen.",
+    "Prüfe 320 und 1200 Pixel; Browser wählt eine vorhandene passende Quelle.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/images-icons-media/responsive-image/",
+    "markdown": "../elements/images-icons-media/responsive-image/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./responsive-image.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/images-icons-media/responsive-image/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/images-icons-media.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "product-card"
+  ]
+}

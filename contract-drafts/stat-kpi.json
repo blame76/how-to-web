@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "stat-kpi",
+  "kind": "block",
+  "title": "Kennzahl (KPI)",
+  "status": "draft",
+  "purpose": "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Messwert, Einheit, Zeitraum, Bezugsgröße",
+    "rule": "Ohne Ausgangsdaten keine Trends behaupten; Zahlen niemals nur durch Farbe interpretieren lassen."
+  },
+  "data_contract": {
+    "required_decision": "Was wird gemessen, wie definiert und wann aktualisiert?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Ohne Ausgangsdaten keine Trends behaupten; Zahlen niemals nur durch Farbe interpretieren lassen.",
+    "failure_or_boundary": "Unbekannten Wert von null unterscheiden; Trend nur mit Vergleichsbasis.",
+    "verification": "Entferne den Vorjahreswert; Trend verschwindet, aktueller Wert bleibt."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Unbekannten Wert von null unterscheiden; Trend nur mit Vergleichsbasis.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Zeige eine Kennzahl mit Einheit, Bezugszeitraum und gegebenenfalls Vergleich.",
+      "Messwert, Einheit, Zeitraum, Bezugsgröße",
+      "Ohne Ausgangsdaten keine Trends behaupten; Zahlen niemals nur durch Farbe interpretieren lassen.",
+      "Unbekannten Wert von null unterscheiden; Trend nur mit Vergleichsbasis."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "„24 Aufträge im November“ ist ohne Grafik eindeutig.",
+    "Entferne den Vorjahreswert; Trend verschwindet, aktueller Wert bleibt.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../blocks/stat-kpi/",
+    "markdown": "../blocks/stat-kpi/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./stat-kpi.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../blocks/stat-kpi/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/blocks.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

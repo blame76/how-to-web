@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Check all indexed documents, their source hashes and maturity boundaries."""
+import hashlib,json,pathlib,re,sys
+root=pathlib.Path(__file__).resolve().parents[1]
+def read(path):return json.loads((root/path).read_text(encoding='utf-8'))
+catalog=read('catalog.json')['entries'];previews=read('previews.json')['entries'];index=read('agents/index.json')
+assert index['format']=='how-to-web-agent-index' and index['version']=='0.1' and index['base']=='../'
+entries=index['entries']; ids=[e['id'] for e in entries]
+assert len(ids)==len(set(ids)) and set(ids)=={e['id'] for e in catalog+previews}
+canon={e['id']:e for e in catalog}; drafts={e['id']:e for e in previews}
+schema=read('schemas/build-dna.schema.json')
+def text(x): return isinstance(x,str) and bool(x.strip())
+def texts(x): return isinstance(x,list) and bool(x) and all(text(t) for t in x)
+specific=set()
+for e in entries:
+    ident=e['id']; original=canon.get(ident) or drafts[ident]
+    assert e['title']==original['title'] and e['reference']==original['reference'],ident
+    expected=original['reference']+'build-dna.json' if ident in canon else 'contract-drafts/'+ident+'.json'
+    assert e['contract']==expected,ident
+    path=root/expected; raw=path.read_bytes(); dna=json.loads(raw)
+    assert e['sha256']==hashlib.sha256(raw).hexdigest(),ident
+    assert dna['id']==ident and dna['title']==e['title'] and dna['status']==e['status'] and dna['kind']==e['kind'],ident
+    assert dna['format']=='how-to-web-build-dna' and dna['version']=='0.1',ident
+    assert all(f in dna for f in schema['required']),ident
+    assert all(text(dna[k]) for k in ('title','purpose','status')),ident
+    assert all(texts(dna[k]) for k in ('constraints','acceptance','reconstruction_priority')),ident
+    assert texts(dna['adaptation_contract']['must_preserve']) and texts(dna['adaptation_contract']['may_change']),ident
+    assert isinstance(dna['agent_contract'],dict) and dna['agent_contract'],ident
+    assert isinstance(dna['examples'],list),ident
+    assert set(e['related'])<=set(canon),ident
+    assert e['maturity']==('canonical' if ident in canon else 'draft'),ident
+    if ident in drafts:
+        assert dna['status']=='draft' and dna['review']['status']=='pending' and not dna['review']['evidence'],ident
+        assert all(k in dna for k in ('composition','data_contract','behavior','layout','responsive','accessibility')),ident
+        assert len(dna['acceptance'])>=3 and text(dna['behavior']['failure_or_boundary']),ident
+        test=dna['behavior']['verification'];assert text(test) and test not in specific,ident; specific.add(test)
+        assert not (root/original['reference']/'build-dna.json').exists(),ident
+        assert (root/dna['review']['source']).is_file(),ident
+        for key in ('human_page','markdown','llms','build_dna'):
+            target=(path.parent/dna['public'][key].split('#')[0]).resolve()
+            assert target.is_relative_to(root) and target.exists(),(ident,key)
+        assert (path.parent/dna['public']['build_dna']).resolve()==path,ident
+    else:
+        assert dna['status']!='draft',ident
+        html=(root/original['reference']/'index.html').read_text()
+        assert 'aria-label="Bibliotheksnavigation"' in html and 'Zur Hauptseite' in html and 'Zum Projektkonfigurator' in html,ident
+assert len(specific)==len(previews)
+print(f'PASS: {len(entries)} documents; identity, maturity, source paths, SHA-256, draft criteria, canonical navigation.')

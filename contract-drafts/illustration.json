@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "illustration",
+  "kind": "element",
+  "title": "Illustration",
+  "status": "draft",
+  "purpose": "Veranschauliche einen Zusammenhang, statt nur Atmosphäre zu erzeugen.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Abbildung, Kontext, ggf. ausführliche Textfassung",
+    "rule": "Textalternative muss den Aussagegehalt abdecken; dekorative Bilder sollen nicht unnötig beschrieben werden."
+  },
+  "data_contract": {
+    "required_decision": "Welche Aussage geht ohne Grafik verloren?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Textalternative muss den Aussagegehalt abdecken; dekorative Bilder sollen nicht unnötig beschrieben werden.",
+    "failure_or_boundary": "Keine Fakten nur in einer nicht beschriebenen Grafik.",
+    "verification": "Prüfe mit deaktivierten Bildern; die konkrete Aussage bleibt nachvollziehbar."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Fakten nur in einer nicht beschriebenen Grafik.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Veranschauliche einen Zusammenhang, statt nur Atmosphäre zu erzeugen.",
+      "Abbildung, Kontext, ggf. ausführliche Textfassung",
+      "Textalternative muss den Aussagegehalt abdecken; dekorative Bilder sollen nicht unnötig beschrieben werden.",
+      "Keine Fakten nur in einer nicht beschriebenen Grafik."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Der vollständige Zusammenhang ist in Textform nachvollziehbar.",
+    "Prüfe mit deaktivierten Bildern; die konkrete Aussage bleibt nachvollziehbar.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/images-icons-media/illustration/",
+    "markdown": "../elements/images-icons-media/illustration/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./illustration.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/images-icons-media/illustration/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/images-icons-media.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "product-card"
+  ]
+}

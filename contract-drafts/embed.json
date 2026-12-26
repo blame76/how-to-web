@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "embed",
+  "kind": "element",
+  "title": "Eingebetteter Inhalt",
+  "status": "draft",
+  "purpose": "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Quellenhinweis, Einbettung und alternative Zieladresse",
+    "rule": "Drittinhalte können Netzwerkzugriffe auslösen; biete eine Alternative, benenne Quelle und prüfe Einbettungsrechte."
+  },
+  "data_contract": {
+    "required_decision": "Welche Freigabe, Sandbox und Ersatzansicht sind erforderlich?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Drittinhalte können Netzwerkzugriffe auslösen; biete eine Alternative, benenne Quelle und prüfe Einbettungsrechte.",
+    "failure_or_boundary": "Externe Anfrage erst nach geklärter Datenschutz- und Ladeentscheidung.",
+    "verification": "Blockiere externe Quelle; Alternative bleibt erreichbar."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Externe Anfrage erst nach geklärter Datenschutz- und Ladeentscheidung.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
+      "Quellenhinweis, Einbettung und alternative Zieladresse",
+      "Drittinhalte können Netzwerkzugriffe auslösen; biete eine Alternative, benenne Quelle und prüfe Einbettungsrechte.",
+      "Externe Anfrage erst nach geklärter Datenschutz- und Ladeentscheidung."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Ohne externen Abruf bleibt das Ziel nachvollziehbar.",
+    "Blockiere externe Quelle; Alternative bleibt erreichbar.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/images-icons-media/embed/",
+    "markdown": "../elements/images-icons-media/embed/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./embed.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/images-icons-media/embed/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/images-icons-media.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "product-card"
+  ]
+}

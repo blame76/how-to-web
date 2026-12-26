@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Resolve locally versioned contracts for agent workflows without network or providers."""
+import argparse,hashlib,json,pathlib,sys
+p=argparse.ArgumentParser(description='Bausteine suchen oder vollständige Verträge als JSON exportieren.')
+p.add_argument('--search',help='Suchwörter (alle müssen vorkommen)')
+p.add_argument('--id',action='append',default=[],help='Stabile ID; wiederholbar')
+p.add_argument('--include-drafts',action='store_true',help='Ungeprüfte Vertragsentwürfe ausdrücklich erlauben')
+a=p.parse_args()
+root=pathlib.Path(__file__).resolve().parents[1]
+index=json.loads((root/'agents/index.json').read_text())
+entries=index['entries']
+if not a.include_drafts: entries=[e for e in entries if e['maturity']=='canonical']
+if a.id:
+    missing=set(a.id)-{e['id'] for e in entries}
+    if missing: p.error('Unbekannte oder nicht freigegebene IDs: '+', '.join(sorted(missing)))
+    entries=[e for e in entries if e['id'] in a.id]
+if a.search:
+    entries=[e for e in entries if all(q.casefold() in ' '.join([e['id'],e['title'],e['intent'],*e['keywords']]).casefold() for q in a.search.split())]
+if a.id:
+    result=[]
+    for e in entries:
+        path=(root/e['contract']).resolve()
+        if not path.is_relative_to(root): p.error('Ungültiger Pfad')
+        raw=path.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=e['sha256']: p.error('Datei stimmt nicht mit Index überein: '+e['id'])
+        dna=json.loads(raw)
+        if dna['id']!=e['id'] or dna['status']!=e['status'] or dna['version']!='0.1': p.error('Vertragsidentität stimmt nicht')
+        result.append(dict(id=e['id'],maturity=e['maturity'],source=e['contract'],sha256=e['sha256'],build_dna=dna))
+    print(json.dumps({'format':'how-to-web-contract-pack','version':'0.1','contracts':result},ensure_ascii=False,indent=2))
+else: print(json.dumps(entries,ensure_ascii=False,indent=2))

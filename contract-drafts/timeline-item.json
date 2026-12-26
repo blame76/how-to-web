@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "timeline-item",
+  "kind": "block",
+  "title": "Chronikeintrag",
+  "status": "draft",
+  "purpose": "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Zeitpunkt als time, Ereignistitel, Inhalt",
+    "rule": "Das Datum ist maschinenlesbar; Reihenfolge ist auch ohne Verbindungslinie verständlich."
+  },
+  "data_contract": {
+    "required_decision": "Welche Zeitzone und welche Sortierung gelten?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Das Datum ist maschinenlesbar; Reihenfolge ist auch ohne Verbindungslinie verständlich.",
+    "failure_or_boundary": "Bei gleichem Datum Reihenfolge ausdrücklich definieren.",
+    "verification": "Deaktiviere die Verbindungslinie; chronologische Reihenfolge bleibt verständlich."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Bei gleichem Datum Reihenfolge ausdrücklich definieren.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Ordne ein Ereignis mit Datum und Inhalt chronologisch ein.",
+      "Zeitpunkt als time, Ereignistitel, Inhalt",
+      "Das Datum ist maschinenlesbar; Reihenfolge ist auch ohne Verbindungslinie verständlich.",
+      "Bei gleichem Datum Reihenfolge ausdrücklich definieren."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Die Zeitachse lässt sich ohne visuelle Linie lesen.",
+    "Deaktiviere die Verbindungslinie; chronologische Reihenfolge bleibt verständlich.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../blocks/timeline-item/",
+    "markdown": "../blocks/timeline-item/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./timeline-item.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../blocks/timeline-item/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/blocks.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

@@ -1,0 +1,89 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "pricing-card",
+  "kind": "block",
+  "title": "Preiskarte",
+  "status": "draft",
+  "purpose": "Tarif und Abrechnungsbedingungen zeigen",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Angebot, Preis, Währung, Abrechnungszeitraum und Leistungsumfang",
+    "rule": "Vergleichbare Angaben sollten in konsistenter Reihenfolge erscheinen. Preisangaben brauchen Abrechnungszeitraum und relevante Bedingungen. Eine empfohlene Option darf Alternativen nicht schlechter lesbar oder bedienbar machen."
+  },
+  "data_contract": {
+    "required_decision": "Kann ich Tarife schnell und fair vergleichen?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Vergleichbare Angaben sollten in konsistenter Reihenfolge erscheinen. Preisangaben brauchen Abrechnungszeitraum und relevante Bedingungen. Eine empfohlene Option darf Alternativen nicht schlechter lesbar oder bedienbar machen.",
+    "failure_or_boundary": "Keine versteckten Pflichtgebühren oder erfundenen Rabatte.",
+    "verification": "Fehlt ein Preis, wird keine Null angezeigt; Zeitraum und Bedingungen bleiben verständlich."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine versteckten Pflichtgebühren oder erfundenen Rabatte.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Tarif und Abrechnungsbedingungen zeigen",
+      "Angebot, Preis, Währung, Abrechnungszeitraum und Leistungsumfang",
+      "Vergleichbare Angaben sollten in konsistenter Reihenfolge erscheinen. Preisangaben brauchen Abrechnungszeitraum und relevante Bedingungen. Eine empfohlene Option darf Alternativen nicht schlechter lesbar oder bedienbar machen.",
+      "Keine versteckten Pflichtgebühren oder erfundenen Rabatte."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Fehlt ein Preis, wird keine Null angezeigt; Zeitraum und Bedingungen bleiben verständlich.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../blocks/pricing-card/",
+    "markdown": "../blocks/pricing-card/index.html#prompt",
+    "llms": "../llms.txt",
+    "build_dna": "./pricing-card.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../blocks/pricing-card/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "blocks/pricing-card/index.html",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

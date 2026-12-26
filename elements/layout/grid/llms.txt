@@ -2,6 +2,7 @@
 
 > Anschauungsentwurf, kein verbindlicher Build-DNA-Vertrag.
 
+- [Vertragsentwurf (ungeprüft)](../../../contract-drafts/grid.json)
 - [Bauanregung](index.md)
 - [Anschauungsbeispiel](index.html#example)
 - [Beispielmanifest](examples/variants.json)
