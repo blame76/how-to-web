@@ -182,3 +182,13 @@ test('all expansion drafts expose local Markdown, agent index and actual example
     expect(manifest.variants[0].mode).toBe(entry.example_mode);
   }
 });
+
+test('scrollable code sample is named and keyboard focusable at 320px',async({page})=>{
+  await page.setViewportSize({width:320,height:900});
+  await page.goto('/elements/text/code/');
+  const region=page.getByRole('region',{name:'Scrollbares Codebeispiel'});
+  await expect(region).toHaveAttribute('tabindex','0');
+  await region.focus();
+  await expect(region).toBeFocused();
+  expect(await region.evaluate(el=>el.scrollWidth>el.clientWidth)).toBe(true);
+});

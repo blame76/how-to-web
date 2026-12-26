@@ -129,7 +129,7 @@
     "decision": "Braucht es Auflösungsvarianten oder unterschiedliche Ausschnitte?",
     "check": "Browser kann eine geeignete vorhandene Variante wählen.",
     "mode": "native",
-    "example": "<figure><img src=\"@IMAGE@\" srcset=\"@IMAGE@ 480w, @IMAGE960@ 960w\" sizes=\"(max-width: 600px) 80vw, 360px\" width=\"480\" height=\"480\" alt=\"Beispiel-Hoodie, Vorderansicht\"><figcaption>Vorhandene 480- und 960-Pixel-Bilder.</figcaption></figure>"
+    "example": "<figure><img src=\"@IMAGE@\" srcset=\"@IMAGE@ 480w, @IMAGE960@ 960w\" sizes=\"(max-width: 600px) 80vw, 480px\" width=\"480\" height=\"480\" alt=\"Beispiel-Hoodie, Vorderansicht\"><figcaption>Vorhandene 480- und 960-Pixel-Bilder.</figcaption></figure>"
   },
   {
     "id": "video",

@@ -37,11 +37,11 @@
     "title": "Code",
     "intent": "Present literal code and commands",
     "purpose": "Stelle Code als Code dar, ohne ihn auszuführen.",
-    "guidance": "Kurze Fragmente in code, Blöcke in pre; HTML-Zeichen korrekt escapen, lange Zeilen lokal scrollen lassen.",
+    "guidance": "Kurze Fragmente in code, Blöcke in pre; HTML-Zeichen korrekt escapen, lange Zeilen in einem beschrifteten, tastaturfokussierbaren Bereich lokal scrollen lassen.",
     "decision": "Ist Code zum Lesen, Kopieren oder Ausführen gedacht?",
-    "check": "Beispiel-HTML wird als Text und nicht als Schaltfläche dargestellt.",
+    "check": "Beispiel-HTML wird als Text und nicht als Schaltfläche dargestellt. Ein horizontal scrollbarer Bereich ist per Tastatur erreichbar.",
     "mode": "visual",
-    "example": "<pre class=\"demo-code\"><code>&lt;button type=\"button\"&gt;Aktion&lt;/button&gt;</code></pre>"
+    "example": "<pre class=\"demo-code\" tabindex=\"0\" role=\"region\" aria-label=\"Scrollbares Codebeispiel\"><code>&lt;button type=\"button\"&gt;Aktion&lt;/button&gt;</code></pre>"
   },
   {
     "id": "emphasis",
