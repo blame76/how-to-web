@@ -1,0 +1,6 @@
+# Decisions
+- Distinguish eight normative existing Build DNA contracts and fourteen illustrated ideas. Use a separate machine-readable previews.json, no fake Build DNA, do not add draft IDs to the canonical builder selector.
+- Existing draft pages are German; keep those notes and draft prompts in German while preserving English public catalog language and bilingual search keywords. No translation claim.
+- Illustrate the actual documented variant (one per page). Local illustrative sample copy is fictional and clearly indicated; no actual commerce, endorsements, people or partner claims. No independently verified new requirements.
+- Leave the prior Open Calls route accessible by direct historic URL as an archived maintainer resource, marked noindex (not access control). Remove all links/CTAs for it from root consumer and builder routes; retain contribution files, tasks and tests. No token exchange.
+- PR #14 remains separate and open; remaining proposed changes require separate rebase/review. No direct main edits.

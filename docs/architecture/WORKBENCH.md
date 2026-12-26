@@ -1,11 +1,11 @@
 # Public Workbench — architecture 0.1
 
-The public workbench is a dependency-free layer for people who develop with an assistant. It is not a new reference system, code generator, or model provider.
+The public library and workbench are a dependency-free layer for people who explore and develop web features with an assistant. The library separates canonical references from illustrated draft ideas; contribution tooling is preserved at its old URL as an unlisted, noindex maintainer resource. It is not a new reference system, code generator, or model provider.
 
 ## Source hierarchy
 
 1. **Canonical Build DNA**: existing feature-local `build-dna.json`, normative for reconstruction. The current source version / status is exported unchanged.
-2. **Catalog**: `catalog.json` indexes public contracts and routes. It does not redefine behaviour or quality.
+2. **Catalog**: `catalog.json` indexes public contracts and routes. It does not redefine behaviour or quality. Separately, `previews.json` indexes illustrated prior sketches; these have draft prompts but no canonical Build DNA. A preview must not enter the contract catalog or generic builder until its own contract has been reviewed. Real demonstrated variants are linked; other variants are explicitly planned.
 3. **Project choices**: the generic builder and specialized Product Card builder collect user decisions in plain language. Unknowns remain explicit, and decisions cannot override the contract.
 4. **Build Brief**: portable JSON and Markdown include the whole canonical DNA + project decisions. No need for the downstream model to browse. The exported source URL is a reference locator, not a claim that the current draft is deployed.
 5. **Review Brief**: full contract and acceptance criteria; manual checklist is personal guidance, not recorded proof or certification.

@@ -1,1 +1,54 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modal – how-to-web</title><link rel="stylesheet" href="./styles.css"><script src="./script.js" defer></script></head><body><main><header><p class="eyebrow">how-to-web · organism</p><h1>Modal</h1><p><strong>Ist die Unterbrechung wichtig genug für Modalität?</strong></p><p>Schwarz-Weiß-Gerüst. Beispiele werden später aus dem lokalen Manifest geladen.</p></header><section><h2>Showcase</h2><div class="stage"><div class="stage-toolbar" data-stage-toolbar></div><div class="stage-frame" data-stage-frame></div></div><h3>Geplante Darstellungen</h3><ul data-variants></ul></section><section><h2>Anatomie</h2><ul><li><code>backdrop-or-inert-layer</code></li><li><code>dialog</code></li><li><code>title</code></li><li><code>content</code></li><li><code>actions</code></li><li><code>close-control</code></li></ul></section><section><h2>Best-Practice-Leitplanken</h2><ul><li>Modals sind störend und sollten nur Aufgaben oder Mitteilungen unterbrechen, die diese Unterbrechung rechtfertigen.</li><li>Nur eine aktive modale Ebene sollte Aufmerksamkeit verlangen, außer ein bewusst getesteter verschachtelter Dialogfluss verlangt mehr.</li><li>Fokusbegrenzung, Schließen und Hintergrund-Inertness sind Teil des Verhaltensvertrags, nicht nur Styling.</li></ul><p><a href="./RESEARCH.md">Recherche und Quellen</a></p></section><section><h2>Was musst du entscheiden?</h2><div class="grid"><div class="panel">Inhalt</div><div class="panel">Hierarchie</div><div class="panel">Interaktion</div><div class="panel">Darstellung</div></div></section><section><h2>Review it yourself</h2><ul><li>Initialfokus sinnvoll?</li><li>Tab/Shift+Tab bleiben korrekt?</li><li>Escape/Schließen funktioniert wie dokumentiert?</li><li>Fokus kehrt logisch zurück?</li></ul></section><section><h2>Maschinenlesbar</h2><a href="./examples/variants.json">Beispielvarianten (JSON)</a><p><code>/specs/elements/modal.json</code></p></section></main></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modal – how-to-web</title>
+<meta name="description" content="Ist die Unterbrechung wichtig genug für Modalität? Anschauungsbeispiel und Bauanregung für Modal.">
+<link rel="stylesheet" href="../../../assets/workbench.css"><link rel="stylesheet" href="../../../assets/previews.css">
+<link rel="alternate" type="application/json" href="examples/variants.json" title="Illustrierte und geplante Varianten">
+<script src="../../../assets/previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="shell"><a class="brand" href="../../../">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="../../../#catalog">Bibliothek</a><a href="../../../#previews">Anschauungsbeispiele</a></nav></div></header>
+<main id="main" class="shell">
+<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>Modal</h1><p class="lede">Ist die Unterbrechung wichtig genug für Modalität?</p><p>Diese Seite zeigt eine konkrete Variante und vorhandene Überlegungen. Ein eigener vollständiger Build-DNA-Vertrag ist noch nicht verfügbar.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a></div></section>
+<section class="section" id="example" aria-labelledby="example-title"><h2 id="example-title">So kann es aussehen</h2><p>Ein Beispiel für einen nativen modalen Dialog. Der bereits dokumentierte Dialog-Vertrag bleibt die maßgebliche Referenz.</p><div class="preview-stage" data-illustrative-example><div class="sample-card"><h3>Ungespeicherte Notiz</h3><p>Eine fiktive Änderung könnte verworfen werden. Das Beispiel ändert keine Daten.</p><button type="button" class="button" data-dialog-open hidden>Beispieldialog öffnen</button></div><dialog class="preview-dialog" aria-labelledby="sample-dialog-title"><form method="dialog"><h3 id="sample-dialog-title">Notiz verwerfen?</h3><p>Dies ist nur eine lokale Demonstration. Es werden keine Daten gelöscht.</p><div class="row"><button autofocus value="cancel">Abbrechen</button><button value="confirm">Beispiel bestätigen</button></div></form></dialog><noscript><p>Für die Demonstration des nativen Dialogs ist JavaScript erforderlich.</p></noscript></div><details><summary>Geplante Varianten</summary><ul><li>Critical Interruption – geplant</li><li>Confirmation – hier gezeigt</li><li>Focused Task – geplant</li></ul><a href="examples/variants.json">Varianten als JSON</a></details></section>
+<section class="section" id="details"><h2>Anatomie</h2><ul class="anatomy-list"><li><code>backdrop-or-inert-layer</code></li><li><code>dialog</code></li><li><code>title</code></li><li><code>content</code></li><li><code>actions</code></li><li><code>close-control</code></li></ul><h2>Worauf kommt es an?</h2><ul><li>Modals sind störend und sollten nur Aufgaben oder Mitteilungen unterbrechen, die diese Unterbrechung rechtfertigen.</li><li>Nur eine aktive modale Ebene sollte Aufmerksamkeit verlangen, außer ein bewusst getesteter verschachtelter Dialogfluss verlangt mehr.</li><li>Fokusbegrenzung, Schließen und Hintergrund-Inertness sind Teil des Verhaltensvertrags, nicht nur Styling.</li></ul><p><a href="RESEARCH.md">Vorhandene Recherche und Quellen</a> (in diesem Update nicht erneut extern geprüft).</p></section>
+<section class="section"><h2>Was musst du entscheiden?</h2><div class="cards"><div class="tile"><h3>Inhalt</h3><p>Welche Informationen sind Pflicht, was ist optional?</p></div><div class="tile"><h3>Hierarchie</h3><p>Was soll zuerst verstanden werden?</p></div><div class="tile"><h3>Interaktion</h3><p>Welche Aktionen und Zustände werden tatsächlich gebraucht?</p></div><div class="tile"><h3>Darstellung</h3><p>Welche Variante passt zu Aufgabe und Inhalt?</p></div></div></section>
+<section class="section" id="prompt"><h2>Mit eigener KI weiterbauen</h2><p>Die folgende Anregung enthält die vorhandene Skizze und offene Entscheidungen. Sie ist kein vollständiger, geprüfter Vertrag.</p><div class="surface"><label for="draft-prompt">Bauanregung (vollständig kopierbar)</label><textarea id="draft-prompt" class="output" readonly spellcheck="false"># Modal — Bauanregung (Entwurf)
+
+Nutze die folgende Anschauungsreferenz als Inspiration, nicht als normativen Build-DNA-Vertrag. Ziel: Ist die Unterbrechung wichtig genug für Modalität?
+
+Beispiel: Ein Beispiel für einen nativen modalen Dialog. Der bereits dokumentierte Dialog-Vertrag bleibt die maßgebliche Referenz.
+
+Anatomie aus der vorhandenen Skizze:
+- backdrop-or-inert-layer
+- dialog
+- title
+- content
+- actions
+- close-control
+
+Vorhandene Recherche-Leitplanken (nicht neu verifiziert):
+- Modals sind störend und sollten nur Aufgaben oder Mitteilungen unterbrechen, die diese Unterbrechung rechtfertigen.
+- Nur eine aktive modale Ebene sollte Aufmerksamkeit verlangen, außer ein bewusst getesteter verschachtelter Dialogfluss verlangt mehr.
+- Fokusbegrenzung, Schließen und Hintergrund-Inertness sind Teil des Verhaltensvertrags, nicht nur Styling.
+
+Vor einer produktiven Umsetzung kläre tatsächliche Inhalte, Aktionen, Zustände, Zielgruppe, Stack und projektspezifische Anforderungen. Erfinde keine Preise, Personen, Aussagen, Backend-Garantien oder Accessibility-Nachweise. Beispielinhalte sind fiktiv; übernimm sie nicht als Fakten.
+
+Prüfe die tatsächliche Umsetzung:
+- Initialfokus sinnvoll?
+- Tab/Shift+Tab bleiben korrekt?
+- Escape/Schließen funktioniert wie dokumentiert?
+- Fokus kehrt logisch zurück?
+
+Verwandte vollständige Build-DNA-Verträge, soweit für die Aufgabe relevant:
+- https://blame76.github.io/how-to-web/elements/interactive/dialog/
+
+Quelle: https://blame76.github.io/how-to-web/elements/interactive/modal/
+Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.</textarea><div class="row"><button id="copy-draft" class="primary" type="button" hidden>Bauanregung kopieren</button></div><p class="status" id="copy-status" role="status"></p></div></section>
+<section class="section"><h2>Ergebnis prüfen</h2><ul><li>Initialfokus sinnvoll?</li><li>Tab/Shift+Tab bleiben korrekt?</li><li>Escape/Schließen funktioniert wie dokumentiert?</li><li>Fokus kehrt logisch zurück?</li></ul><p>Automatisierte und manuelle Prüfungen bleiben nötig; das Beispiel ist kein Nachweis einer vollständigen Implementierung.</p></section>
+<section class="section"><h2>Vollständige verwandte Referenzen</h2><ul><li><a href="../../../elements/interactive/dialog/">dialog – Build DNA ansehen</a></li></ul></section>
+</main><footer class="shell footer"><span>how-to-web · MIT</span><a href="../../../#catalog">Zur Bibliothek</a></footer>
+</body></html>

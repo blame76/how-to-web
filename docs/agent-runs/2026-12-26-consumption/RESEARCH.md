@@ -1,0 +1,2 @@
+# Source review
+All 14 existing local RESEARCH.md and variants.json notes were inspected, along with existing index.html/README.md and docs/architecture/TAXONOMY.md, BUILD-DNA.md and WORKBENCH.md. The notes supply anatomy, variants and guidance, not a normative contract. Existing sources are linked as prior research; no new external source verification was performed. Existing Dialog, Carousel and Navbar references are linked for related interactive previews. The 2026-10-16 Copilot baseline identifies the same 14 structure-only showcases and 142 placeholders.

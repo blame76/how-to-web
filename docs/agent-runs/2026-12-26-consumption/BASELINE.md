@@ -1,0 +1,3 @@
+# Baseline
+Date: 2026-12-26. Main: `e1ffefefc3851f934c4a783011ab4957f457e132` (merged #16/#17, 67 tests passed and live smoke checked). Repository tree inspected recursively: 8 canonical Build DNA references, 14 additional structure-only HTML showcase pages with actual anatomy notes, research and 3 planned variants each, 142 .gitkeep placeholders. Open PR #14 has older quality and documentation work; the current main integrated compatible lockfile/test parts in #17. Do not treat other proposed contract changes as approved.
+User requested bringing in prepared material and removing participation from the foreground in favour of consumption. No independent review/benchmark evidence, no automatic merge or deployment.

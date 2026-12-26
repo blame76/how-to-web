@@ -1,0 +1,260 @@
+{
+  "format": "how-to-web-previews",
+  "version": "0.1",
+  "description": "Illustrative examples derived from existing structure-only notes. Not canonical Build DNA. Only the displayed variant is illustrated; other variants are planned.",
+  "entries": [
+    {
+      "id": "alert-banner",
+      "title": "Alert / Banner",
+      "intent": "Show an important notice",
+      "reference": "blocks/alert-banner/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "notice",
+        "alert",
+        "banner",
+        "notification",
+        "hinweis",
+        "meldung"
+      ],
+      "variant": "informational",
+      "related_contracts": []
+    },
+    {
+      "id": "article-teaser",
+      "title": "Article Teaser",
+      "intent": "Preview an article before opening it",
+      "reference": "blocks/article-teaser/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "article",
+        "teaser",
+        "content",
+        "editorial",
+        "artikel",
+        "beitrag",
+        "magazin"
+      ],
+      "variant": "editorial",
+      "related_contracts": []
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "intent": "Group related information into a card",
+      "reference": "blocks/card/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "card",
+        "content",
+        "information",
+        "karte",
+        "informationen"
+      ],
+      "variant": "minimal",
+      "related_contracts": []
+    },
+    {
+      "id": "cta-section",
+      "title": "CTA Section",
+      "intent": "Guide people to one next action",
+      "reference": "blocks/cta-section/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "cta",
+        "call",
+        "to",
+        "action",
+        "action",
+        "start",
+        "aufruf",
+        "handlung"
+      ],
+      "variant": "centered",
+      "related_contracts": []
+    },
+    {
+      "id": "event-card",
+      "title": "Event Card",
+      "intent": "Summarize an event",
+      "reference": "blocks/event-card/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "event",
+        "appointment",
+        "dates",
+        "location",
+        "veranstaltung",
+        "termin"
+      ],
+      "variant": "calendar-led",
+      "related_contracts": []
+    },
+    {
+      "id": "feature-card",
+      "title": "Feature Card",
+      "intent": "Explain one product benefit",
+      "reference": "blocks/feature-card/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "feature",
+        "benefit",
+        "product",
+        "capability",
+        "funktion",
+        "nutzen"
+      ],
+      "variant": "text-only",
+      "related_contracts": []
+    },
+    {
+      "id": "hero",
+      "title": "Hero",
+      "intent": "Introduce a page with one clear message",
+      "reference": "blocks/hero/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "hero",
+        "header",
+        "landing",
+        "intro",
+        "startseite",
+        "einstieg"
+      ],
+      "variant": "statement",
+      "related_contracts": []
+    },
+    {
+      "id": "logo-wall",
+      "title": "Logo Wall",
+      "intent": "Group related brands or partners",
+      "reference": "blocks/logo-wall/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "logo",
+        "brand",
+        "partner",
+        "group",
+        "logos",
+        "marken",
+        "partner"
+      ],
+      "variant": "grid",
+      "related_contracts": []
+    },
+    {
+      "id": "pricing-card",
+      "title": "Pricing Card",
+      "intent": "Show a plan and billing context",
+      "reference": "blocks/pricing-card/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "pricing",
+        "plan",
+        "price",
+        "subscription",
+        "tarife",
+        "preise",
+        "abo"
+      ],
+      "variant": "single-plan",
+      "related_contracts": []
+    },
+    {
+      "id": "profile-card",
+      "title": "Profile Card",
+      "intent": "Introduce a person or role",
+      "reference": "blocks/profile-card/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "profile",
+        "person",
+        "role",
+        "team",
+        "profil",
+        "person",
+        "mitarbeiter"
+      ],
+      "variant": "formal",
+      "related_contracts": []
+    },
+    {
+      "id": "quote-testimonial",
+      "title": "Quote / Testimonial",
+      "intent": "Present a quote with attribution",
+      "reference": "blocks/quote-testimonial/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "quote",
+        "testimonial",
+        "statement",
+        "zitat",
+        "stimmen"
+      ],
+      "variant": "text-only",
+      "related_contracts": []
+    },
+    {
+      "id": "lightbox",
+      "title": "Lightbox",
+      "intent": "Inspect a larger media detail",
+      "reference": "elements/interactive/lightbox/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "lightbox",
+        "image",
+        "gallery",
+        "media",
+        "bild",
+        "galerie",
+        "detail"
+      ],
+      "variant": "single-image",
+      "related_contracts": [
+        "elements/interactive/dialog/",
+        "elements/interactive/carousel/"
+      ]
+    },
+    {
+      "id": "modal",
+      "title": "Modal",
+      "intent": "Interrupt a task with a focused decision",
+      "reference": "elements/interactive/modal/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "modal",
+        "overlay",
+        "dialog",
+        "confirm",
+        "popup",
+        "bestätigung",
+        "fenster"
+      ],
+      "variant": "confirmation",
+      "related_contracts": [
+        "elements/interactive/dialog/"
+      ]
+    },
+    {
+      "id": "drawer-off-canvas",
+      "title": "Drawer / Off-Canvas",
+      "intent": "Reveal navigation in a side panel",
+      "reference": "elements/navigation/drawer-off-canvas/",
+      "status": "illustrative-preview",
+      "keywords": [
+        "drawer",
+        "off",
+        "canvas",
+        "sidebar",
+        "navigation",
+        "menu",
+        "seitenleiste"
+      ],
+      "variant": "navigation-drawer",
+      "related_contracts": [
+        "elements/navigation/navbar/",
+        "elements/interactive/dialog/"
+      ]
+    }
+  ]
+}

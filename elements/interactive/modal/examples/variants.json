@@ -1,7 +1,7 @@
 {
   "id": "modal",
   "kind": "organism",
-  "status": "structure-only",
+  "status": "illustrative-preview",
   "variants": [
     {
       "id": "critical-interruption",
@@ -11,7 +11,7 @@
     {
       "id": "confirmation",
       "label": "Confirmation",
-      "example": null
+      "example": "../index.html#example"
     },
     {
       "id": "focused-task",
@@ -20,7 +20,7 @@
     }
   ],
   "stage": {
-    "manifest": "manifest.json",
-    "autoload": true
-  }
+    "autoload": false
+  },
+  "preview": "../index.html#example"
 }

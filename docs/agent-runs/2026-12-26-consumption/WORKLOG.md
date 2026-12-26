@@ -1,0 +1,5 @@
+# Worklog
+- Checked all branches, open/closed PRs, issue #13 and current Git tree. The 14 structure-only showcases were already in main but excluded from the canonical catalog; manifests had null example paths and unbuilt stage references. No additional finished feature branches were found.
+- Read each prior showcase, variant manifest, README and research notes. Expanded original HTML pages in-place with one labelled illustration, preserved relevant anatomy/research/review text, and added a copyable draft instruction including unknown decisions. Illustrations use local example data, no backend operations. Only the single illustrated variant points to the new page anchor; the other two remain planned. Modal/lightbox illustrate native dialog use; drawer illustrates nonmodal disclosure. Related existing contracts take precedence.
+- Library search now includes both groups without conflating them. Removed contribution CTAs/links from consumer pages; preserved legacy direct open-calls route with noindex and manifest/tools unchanged.
+- Added preview catalog, consistency checks, browser tests and this dated handoff. See VALIDATION.md for actual evidence.

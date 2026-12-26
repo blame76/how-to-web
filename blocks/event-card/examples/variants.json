@@ -1,12 +1,12 @@
 {
   "id": "event-card",
   "kind": "block",
-  "status": "structure-only",
+  "status": "illustrative-preview",
   "variants": [
     {
       "id": "calendar-led",
       "label": "Calendar Led",
-      "example": null
+      "example": "../index.html#example"
     },
     {
       "id": "image-led",
@@ -20,7 +20,7 @@
     }
   ],
   "stage": {
-    "manifest": "manifest.json",
-    "autoload": true
-  }
+    "autoload": false
+  },
+  "preview": "../index.html#example"
 }

@@ -1,0 +1,4 @@
+# Plan
+EXECUTE: Separate the 8 canonical references from 14 draft examples, make all 22 discoverable without JS and searchable with JS, present one useful illustration per prior sketch and a copyable, honest draft instruction. Preserve prior URLs, notes, anatomy and planned variant names. Park open calls from public navigation while retaining the legacy maintainer route and existing packets; mark it noindex. Validate local paths and run the complete browser gate including draft pages.
+BLOCKED: A canonical contract for each draft, additional variant implementations, manual assistive-tech review, independent reconstruction evidence, and unresolved PR #14 semantics. Do not fill the 142 placeholders just to add content.
+OUT OF SCOPE: New framework, third-party services, telemetry, token transfers, changes to canonical Build DNA, deletion of contributor infrastructure.
