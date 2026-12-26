@@ -16,7 +16,7 @@ The project helps humans specify, build and review web functionality with any co
 - Report source commit, actual changes, tests and failures, unresolved decisions and assumptions. Do not merge or publish without human approval.
 
 ## Open calls
-- Pick exactly one packet from open-calls/tasks.json and coordinate to avoid duplicate effort.
+- Pick exactly one packet from open-calls/tasks.json and coordinate to avoid duplicate effort. During the draft pilot, use the PR head branch as a read-only source if the manifest is not on main yet; create your own separate result branch and pin the source commit.
 - Write to the packet's unique contribution directory only unless a maintainer separately authorizes implementation.
 - Independent reconstruction runs must not read the reference HTML/CSS/JS or each other's output. Follow the benchmark methodology.
 - Chat-only assistants may produce a Markdown report instead; request the inputs when inaccessible, never invent them.
