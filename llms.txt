@@ -7,9 +7,16 @@ Use the most specific `llms.txt` available for a component path. Build DNA is th
 ## Public workbench and contributions
 
 - [Public catalog](./index.html): task-oriented entry point.
+- [Catalog JSON](./catalog.json): canonical inventory of documented features and reference locations.
+- [Generic brief](./build/index.html): complete portable build and review instructions, explicit unfilled decisions.
+- [Build DNA shared envelope schema](./schemas/build-dna.schema.json): structural validation only; kind-specific clauses remain authoritative.
+- [Build Brief schema](./schemas/build-brief.schema.json): portable export containing exact canonical contract.
+- [Open Calls schema](./schemas/open-calls.schema.json): machine-readable contribution packets.
 - [Product Card builder](./build/product-card/index.html): export complete canonical DNA plus selected decisions; review checklist.
 - [Open calls](./open-calls/tasks.json): bounded machine-readable work packets. Use only your own authorized allowance. Follow [AGENTS.md](./AGENTS.md) and [CONTRIBUTING.md](./CONTRIBUTING.md).
-- [Reconstruction benchmark](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): pilot method for independent evaluations.
+- [Reconstruction benchmark](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): pilot method and isolated input preparation for Product Card and Form Submission. No independent results yet.
+- [Workbench architecture](./docs/architecture/WORKBENCH.md): relationship between catalog, canonical contracts, exports, checks and contribution packets.
+- [Contribution review guide](./docs/architecture/CONTRIBUTION-REVIEW.md): how to coordinate, review evidence and release.
 
 ## Components
 
@@ -44,4 +51,5 @@ Use the most specific `llms.txt` available for a component path. Build DNA is th
 ## Source
 
 - [GitHub repository](https://github.com/blame76/how-to-web): Source, research and architecture documentation.
+
 
