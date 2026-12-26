@@ -55,16 +55,17 @@ def local(directory, target, label):
 
 
 class CardLinks(HTMLParser):
-    def __init__(self):
+    def __init__(self, data_attr="data-contract-id"):
         super().__init__()
+        self.data_attr = data_attr
         self.cards = {}
         self.current = None
         self.duplicates = []
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
-        if tag == "article" and "data-contract-id" in values:
-            self.current = values["data-contract-id"]
+        if tag == "article" and self.data_attr in values:
+            self.current = values[self.data_attr]
             if self.current in self.cards:
                 self.duplicates.append(self.current)
             self.cards.setdefault(self.current, set())
@@ -157,6 +158,48 @@ for category in ["blocks", "elements", "patterns", "concerns", "layouts", "organ
         discovered.update(p.resolve() for p in directory.rglob("build-dna.json"))
 check(discovered == registered_paths, "catalog missing or extra canonical paths: " + str(sorted(str(p.relative_to(ROOT)) for p in discovered ^ registered_paths)))
 
+# The public collection may include illustrations without a normative contract.
+# Keep them explicitly separate and verify the planned/illustrated variant distinction.
+previews = read(ROOT / "previews.json")
+check(previews.get("format") == "how-to-web-previews" and previews.get("version") == "0.1", "preview catalog identity")
+preview_cards = CardLinks("data-preview-id")
+preview_cards.feed((ROOT / "index.html").read_text(encoding="utf-8"))
+check(not preview_cards.duplicates, "duplicate preview tiles")
+preview_ids, preview_paths = set(), set()
+for entry in previews.get("entries", []):
+    if not check(isinstance(entry, dict), "preview entry object"):
+        continue
+    ident, reference = entry.get("id"), entry.get("reference")
+    if not check(isinstance(ident, str) and SLUG.fullmatch(ident), "invalid preview id"):
+        continue
+    check(ident not in preview_ids and ident not in ids, f"{ident} duplicate or canonical preview id")
+    preview_ids.add(ident)
+    if not check(isinstance(reference, str) and DIRECTORY.fullmatch(reference), f"{ident} preview path"):
+        continue
+    directory = (ROOT / reference).resolve()
+    if not check(directory.is_relative_to(ROOT), f"{ident} preview path escapes"):
+        continue
+    preview_paths.add(directory)
+    check(entry.get("status") == "illustrative-preview", f"{ident} explicit preview status")
+    check(text(entry.get("title")) and text(entry.get("intent")) and text_list(entry.get("keywords")), f"{ident} preview labels")
+    check(not (directory / "build-dna.json").exists(), f"{ident} preview must not shadow a canonical contract")
+    local(ROOT, reference + "index.html", f"{ident} example page")
+    local(directory, "RESEARCH.md", f"{ident} research material")
+    variants = read(directory / "examples/variants.json")
+    check(variants.get("id") == ident and variants.get("status") == "illustrative-preview", f"{ident} variants identity")
+    check(variants.get("preview") == "../index.html#example", f"{ident} preview locator")
+    rows = variants.get("variants", [])
+    shown = [row for row in rows if isinstance(row, dict) and row.get("example") is not None]
+    check(len(shown) == 1 and shown[0].get("id") == entry.get("variant") and shown[0].get("example") == "../index.html#example", f"{ident} exactly one real illustrated variant")
+    check(reference in preview_cards.cards.get(ident, set()), f"{ident} static preview link")
+    for related in entry.get("related_contracts", []):
+        check((ROOT / related / "build-dna.json").resolve() in registered_paths, f"{ident} related canonical target")
+check(set(preview_cards.cards) == preview_ids, "static preview IDs differ from preview manifest")
+check(len(preview_paths) == len(preview_ids), "duplicated preview reference path")
+# Navigation is indexed by intended consumer routes; the old open-calls page remains unlisted.
+for path in ["index.html", "build/index.html", "build/product-card/index.html"]:
+    check("open-calls/" not in (ROOT / path).read_text(encoding="utf-8"), f"{path} publicly advertises archived participation")
+
 manifest = read(ROOT / "open-calls/tasks.json")
 check(manifest.get("format") == "how-to-web-open-calls" and manifest.get("version") == "0.1" and text(manifest.get("instructions")), "open calls identity/version/instructions")
 task_ids = set()
@@ -184,4 +227,4 @@ if errors:
         print("FAIL:", error, file=sys.stderr)
     print(f"{len(errors)} consistency errors.", file=sys.stderr)
     sys.exit(1)
-print(f"PASS: {len(ids)} indexed contracts, {len(task_ids)} isolated open calls; shared envelope, local targets and static catalog consistent.")
+print(f"PASS: {len(ids)} indexed contracts, {len(preview_ids)} illustrated previews, {len(task_ids)} archived open calls; shared envelope, local targets and static catalog consistent.")

@@ -1,12 +1,12 @@
 {
   "id": "card",
   "kind": "block",
-  "status": "structure-only",
+  "status": "illustrative-preview",
   "variants": [
     {
       "id": "minimal",
       "label": "Minimal",
-      "example": null
+      "example": "../index.html#example"
     },
     {
       "id": "media-top",
@@ -20,8 +20,8 @@
     }
   ],
   "stage": {
-    "manifest": "manifest.json",
-    "autoload": true
+    "autoload": false
   },
-  "machine_spec": "/specs/blocks/card.json"
+  "preview": "../index.html#example",
+  "planned_machine_spec": "/specs/blocks/card.json"
 }

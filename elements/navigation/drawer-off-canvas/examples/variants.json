@@ -1,12 +1,12 @@
 {
   "id": "drawer-off-canvas",
   "kind": "organism",
-  "status": "structure-only",
+  "status": "illustrative-preview",
   "variants": [
     {
       "id": "navigation-drawer",
       "label": "Navigation Drawer",
-      "example": null
+      "example": "../index.html#example"
     },
     {
       "id": "filter-drawer",
@@ -20,7 +20,7 @@
     }
   ],
   "stage": {
-    "manifest": "manifest.json",
-    "autoload": true
-  }
+    "autoload": false
+  },
+  "preview": "../index.html#example"
 }

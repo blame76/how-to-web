@@ -1,0 +1,2 @@
+# Handoff
+The consumption-first library exposes eight canonical references and fourteen prior sketches as distinct, searchable groups. Each sketch now includes one illustration, original guidance and a copyable draft prompt; the other planned variants remain explicit. Participation is no longer advertised on consumer routes. The archived Open Calls route retains existing tools and packets. See VALIDATION.md for actual test evidence. No canonical contracts, placeholder trees, or external provider calls were added. Human review and independent benchmarks remain open.

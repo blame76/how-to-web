@@ -1,7 +1,7 @@
 {
   "id": "feature-card",
   "kind": "block",
-  "status": "structure-only",
+  "status": "illustrative-preview",
   "variants": [
     {
       "id": "icon-led",
@@ -16,11 +16,11 @@
     {
       "id": "text-only",
       "label": "Text Only",
-      "example": null
+      "example": "../index.html#example"
     }
   ],
   "stage": {
-    "manifest": "manifest.json",
-    "autoload": true
-  }
+    "autoload": false
+  },
+  "preview": "../index.html#example"
 }

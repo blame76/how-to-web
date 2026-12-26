@@ -1,1 +1,51 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Article Teaser – how-to-web</title><meta name="description" content="Strukturreferenz für Article Teaser."><link rel="stylesheet" href="./styles.css"><script src="./script.js" defer></script></head><body><main><header class="site-intro"><p class="eyebrow">how-to-web · block</p><h1>Article Teaser</h1><p><strong>Warum sollte ich genau diesen Beitrag öffnen?</strong></p><p>Schwarz-Weiß-Gerüst. Die Bühne lädt später eigenständige Beispiele aus <code>examples/</code>.</p></header><section><h2>Showcase</h2><div class="stage" data-stage><div class="stage-toolbar" data-stage-toolbar aria-label="Beispiele wechseln"></div><div class="stage-frame" data-stage-frame></div></div><h3>Geplante Darstellungen</h3><ul data-variants><li>Varianten werden aus JSON geladen.</li></ul></section><section><h2>Anatomie</h2><ul><li><code>headline</code></li><li><code>summary</code></li><li><code>metadata</code></li><li><code>optional-image</code></li><li><code>link</code></li></ul></section><section><h2>Best-Practice-Leitplanken</h2><ul><li>Teasers should expose only the metadata needed to decide whether to open the content.</li><li>Related content should be scannable and each item independently understandable.</li><li>Large collections need search/index behavior rather than endlessly growing teaser groups.</li></ul><p><a href="./RESEARCH.md">Recherche und Quellen</a></p></section><section><h2>Was musst du entscheiden?</h2><div class="grid"><div class="panel"><h3>Inhalt</h3><p>Was ist Pflicht, was optional?</p></div><div class="panel"><h3>Hierarchie</h3><p>Was muss zuerst verstanden werden?</p></div><div class="panel"><h3>Interaktion</h3><p>Welche Aktionen und Zustände braucht es?</p></div><div class="panel"><h3>Darstellung</h3><p>Welche Variante beschreibt die gewünschte Wirkung?</p></div></div></section><section><h2>Review it yourself</h2><ul><li>Zweck und wichtigste Information in wenigen Sekunden verständlich?</li><li>Mit Tastatur und ohne Hover nutzbar?</li><li>Auf schmalen Bildschirmen logisch?</li><li>Aktionen ohne reine Farbcodierung verständlich?</li><li>Robust bei langen Texten und fehlenden optionalen Inhalten?</li></ul></section><section><h2>Maschinenlesbar</h2><ul><li><a href="./examples/variants.json">Beispielvarianten (JSON)</a></li><li><code>/specs/blocks/article-teaser.json</code> – spätere kanonische Spec</li></ul></section></main></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Article Teaser – how-to-web</title>
+<meta name="description" content="Warum sollte ich genau diesen Beitrag öffnen? Anschauungsbeispiel und Bauanregung für Article Teaser.">
+<link rel="stylesheet" href="../../assets/workbench.css"><link rel="stylesheet" href="../../assets/previews.css">
+<link rel="alternate" type="application/json" href="examples/variants.json" title="Illustrierte und geplante Varianten">
+<script src="../../assets/previews.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="shell"><a class="brand" href="../../">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="../../#catalog">Bibliothek</a><a href="../../#previews">Anschauungsbeispiele</a></nav></div></header>
+<main id="main" class="shell">
+<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>Article Teaser</h1><p class="lede">Warum sollte ich genau diesen Beitrag öffnen?</p><p>Diese Seite zeigt eine konkrete Variante und vorhandene Überlegungen. Ein eigener vollständiger Build-DNA-Vertrag ist noch nicht verfügbar.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a></div></section>
+<section class="section" id="example" aria-labelledby="example-title"><h2 id="example-title">So kann es aussehen</h2><p>Überschrift, kurze Zusammenfassung und eine Metadatenzeile geben einen Grund zum Weiterlesen.</p><div class="preview-stage" data-illustrative-example><article class="sample-card"><p class="sample-kicker">Beispielbeitrag · 5 Min. Lesezeit</p><h3>Eine Werkbank für alle</h3><p>Wie eine kleine Sammlung aus Ideen, Prototypen und nachvollziehbaren Entscheidungen entsteht.</p><a href="#details">Aufbau dieses Teasers ansehen</a></article></div><details><summary>Geplante Varianten</summary><ul><li>Editorial – hier gezeigt</li><li>Compact – geplant</li><li>Image Led – geplant</li></ul><a href="examples/variants.json">Varianten als JSON</a></details></section>
+<section class="section" id="details"><h2>Anatomie</h2><ul class="anatomy-list"><li><code>headline</code></li><li><code>summary</code></li><li><code>metadata</code></li><li><code>optional-image</code></li><li><code>link</code></li></ul><h2>Worauf kommt es an?</h2><ul><li>Teasers should expose only the metadata needed to decide whether to open the content.</li><li>Related content should be scannable and each item independently understandable.</li><li>Large collections need search/index behavior rather than endlessly growing teaser groups.</li></ul><p><a href="RESEARCH.md">Vorhandene Recherche und Quellen</a> (in diesem Update nicht erneut extern geprüft).</p></section>
+<section class="section"><h2>Was musst du entscheiden?</h2><div class="cards"><div class="tile"><h3>Inhalt</h3><p>Welche Informationen sind Pflicht, was ist optional?</p></div><div class="tile"><h3>Hierarchie</h3><p>Was soll zuerst verstanden werden?</p></div><div class="tile"><h3>Interaktion</h3><p>Welche Aktionen und Zustände werden tatsächlich gebraucht?</p></div><div class="tile"><h3>Darstellung</h3><p>Welche Variante passt zu Aufgabe und Inhalt?</p></div></div></section>
+<section class="section" id="prompt"><h2>Mit eigener KI weiterbauen</h2><p>Die folgende Anregung enthält die vorhandene Skizze und offene Entscheidungen. Sie ist kein vollständiger, geprüfter Vertrag.</p><div class="surface"><label for="draft-prompt">Bauanregung (vollständig kopierbar)</label><textarea id="draft-prompt" class="output" readonly spellcheck="false"># Article Teaser — Bauanregung (Entwurf)
+
+Nutze die folgende Anschauungsreferenz als Inspiration, nicht als normativen Build-DNA-Vertrag. Ziel: Warum sollte ich genau diesen Beitrag öffnen?
+
+Beispiel: Überschrift, kurze Zusammenfassung und eine Metadatenzeile geben einen Grund zum Weiterlesen.
+
+Anatomie aus der vorhandenen Skizze:
+- headline
+- summary
+- metadata
+- optional-image
+- link
+
+Vorhandene Recherche-Leitplanken (nicht neu verifiziert):
+- Teasers should expose only the metadata needed to decide whether to open the content.
+- Related content should be scannable and each item independently understandable.
+- Large collections need search/index behavior rather than endlessly growing teaser groups.
+
+Vor einer produktiven Umsetzung kläre tatsächliche Inhalte, Aktionen, Zustände, Zielgruppe, Stack und projektspezifische Anforderungen. Erfinde keine Preise, Personen, Aussagen, Backend-Garantien oder Accessibility-Nachweise. Beispielinhalte sind fiktiv; übernimm sie nicht als Fakten.
+
+Prüfe die tatsächliche Umsetzung:
+- Zweck und wichtigste Information in wenigen Sekunden verständlich?
+- Mit Tastatur und ohne Hover nutzbar?
+- Auf schmalen Bildschirmen logisch?
+- Aktionen ohne reine Farbcodierung verständlich?
+- Robust bei langen Texten und fehlenden optionalen Inhalten?
+
+Quelle: https://blame76.github.io/how-to-web/blocks/article-teaser/
+Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.</textarea><div class="row"><button id="copy-draft" class="primary" type="button" hidden>Bauanregung kopieren</button></div><p class="status" id="copy-status" role="status"></p></div></section>
+<section class="section"><h2>Ergebnis prüfen</h2><ul><li>Zweck und wichtigste Information in wenigen Sekunden verständlich?</li><li>Mit Tastatur und ohne Hover nutzbar?</li><li>Auf schmalen Bildschirmen logisch?</li><li>Aktionen ohne reine Farbcodierung verständlich?</li><li>Robust bei langen Texten und fehlenden optionalen Inhalten?</li></ul><p>Automatisierte und manuelle Prüfungen bleiben nötig; das Beispiel ist kein Nachweis einer vollständigen Implementierung.</p></section>
+
+</main><footer class="shell footer"><span>how-to-web · MIT</span><a href="../../#catalog">Zur Bibliothek</a></footer>
+</body></html>
