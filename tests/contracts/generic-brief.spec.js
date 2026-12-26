@@ -108,3 +108,13 @@ test('source pack fails closed on a missing file',async({page})=>{
   await expect(page.locator('#task-status')).toContainText('No partial pack was exported');
   await expect(page.getByRole('button',{name:'Download source pack HTW-003'})).toBeEnabled();
 });
+
+test('source pack rejects rendered HTML for a raw Markdown source',async({page})=>{
+  await page.route('**/docs/architecture/BUILD-DNA.md',route=>route.fulfill({
+    status:200,contentType:'text/html',body:'<!doctype html><title>Rendered document, not raw source</title>'
+  }));
+  await page.goto('/open-calls/');
+  await page.getByRole('button',{name:'Download source pack HTW-003'}).click();
+  await expect(page.locator('#task-status')).toContainText('Expected raw source, received HTML');
+  await expect(page.locator('#task-status')).toContainText('No partial pack was exported');
+});
