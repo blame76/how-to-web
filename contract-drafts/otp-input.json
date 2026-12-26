@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "otp-input",
+  "kind": "element",
+  "title": "Einmalcode-Eingabe",
+  "status": "draft",
+  "purpose": "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Ein Textfeld, Zweckhinweis und Fehlermeldung",
+    "rule": "Ein zusammenhängendes Textfeld erleichtert Einfügen; inputmode und autocomplete sind Hilfen. Demo ist keine Authentifizierung; keine echten Codes eingeben."
+  },
+  "data_contract": {
+    "required_decision": "Wie lange gilt der Code, wie funktionieren Neuanforderung und Fehlerbehandlung?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Ein zusammenhängendes Textfeld erleichtert Einfügen; inputmode und autocomplete sind Hilfen. Demo ist keine Authentifizierung; keine echten Codes eingeben.",
+    "failure_or_boundary": "Codes nicht protokollieren; keine Sicherheitsgarantie durch clientseitige Länge behaupten.",
+    "verification": "Füge einen fiktiven Code mit führender Null ein; falscher Code wird nicht akzeptiert."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Codes nicht protokollieren; keine Sicherheitsgarantie durch clientseitige Länge behaupten.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Ermögliche Eingabe und Einfügen eines einmaligen Codes ohne unnötige Fragmentierung.",
+      "Ein Textfeld, Zweckhinweis und Fehlermeldung",
+      "Ein zusammenhängendes Textfeld erleichtert Einfügen; inputmode und autocomplete sind Hilfen. Demo ist keine Authentifizierung; keine echten Codes eingeben.",
+      "Codes nicht protokollieren; keine Sicherheitsgarantie durch clientseitige Länge behaupten."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Ein fiktiver sechsstelliger Code lässt sich als Ganzes einfügen.",
+    "Füge einen fiktiven Code mit führender Null ein; falscher Code wird nicht akzeptiert.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/forms/otp-input/",
+    "markdown": "../elements/forms/otp-input/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./otp-input.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/forms/otp-input/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/forms.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "form-submission"
+  ]
+}

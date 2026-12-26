@@ -79,9 +79,9 @@ Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.'''
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt</a>
-<header class="top"><div class="shell"><a class="brand" href="{rel}">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="{rel}#catalog">Bibliothek</a><a href="{rel}#topic-{group}">{e(GROUPS[group][1])}</a></nav></div></header>
+<header class="top"><div class="shell"><a class="brand" href="{rel}" aria-label="Zur Hauptseite">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="{rel}#catalog">Bibliothek</a><a href="{rel}#topic-{group}">{e(GROUPS[group][1])}</a><a href="{rel}project/?id={ident}">Projektkonfigurator</a></nav></div></header>
 <main id="main" class="shell" tabindex="-1">
-<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>{e(title)}</h1><p class="lede">{e(purpose)}</p><p>Ein eigener vollständiger Build-DNA-Vertrag ist noch nicht verfügbar.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a></div></section>
+<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>{e(title)}</h1><p class="lede">{e(purpose)}</p><p>Ein Vertragsentwurf ist verfügbar, aber noch nicht fachlich freigegeben.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a><a href="{rel}contract-drafts/{ident}.json">Vertragsentwurf (JSON)</a></div></section>
 <section class="section" id="example" aria-labelledby="example-title"><h2 id="example-title">So kann es aussehen</h2><p><strong>{e(modelabel)}.</strong> {e(modelimits)}</p><div class="preview-stage draft-stage" data-illustrative-example data-example-mode="{mode}"><div class="demo-sample">{markup}</div></div></section>
 <section class="section" id="details"><h2>Worauf kommt es an?</h2><p>{e(guidance)}</p><h2>Was musst du entscheiden?</h2><p>{e(decision)}</p><p><a href="{source_notes}">Recherche-Leitplanken und offene Prüfung</a> (keine individuelle Quellenfreigabe für diesen Entwurf).</p></section>
 <section class="section" id="prompt"><h2>Mit eigener KI weiterbauen</h2><p>Diese Bauanregung ist ein Entwurf, kein geprüfter Rekonstruktionsvertrag.</p><div class="surface"><label for="draft-prompt">Bauanregung (vollständig kopierbar)</label><textarea id="draft-prompt" class="output" readonly spellcheck="false">{e(prompt)}</textarea><div class="row"><button id="copy-draft" class="primary" type="button" hidden>Bauanregung kopieren</button><a href="index.md">Markdown</a></div><p class="status" id="copy-status" role="status"></p></div></section>
@@ -93,7 +93,7 @@ Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.'''
 </body></html>'''
     write(ref+'index.html',body)
     write(ref+'index.md',prompt)
-    write(ref+'llms.txt',f'# {title}\n\n> Anschauungsentwurf, kein verbindlicher Build-DNA-Vertrag.\n\n- [Bauanregung](index.md)\n- [Anschauungsbeispiel](index.html#example)\n- [Beispielmanifest](examples/variants.json)\n- [Recherche-Leitplanken]({source_notes})\n')
+    write(ref+'llms.txt',f'# {title}\n\n> Anschauungsentwurf, kein verbindlicher Build-DNA-Vertrag.\n\n- [Vertragsentwurf (ungeprüft)]({rel}contract-drafts/{ident}.json)\n- [Bauanregung](index.md)\n- [Anschauungsbeispiel](index.html#example)\n- [Beispielmanifest](examples/variants.json)\n- [Recherche-Leitplanken]({source_notes})\n')
     write(ref+'examples/variants.json',dumps({
       'id':ident,'status':'illustrative-preview','preview':'../index.html#example',
       'variants':[{'id':modeid,'title':modelabel,'example':'../index.html#example','mode':mode}],

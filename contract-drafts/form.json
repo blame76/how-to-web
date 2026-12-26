@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "form",
+  "kind": "pattern",
+  "title": "Formular",
+  "status": "draft",
+  "purpose": "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Felder, Gruppen, Beschriftungen, Submit und Fehlerpfad",
+    "rule": "Beschrifte alle Felder, nutze native Validierung wo passend und prüfe auf dem Server. Das Submission-Pattern ergänzt den Ablauf."
+  },
+  "data_contract": {
+    "required_decision": "Welche Daten braucht der Empfänger wirklich und was passiert bei Fehlern?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Beschrifte alle Felder, nutze native Validierung wo passend und prüfe auf dem Server. Das Submission-Pattern ergänzt den Ablauf.",
+    "failure_or_boundary": "Keine Daten an nicht bestätigte Empfänger senden; serverseitig prüfen.",
+    "verification": "Sende ungültige Daten direkt an den Testdienst; dieser lehnt sie unabhängig vom Browser ab."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Daten an nicht bestätigte Empfänger senden; serverseitig prüfen.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Fasse fachlich notwendige Felder zu einer Aufgabe zusammen.",
+      "Felder, Gruppen, Beschriftungen, Submit und Fehlerpfad",
+      "Beschrifte alle Felder, nutze native Validierung wo passend und prüfe auf dem Server. Das Submission-Pattern ergänzt den Ablauf.",
+      "Keine Daten an nicht bestätigte Empfänger senden; serverseitig prüfen."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Pflichtfeld fehlt: Browser verhindert lokale Bestätigung.",
+    "Sende ungültige Daten direkt an den Testdienst; dieser lehnt sie unabhängig vom Browser ab.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/forms/form/",
+    "markdown": "../elements/forms/form/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./form.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/forms/form/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/forms.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "form-submission"
+  ]
+}

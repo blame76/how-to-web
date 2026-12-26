@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "aspect-ratio-box",
+  "kind": "layout",
+  "title": "Fläche mit festem Seitenverhältnis",
+  "status": "draft",
+  "purpose": "Reserviere Platz für ein Medium, bevor es geladen ist.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Mediencontainer und intrinsische oder vereinbarte Proportion",
+    "rule": "Das Seitenverhältnis folgt dem Inhalt; Abschneiden oder Einpassen bewusst wählen."
+  },
+  "data_contract": {
+    "required_decision": "Welches Verhältnis und welche Fit-Regel sind erforderlich?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Das Seitenverhältnis folgt dem Inhalt; Abschneiden oder Einpassen bewusst wählen.",
+    "failure_or_boundary": "Kein Abschneiden bedeutender Details ohne Entscheidung.",
+    "verification": "Prüfe Hoch- und Querformat mit langen Ersatztexten; kein Seitenüberlauf."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Kein Abschneiden bedeutender Details ohne Entscheidung.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Reserviere Platz für ein Medium, bevor es geladen ist.",
+      "Mediencontainer und intrinsische oder vereinbarte Proportion",
+      "Das Seitenverhältnis folgt dem Inhalt; Abschneiden oder Einpassen bewusst wählen.",
+      "Kein Abschneiden bedeutender Details ohne Entscheidung."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Breite ändert sich, Proportion bleibt stabil.",
+    "Prüfe Hoch- und Querformat mit langen Ersatztexten; kein Seitenüberlauf.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/layout/aspect-ratio-box/",
+    "markdown": "../elements/layout/aspect-ratio-box/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./aspect-ratio-box.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/layout/aspect-ratio-box/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/layout.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

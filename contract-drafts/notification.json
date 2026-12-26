@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "notification",
+  "kind": "element",
+  "title": "Benachrichtigung",
+  "status": "draft",
+  "purpose": "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Nachricht, Priorität, Zeit, optionaler Status gelesen",
+    "rule": "Priorität und Lebensdauer sind fachliche Entscheidungen; nicht jede neue Nachricht muss den Fokus verschieben."
+  },
+  "data_contract": {
+    "required_decision": "Welche Meldungen bleiben erhalten und welche dürfen verschwinden?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Priorität und Lebensdauer sind fachliche Entscheidungen; nicht jede neue Nachricht muss den Fokus verschieben.",
+    "failure_or_boundary": "Lesen nicht mit Löschen oder fachlicher Bestätigung gleichsetzen.",
+    "verification": "Markiere eine Nachricht als gelesen; andere Nachrichten bleiben unverändert."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Lesen nicht mit Löschen oder fachlicher Bestätigung gleichsetzen.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Übermittle eine relevante Meldung, die später wieder auffindbar sein kann.",
+      "Nachricht, Priorität, Zeit, optionaler Status gelesen",
+      "Priorität und Lebensdauer sind fachliche Entscheidungen; nicht jede neue Nachricht muss den Fokus verschieben.",
+      "Lesen nicht mit Löschen oder fachlicher Bestätigung gleichsetzen."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Betreff, Zeit und Bedeutung sind ohne Farbe erkennbar.",
+    "Markiere eine Nachricht als gelesen; andere Nachrichten bleiben unverändert.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/feedback-states/notification/",
+    "markdown": "../elements/feedback-states/notification/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./notification.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/feedback-states/notification/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/feedback-states.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "form-submission"
+  ]
+}

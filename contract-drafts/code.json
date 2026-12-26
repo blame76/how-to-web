@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "code",
+  "kind": "element",
+  "title": "Quellcode",
+  "status": "draft",
+  "purpose": "Stelle Code als Code dar, ohne ihn auszuführen.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Code oder vorformatierter Block mit kopierbarem Originaltext",
+    "rule": "Kurze Fragmente in code, Blöcke in pre; HTML-Zeichen korrekt escapen, lange Zeilen in einem beschrifteten, tastaturfokussierbaren Bereich lokal scrollen lassen."
+  },
+  "data_contract": {
+    "required_decision": "Ist Code zum Lesen, Kopieren oder Ausführen gedacht?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Kurze Fragmente in code, Blöcke in pre; HTML-Zeichen korrekt escapen, lange Zeilen in einem beschrifteten, tastaturfokussierbaren Bereich lokal scrollen lassen.",
+    "failure_or_boundary": "Keine relevanten Zeichen durch typografische Ersetzung ändern.",
+    "verification": "Kopiere mehrzeiligen Code und vergleiche Zeichen und Zeilenumbrüche."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine relevanten Zeichen durch typografische Ersetzung ändern.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Stelle Code als Code dar, ohne ihn auszuführen.",
+      "Code oder vorformatierter Block mit kopierbarem Originaltext",
+      "Kurze Fragmente in code, Blöcke in pre; HTML-Zeichen korrekt escapen, lange Zeilen in einem beschrifteten, tastaturfokussierbaren Bereich lokal scrollen lassen.",
+      "Keine relevanten Zeichen durch typografische Ersetzung ändern."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Beispiel-HTML wird als Text und nicht als Schaltfläche dargestellt. Ein horizontal scrollbarer Bereich ist per Tastatur erreichbar.",
+    "Kopiere mehrzeiligen Code und vergleiche Zeichen und Zeilenumbrüche.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/text/code/",
+    "markdown": "../elements/text/code/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./code.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/text/code/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/text.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

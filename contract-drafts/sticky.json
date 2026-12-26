@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "sticky",
+  "kind": "layout",
+  "title": "Haftende Position",
+  "status": "draft",
+  "purpose": "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Haftender Bereich innerhalb eines Scrollkontexts",
+    "rule": "Sticky braucht Platz und passende Scrollgrenzen; überdeckte Ziele und Fokus bei Zoom vermeiden."
+  },
+  "data_contract": {
+    "required_decision": "In welchem Container gilt das Haften und wann endet es?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Sticky braucht Platz und passende Scrollgrenzen; überdeckte Ziele und Fokus bei Zoom vermeiden.",
+    "failure_or_boundary": "Sticky deaktivieren oder anpassen, wenn Fokus oder Inhalt verdeckt wird.",
+    "verification": "Springe zu Fragmenten und fokussiere Links unter dem Bereich; Ziele bleiben sichtbar."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Sticky deaktivieren oder anpassen, wenn Fokus oder Inhalt verdeckt wird.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.",
+      "Haftender Bereich innerhalb eines Scrollkontexts",
+      "Sticky braucht Platz und passende Scrollgrenzen; überdeckte Ziele und Fokus bei Zoom vermeiden.",
+      "Sticky deaktivieren oder anpassen, wenn Fokus oder Inhalt verdeckt wird."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Beim Scrollen bleibt die Überschrift lesbar, andere Inhalte bleiben erreichbar.",
+    "Springe zu Fragmenten und fokussiere Links unter dem Bereich; Ziele bleiben sichtbar.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/layout/sticky/",
+    "markdown": "../elements/layout/sticky/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./sticky.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/layout/sticky/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/layout.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

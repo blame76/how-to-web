@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "anchor-navigation",
+  "kind": "element",
+  "title": "Sprungnavigation",
+  "status": "draft",
+  "purpose": "Führe gezielt zu Abschnitten derselben Seite.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Fragmentlinks und eindeutige Abschnitts-IDs",
+    "rule": "Echte Fragmentlinks verwenden, Überschriften verständlich benennen und verdeckte Ziele vermeiden."
+  },
+  "data_contract": {
+    "required_decision": "Welche Abschnitte brauchen direkten Zugriff?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Echte Fragmentlinks verwenden, Überschriften verständlich benennen und verdeckte Ziele vermeiden.",
+    "failure_or_boundary": "Keine Ziele hinter fixierter Kopfzeile verschwinden lassen.",
+    "verification": "Aktiviere jeden Link; URL-Fragment und sichtbarer Abschnitt stimmen."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Ziele hinter fixierter Kopfzeile verschwinden lassen.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Führe gezielt zu Abschnitten derselben Seite.",
+      "Fragmentlinks und eindeutige Abschnitts-IDs",
+      "Echte Fragmentlinks verwenden, Überschriften verständlich benennen und verdeckte Ziele vermeiden.",
+      "Keine Ziele hinter fixierter Kopfzeile verschwinden lassen."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Links springen zum tatsächlichen Abschnitt.",
+    "Aktiviere jeden Link; URL-Fragment und sichtbarer Abschnitt stimmen.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/navigation/anchor-navigation/",
+    "markdown": "../elements/navigation/anchor-navigation/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./anchor-navigation.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/navigation/anchor-navigation/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/navigation.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "navbar"
+  ]
+}

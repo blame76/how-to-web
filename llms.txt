@@ -6,6 +6,10 @@ Nutze die spezifischste verfügbare `llms.txt` eines Bausteins. Build DNA ist de
 
 ## Öffentliche Bibliothek und Werkbank
 
+- [Agentenindex](./agents/index.json): 8 verbindliche Verträge und 134 ungeprüfte Vertragsentwürfe; Pfade relativ zur Bibliothekswurzel, Status und SHA-256 pro Datei. Nutze standardmäßig nur maturity=canonical.
+- [Projektkonfigurator](./project/): mehrere Verträge in einer vollständigen Bau- oder Prüfanleitung zusammenfassen.
+- [Agenten-Abruf](./agents/): Anleitung zur selbstständigen Auswahl und zum Abruf.
+
 - [Bibliothek](./index.html): Einstieg nach Nutzeraufgaben.
 - [Vertragskatalog (JSON)](./catalog.json): Verzeichnis der dokumentierten Bausteine und Referenzpfade.
 - [Allgemeine Bau- und Prüfanleitung](./build/index.html): vollständige übertragbare Anweisungen und ausdrücklich offene Entscheidungen.

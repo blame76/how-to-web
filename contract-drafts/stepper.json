@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "stepper",
+  "kind": "element",
+  "title": "Schrittanzeige",
+  "status": "draft",
+  "purpose": "Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Schrittliste, aktueller Schritt und erlaubte Navigation",
+    "rule": "Nicht jedes Schrittlabel ist ein Link; Zurücknavigation, Fehler und Datenerhalt fachlich klären."
+  },
+  "data_contract": {
+    "required_decision": "Sind Schritte frei wählbar oder folgen sie einer Reihenfolge?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Nicht jedes Schrittlabel ist ein Link; Zurücknavigation, Fehler und Datenerhalt fachlich klären.",
+    "failure_or_boundary": "Keine abgeschlossenen Schritte erfinden; Rückkehr erhält Eingaben nach vereinbarter Regel.",
+    "verification": "Gehe vor und zurück; bei Fehler bleibt aktueller Schritt korrekt."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine abgeschlossenen Schritte erfinden; Rückkehr erhält Eingaben nach vereinbarter Regel.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Zeige aktuellen Schritt und Gesamtumfang eines Vorgangs.",
+      "Schrittliste, aktueller Schritt und erlaubte Navigation",
+      "Nicht jedes Schrittlabel ist ein Link; Zurücknavigation, Fehler und Datenerhalt fachlich klären.",
+      "Keine abgeschlossenen Schritte erfinden; Rückkehr erhält Eingaben nach vereinbarter Regel."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Aktueller Schritt ist ohne Farbe verständlich.",
+    "Gehe vor und zurück; bei Fehler bleibt aktueller Schritt korrekt.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/interactive/stepper/",
+    "markdown": "../elements/interactive/stepper/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./stepper.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/interactive/stepper/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/interactive.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "dialog"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "radio",
+  "kind": "element",
+  "title": "Einzelauswahl (Radiobutton)",
+  "status": "draft",
+  "purpose": "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Fieldset, Legende, gleichnamige Radiobuttons mit Werten",
+    "rule": "Native Radios mit gleichem Namen und einer Gruppenbeschriftung verwenden."
+  },
+  "data_contract": {
+    "required_decision": "Ist eine Vorauswahl sinnvoll oder muss ausdrücklich gewählt werden?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Native Radios mit gleichem Namen und einer Gruppenbeschriftung verwenden.",
+    "failure_or_boundary": "Keine Option auswählen, wenn eine bewusste Entscheidung gefordert ist.",
+    "verification": "Wechsle per Pfeil und prüfe, dass genau ein tatsächlicher Wert übermittelt wird."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Option auswählen, wenn eine bewusste Entscheidung gefordert ist.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.",
+      "Fieldset, Legende, gleichnamige Radiobuttons mit Werten",
+      "Native Radios mit gleichem Namen und einer Gruppenbeschriftung verwenden.",
+      "Keine Option auswählen, wenn eine bewusste Entscheidung gefordert ist."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Pfeiltasten wechseln innerhalb der Gruppe, nie sind zwei Optionen aktiv.",
+    "Wechsle per Pfeil und prüfe, dass genau ein tatsächlicher Wert übermittelt wird.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/forms/radio/",
+    "markdown": "../elements/forms/radio/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./radio.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/forms/radio/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/forms.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "form-submission"
+  ]
+}

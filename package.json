@@ -10,7 +10,7 @@
     "test:a11y": "playwright test tests/accessibility.spec.js",
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
-    "gate": "python3 bin/sync-build-dna --check-all && python3 bin/check-workbench && python3 bin/render-library-drafts --check && playwright test",
+    "gate": "python3 bin/sync-build-dna --check-all && python3 bin/check-workbench && python3 bin/render-library-drafts --check && python3 bin/render-contract-library --check && python3 bin/check-contract-library && playwright test",
     "test:consistency": "playwright test tests/reference-consistency.spec.js tests/contracts/generic-brief.spec.js"
   },
   "devDependencies": {

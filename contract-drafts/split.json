@@ -1,0 +1,90 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "split",
+  "kind": "layout",
+  "title": "Geteiltes Layout",
+  "status": "draft",
+  "purpose": "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Zwei Bereiche mit flexiblen Größen und Stapelungsregel",
+    "rule": "Unterschiedliche Inhaltsmengen und schmale Viewports berücksichtigen."
+  },
+  "data_contract": {
+    "required_decision": "Sind Bereiche gleichrangig oder führt einer den Leser?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Unterschiedliche Inhaltsmengen und schmale Viewports berücksichtigen.",
+    "failure_or_boundary": "Keine Gleichhöhe erzwingen, wenn Inhalt dadurch abgeschnitten wird.",
+    "verification": "Verlängere einen Bereich; bei schmaler Breite kein abgeschnittener Text."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Gleichhöhe erzwingen, wenn Inhalt dadurch abgeschnitten wird.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Stelle zwei inhaltlich verbundene Bereiche gegenüber.",
+      "Zwei Bereiche mit flexiblen Größen und Stapelungsregel",
+      "Unterschiedliche Inhaltsmengen und schmale Viewports berücksichtigen.",
+      "Keine Gleichhöhe erzwingen, wenn Inhalt dadurch abgeschnitten wird."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Bei Umbruch bleibt die Reihenfolge erklärbar.",
+    "Verlängere einen Bereich; bei schmaler Breite kein abgeschnittener Text.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/layout/split/",
+    "markdown": "../elements/layout/split/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./split.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/layout/split/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/layout.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}

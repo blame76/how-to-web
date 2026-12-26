@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "rating",
+  "kind": "element",
+  "title": "Bewertung",
+  "status": "draft",
+  "purpose": "Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Wert mit Skala und Anzahl soweit vorhanden oder beschriftete Eingabe",
+    "rule": "Eine Sterneanzeige ist keine Eingabe; keine erfundenen Bewertungsdaten. Für die Erfassung sind eindeutige Zahlen und Labels nötig."
+  },
+  "data_contract": {
+    "required_decision": "Geht es um eigene Eingabe oder veröffentlichte Bewertungen?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Eine Sterneanzeige ist keine Eingabe; keine erfundenen Bewertungsdaten. Für die Erfassung sind eindeutige Zahlen und Labels nötig.",
+    "failure_or_boundary": "Keine Bewertungen erfinden; null Bewertungen nicht als null Sterne missdeuten.",
+    "verification": "Entferne Bewertungsdaten; es erscheint kein erfundener Durchschnitt."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Bewertungen erfinden; null Bewertungen nicht als null Sterne missdeuten.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Zeige eine Bewertung oder erfrage eine klar beschriftete Einschätzung.",
+      "Wert mit Skala und Anzahl soweit vorhanden oder beschriftete Eingabe",
+      "Eine Sterneanzeige ist keine Eingabe; keine erfundenen Bewertungsdaten. Für die Erfassung sind eindeutige Zahlen und Labels nötig.",
+      "Keine Bewertungen erfinden; null Bewertungen nicht als null Sterne missdeuten."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Wert und Skala können ohne Sterne verstanden werden.",
+    "Entferne Bewertungsdaten; es erscheint kein erfundener Durchschnitt.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/interactive/rating/",
+    "markdown": "../elements/interactive/rating/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./rating.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/interactive/rating/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/interactive.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "dialog"
+  ]
+}

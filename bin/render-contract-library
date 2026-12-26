@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Generate candidate contracts and a single discovery index; never promote drafts."""
+import hashlib
+import html
+import json
+from pathlib import Path
+import re
+import sys
+ROOT=Path(__file__).resolve().parents[1]
+CHECK='--check' in sys.argv
+changes=[]
+def load(p): return json.loads((ROOT/p).read_text(encoding='utf-8'))
+def write(p,obj):
+    data=json.dumps(obj,ensure_ascii=False,indent=2)+'\n'
+    path=ROOT/p
+    if not path.exists() or path.read_text(encoding='utf-8')!=data:
+        changes.append(str(p))
+        if not CHECK:
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_text(data,encoding='utf-8')
+def digest(p): return hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
+catalog=load('catalog.json')['entries']; previews=load('previews.json')['entries']
+details={}
+for line in (ROOT/'docs/contracts/details.tsv').read_text(encoding='utf-8').splitlines():
+    ident,composition,guard,test=line.split('\t')
+    assert ident not in details
+    details[ident]=(composition,guard,test)
+assert set(details)=={e['id'] for e in previews}
+sources={}
+for f in (ROOT/'docs/library-drafts').glob('*.json'):
+    for row in json.loads(f.read_text(encoding='utf-8')): sources[row['id']]=row
+index=[]
+for entry in catalog:
+    path=entry['reference']+'build-dna.json'
+    dna=load(path)
+    index.append(dict(id=entry['id'],title=entry['title'],intent=entry['intent'],keywords=entry['keywords'],kind=dna['kind'],maturity='canonical',status=dna['status'],reference=entry['reference'],contract=path,sha256=digest(path),related=[]))
+for entry in previews:
+    ident=entry['id']; ref=entry['reference']; group=entry.get('draft_source','interactive' if ref.startswith('elements/') else 'blocks')
+    composition,guard,test=details[ident]
+    if ident in sources:
+        row=sources[ident]
+        purpose,guidance,decision,check=(row[k] for k in ('purpose','guidance','decision','check'))
+        source='docs/library-drafts/'+group+'.json'
+    else:
+        source=ref+'index.html'
+        markup=(ROOT/source).read_text(encoding='utf-8')
+        prompt=html.unescape(re.search(r'<textarea[^>]+id="draft-prompt"[^>]*>(.*?)</textarea>',markup,re.S).group(1))
+        purpose=entry['intent']
+        decision=re.search(r'Ziel: (.+)',prompt).group(1)
+        guidance=re.search(r'Vorhandene Recherche-Leitplanken \(nicht neu verifiziert\):\s*(.*?)\n\n',prompt,re.S).group(1).replace('\n- ',' ').lstrip('- ')
+        check=test
+    kind='layout' if group=='layout' else 'block' if group=='blocks' else 'element'
+    if ident in {'form','infinite-scroll','drag-drop-upload'}: kind='pattern'
+    if ident in {'gallery','command-palette','tabs','sortable-table','drawer-off-canvas','multi-select','sidebar-navigation','primary-navigation'}: kind='organism'
+    path=f'contract-drafts/{ident}.json'
+    related=[c['id'] for c in catalog if c['reference'] in entry.get('related_contracts',[])]
+    dna={
+      'format':'how-to-web-build-dna','version':'0.1','id':ident,'kind':kind,'title':entry['title'],'status':'draft',
+      'purpose':purpose, 'reconstruction_priority':['purpose','constraints','behavior','composition','responsive','accessibility','visual'],
+      'composition':{'structure':composition,'rule':guidance},
+      'data_contract':{'required_decision':decision,'rule':'Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln.'},
+      'behavior':{'rule':guidance,'failure_or_boundary':guard,'verification':test},
+      'layout':{'rule':'Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen.'},
+      'responsive':{'minimum_test_viewport_css_px':320,'zoom_test_percent':200,'rule':'Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten.'},
+      'accessibility':{'rule':'Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion.'},
+      'constraints':[guard,'Keine fiktiven Beispielwerte als echte Daten verwenden.'],
+      'adaptation_contract':{'must_preserve':[purpose,composition,guidance,guard],'may_change':['Zieltechnik','Gestaltung','Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit']},
+      'agent_contract':{'instruction':'Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.', 'output_expectation':'Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium.'},
+      'acceptance':list(dict.fromkeys([check,test,'Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.','Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren.'])),
+      'public':{'human_page':'../'+ref,'markdown':'../'+ref+('index.md' if ident in sources else 'index.html#prompt'),'llms':'../llms.txt','build_dna':'./'+ident+'.json'},
+      'examples':[{'id':'illustration','human':'../'+ref+'index.html#example','note':'Nur Anschauung; kein Freigabenachweis.'}],
+      'review':{'status':'pending','source':source,'additional_requirements':'docs/contracts/details.tsv','evidence':[],'note':'Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus.'},
+      'related_contracts':related
+    }
+    write(path,dna)
+    # Derive digest from exact bytes even in check-only mode.
+    sha=hashlib.sha256((json.dumps(dna,ensure_ascii=False,indent=2)+'\n').encode()).hexdigest()
+    index.append(dict(id=ident,title=entry['title'],intent=entry['intent'],keywords=entry['keywords'],kind=kind,maturity='draft',status='draft',reference=ref,contract=path,sha256=sha,related=related))
+write('agents/index.json',{'format':'how-to-web-agent-index','version':'0.1','base':'../','description':'Verträge und ungeprüfte Vertragsentwürfe; Pfade relativ zur Wurzel der Bibliothek. Entwürfe sind keine freigegebenen Verträge.','entries':index})
+actual={p.stem for p in (ROOT/'contract-drafts').glob('*.json')}
+if actual-set(details):
+    print('Unexpected drafts:',actual-set(details)); sys.exit(1)
+if CHECK and changes:
+    print('Contract library drift:', changes); sys.exit(1)
+print(f'PASS: {len(catalog)} canonical, {len(previews)} contract candidates, {len(changes)} generated changes')

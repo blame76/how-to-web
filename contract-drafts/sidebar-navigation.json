@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "sidebar-navigation",
+  "kind": "organism",
+  "title": "Seitennavigation in der Seitenleiste",
+  "status": "draft",
+  "purpose": "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Geordnete oder ungeordnete Linkliste mit Kontext und Mobilzugang",
+    "rule": "Linkliste statt unnötigem Tree-Widget; auf Mobilgeräten zugänglichen alternativen Zugang bieten."
+  },
+  "data_contract": {
+    "required_decision": "Wie tief ist die Hierarchie und welche Gruppen bleiben offen?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Linkliste statt unnötigem Tree-Widget; auf Mobilgeräten zugänglichen alternativen Zugang bieten.",
+    "failure_or_boundary": "Keine Pflichtziele in eingeklappter unerreichbarer Region belassen.",
+    "verification": "Prüfe schmale Ansicht ohne Maus; jedes Ziel ist erreichbar."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine Pflichtziele in eingeklappter unerreichbarer Region belassen.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Ordne mehrere verwandte Ziele in einer Seitenleiste an.",
+      "Geordnete oder ungeordnete Linkliste mit Kontext und Mobilzugang",
+      "Linkliste statt unnötigem Tree-Widget; auf Mobilgeräten zugänglichen alternativen Zugang bieten.",
+      "Keine Pflichtziele in eingeklappter unerreichbarer Region belassen."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Alle Ziele bleiben im schmalen Layout erreichbar.",
+    "Prüfe schmale Ansicht ohne Maus; jedes Ziel ist erreichbar.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/navigation/sidebar-navigation/",
+    "markdown": "../elements/navigation/sidebar-navigation/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./sidebar-navigation.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/navigation/sidebar-navigation/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/navigation.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "navbar"
+  ]
+}

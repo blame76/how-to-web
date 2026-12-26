@@ -1,0 +1,92 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "back-to-top",
+  "kind": "element",
+  "title": "Zurück nach oben",
+  "status": "draft",
+  "purpose": "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Link zum benannten oberen Ziel",
+    "rule": "Ein Fragmentlink braucht keine JavaScript-Animation; bei kurzen Seiten ist er oft überflüssig."
+  },
+  "data_contract": {
+    "required_decision": "Wo ist Anfang und ist der zusätzliche Link sinnvoll?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Ein Fragmentlink braucht keine JavaScript-Animation; bei kurzen Seiten ist er oft überflüssig.",
+    "failure_or_boundary": "Kein erzwungener Bewegungseffekt; echte Ziel-ID.",
+    "verification": "Aktiviere ohne JS; Ziel ist sichtbar und Tastaturnavigation sinnvoll."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Kein erzwungener Bewegungseffekt; echte Ziel-ID.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Ermögliche auf langen Seiten Rückkehr zum Anfang.",
+      "Link zum benannten oberen Ziel",
+      "Ein Fragmentlink braucht keine JavaScript-Animation; bei kurzen Seiten ist er oft überflüssig.",
+      "Kein erzwungener Bewegungseffekt; echte Ziel-ID."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Link führt zurück zum Hauptinhalt.",
+    "Aktiviere ohne JS; Ziel ist sichtbar und Tastaturnavigation sinnvoll.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../elements/navigation/back-to-top/",
+    "markdown": "../elements/navigation/back-to-top/index.md",
+    "llms": "../llms.txt",
+    "build_dna": "./back-to-top.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../elements/navigation/back-to-top/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "docs/library-drafts/navigation.json",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": [
+    "navbar"
+  ]
+}

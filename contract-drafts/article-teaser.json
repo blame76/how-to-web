@@ -1,0 +1,89 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "article-teaser",
+  "kind": "block",
+  "title": "Artikelvorschau",
+  "status": "draft",
+  "purpose": "Einen Artikel vor dem Öffnen vorstellen",
+  "reconstruction_priority": [
+    "purpose",
+    "constraints",
+    "behavior",
+    "composition",
+    "responsive",
+    "accessibility",
+    "visual"
+  ],
+  "composition": {
+    "structure": "Titel, Kurztext, echte Metadaten und Detailziel",
+    "rule": "Artikelvorschauen sollen nur Metadaten zeigen, die für die Entscheidung zum Öffnen benötigt werden. Verwandte Inhalte sollen gut erfassbar sein und jeder Eintrag für sich verständlich bleiben. Große Sammlungen benötigen Suche oder Inhaltsverzeichnis statt endlos wachsender Vorschaugruppen."
+  },
+  "data_contract": {
+    "required_decision": "Warum sollte ich genau diesen Beitrag öffnen?",
+    "rule": "Fachliche Werte, Ziele und Zustände nur aus bestätigten Projektdaten übernehmen; fehlende Werte ausdrücklich behandeln."
+  },
+  "behavior": {
+    "rule": "Artikelvorschauen sollen nur Metadaten zeigen, die für die Entscheidung zum Öffnen benötigt werden. Verwandte Inhalte sollen gut erfassbar sein und jeder Eintrag für sich verständlich bleiben. Große Sammlungen benötigen Suche oder Inhaltsverzeichnis statt endlos wachsender Vorschaugruppen.",
+    "failure_or_boundary": "Keine nicht belegte Zuschreibung oder irreführenden Auszug.",
+    "verification": "Entferne Bild und Metadaten; Titel und Link identifizieren Beitrag."
+  },
+  "layout": {
+    "rule": "Inhaltsreihenfolge und nutzbare Breite bewahren; lange und fehlende Inhalte prüfen."
+  },
+  "responsive": {
+    "minimum_test_viewport_css_px": 320,
+    "zoom_test_percent": 200,
+    "rule": "Keine unbeabsichtigte horizontale Seitenüberbreite; gegebenenfalls fachlich notwendige lokale Scrollbereiche erreichbar halten."
+  },
+  "accessibility": {
+    "rule": "Native Semantik bevorzugen. Alle vorhandenen Aktionen per Tastatur, sichtbarer Fokus, verständliche Namen und Zustände; bei reinem Inhalt keine künstliche Interaktion."
+  },
+  "constraints": [
+    "Keine nicht belegte Zuschreibung oder irreführenden Auszug.",
+    "Keine fiktiven Beispielwerte als echte Daten verwenden."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Einen Artikel vor dem Öffnen vorstellen",
+      "Titel, Kurztext, echte Metadaten und Detailziel",
+      "Artikelvorschauen sollen nur Metadaten zeigen, die für die Entscheidung zum Öffnen benötigt werden. Verwandte Inhalte sollen gut erfassbar sein und jeder Eintrag für sich verständlich bleiben. Große Sammlungen benötigen Suche oder Inhaltsverzeichnis statt endlos wachsender Vorschaugruppen.",
+      "Keine nicht belegte Zuschreibung oder irreführenden Auszug."
+    ],
+    "may_change": [
+      "Zieltechnik",
+      "Gestaltung",
+      "Abstände und visuelle Ausprägung ohne Verlust der Nutzbarkeit"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Ungeprüften Vertragsentwurf als Arbeitsgrundlage nutzen, nicht als freigegebenen Vertrag. Offene Entscheidungen vor betroffener Implementierung klären und Widersprüche melden.",
+    "output_expectation": "Umsetzung, offene Entscheidungen, ausgeführte Prüfungen und konkrete Nachweise pro Kriterium."
+  },
+  "acceptance": [
+    "Entferne Bild und Metadaten; Titel und Link identifizieren Beitrag.",
+    "Bei langen oder fehlenden optionalen Inhalten und 320 CSS-Pixeln bleibt die Aufgabe nutzbar.",
+    "Bei 200 % Zoom und per Tastatur bleiben vorhandene Aktionen erreichbar; manuelle Prüfung dokumentieren."
+  ],
+  "public": {
+    "human_page": "../blocks/article-teaser/",
+    "markdown": "../blocks/article-teaser/index.html#prompt",
+    "llms": "../llms.txt",
+    "build_dna": "./article-teaser.json"
+  },
+  "examples": [
+    {
+      "id": "illustration",
+      "human": "../blocks/article-teaser/index.html#example",
+      "note": "Nur Anschauung; kein Freigabenachweis."
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "source": "blocks/article-teaser/index.html",
+    "additional_requirements": "docs/contracts/details.tsv",
+    "evidence": [],
+    "note": "Redaktioneller KI-Entwurf; individuelle fachliche, praktische und manuelle Prüfung steht aus."
+  },
+  "related_contracts": []
+}
