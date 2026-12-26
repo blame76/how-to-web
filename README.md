@@ -8,6 +8,16 @@ For humans it explains elements, blocks, organisms, patterns and cross-cutting c
 
 For coding agents it provides **Build DNA**: a portable reconstruction contract that describes purpose, composition, behavior, responsive rules, accessibility and constraints without binding the implementation to a framework.
 
+## Public workbench (pilot)
+
+- Start with the [public catalog](https://blame76.github.io/how-to-web/).
+- [Product Card builder](build/product-card/index.html): select requirements, export an offline-capable self-contained build brief or review brief, and run a manual acceptance checklist.
+- [Open calls](open-calls/index.html): bounded, provider-neutral work packets for contributors using their own authorized AI allowance or time. No sharing/transfer of tokens or keys. [Machine-readable task manifest](open-calls/tasks.json).
+- [Contribution rules](CONTRIBUTING.md) and [agent working agreement](AGENTS.md).
+- [Reconstruction benchmark protocol](docs/architecture/RECONSTRUCTION-BENCHMARK.md) — proposed pilot, no efficacy claim yet.
+
+The workbench is an additional user-facing layer. Existing canonical references and Build DNA remain authoritative. The builder is the first pilot, not a complete catalog of builders.
+
 ## Reference feature
 
 ### Product Card
@@ -128,3 +138,4 @@ See `TESTING.md` for focused runs and the manual human-review gate.
 ## Status
 
 Product Card, Navbar, Carousel, Dialog, Mega Menu, Combobox and Form Submission are reference features for the series. New features should reuse the same human-reference, Build-DNA, Markdown and agent-discovery structure.
+
