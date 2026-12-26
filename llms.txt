@@ -4,6 +4,13 @@
 
 Use the most specific `llms.txt` available for a component path. Build DNA is the primary machine-readable reconstruction contract; examples are demonstrations, not specifications.
 
+## Public workbench and contributions
+
+- [Public catalog](./index.html): task-oriented entry point.
+- [Product Card builder](./build/product-card/index.html): export complete canonical DNA plus selected decisions; review checklist.
+- [Open calls](./open-calls/tasks.json): bounded machine-readable work packets. Use only your own authorized allowance. Follow [AGENTS.md](./AGENTS.md) and [CONTRIBUTING.md](./CONTRIBUTING.md).
+- [Reconstruction benchmark](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): pilot method for independent evaluations.
+
 ## Components
 
 - [Product Card](./blocks/product-card/index.md): Human/agent reference for a product-listing card.
@@ -37,3 +44,4 @@ Use the most specific `llms.txt` available for a component path. Build DNA is th
 ## Source
 
 - [GitHub repository](https://github.com/blame76/how-to-web): Source, research and architecture documentation.
+
