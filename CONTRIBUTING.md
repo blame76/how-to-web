@@ -11,7 +11,7 @@ There is no shared token pool. You use your own authorized allowance (or local c
 1. Read [AGENTS.md](AGENTS.md), then pick one packet in [open-calls/tasks.json](open-calls/tasks.json).
 2. Check existing issues and PRs for the packet ID. Coordinate before coding; multiple independent benchmark runs are welcome when isolated and labelled.
 3. Fork or use an authorized branch from reviewed main. During the draft pilot, read the PR head branch if the manifest is not yet on main; pin its commit, and keep your results on a separate branch. Choose a unique run ID (e.g. date + nickname + short random suffix). Write only inside the packet's permitted directory. Do not update shared contracts or dependencies as part of a research packet.
-4. Copy the full task into your own tool. Supply the actual source files listed if the tool cannot retrieve them. Chat-only tools can return a Markdown report for manual submission. Stop and report missing input rather than guessing.
+4. Copy the task into your own tool, or download its source pack from the workbench and attach the JSON. Source packs include the actual repository text and hashes, but not a verified source commit: pin that separately. Benchmark packs are coordinator-only; use the isolated input preparation command and give each generation agent only its assigned folder. Chat-only tools can return a Markdown report. Stop and report missing input rather than guessing.
 5. Include evidence and limitations. Cite exact source paths/versions and URLs where appropriate. Label synthetic examples and keep personal information and secrets out of all outputs. Do not include proprietary third-party code or copyrighted assets without rights.
 6. Open a pull request with packet ID and summary, or submit findings in an issue if no repository editing access. A maintainer checks scope, reproducibility, licence, privacy, security, and technical merit before merging. Existing automated checks and manual review remain separate requirements for production changes.
 
@@ -26,4 +26,5 @@ There is no shared token pool. You use your own authorized allowance (or local c
 - Human review status
 - Licence / sources (by contributing you agree to MIT-licensed submission and represent that you have rights to submit it)
 
-A finding that the approach does not work is welcome. Unverified output remains an unreviewed proposal, not project truth.
+Coordinate and review using [the contribution review guide](docs/architecture/CONTRIBUTION-REVIEW.md). A finding that the approach does not work is welcome. Unverified output remains an unreviewed proposal, not project truth.
+
