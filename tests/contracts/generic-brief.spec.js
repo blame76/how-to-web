@@ -23,6 +23,8 @@ for(const entry of catalog.entries){
     await expect(page.locator('#contract-title')).toHaveText(dna.title);
     await expect(page.locator('#contract-status')).toContainText(dna.status);
     const text=await page.locator('#brief').inputValue();
+    await expect(page.locator('html')).toHaveAttribute('lang','de');
+    expect(text).toContain('# Umsetzung: ' + dna.title);
     expect(text).toContain(JSON.stringify(dna,null,2));
     await expect(page.locator('#review-checklist input')).toHaveCount(dna.acceptance.length);
     await expect(page.locator('#reference-link')).toHaveAttribute('href',new RegExp(entry.reference+'$'));

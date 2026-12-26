@@ -60,7 +60,7 @@ export function formatBuildBrief(payload) {
 
 export function formatReviewBrief(dna) {
   return [
-    '# Unabhängige Prüfung: ' + dna.title + '',
+    '# Unabhängige Prüfung: ' + dna.title,
     'Untersuche die tatsächliche Umsetzung; ein gesetztes Kontrollkästchen ist kein Nachweis. Führe die relevanten Prüfungen zu Interaktion, Umbruch, Barrierefreiheit und fachlichen Anforderungen durch. Melde für jedes Kriterium BESTANDEN, NICHT BESTANDEN, NICHT ANWENDBAR mit Begründung oder NICHT GEPRÜFT mit Begründung und Nachweisen. Führe Korrekturen getrennt auf. Eine schemagültige Anleitung oder eine automatisierte Barrierefreiheitsprüfung beweist keine vollständige Konformität.',
     '## Abnahmekriterien',
     dna.acceptance.map((item, index) => '- ' + (index + 1) + '. ' + item).join('\n'),

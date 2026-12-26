@@ -38,6 +38,7 @@ for (const entry of previews.entries) {
   test(entry.id+' illustrative page is usable and honestly distinguishes the draft from Build DNA at 320px',async({page,request})=>{
     await page.setViewportSize({width:320,height:900});
     await page.goto('/'+entry.reference);
+    await expect(page.locator('html')).toHaveAttribute('lang','de');
     await expect(page.getByRole('heading',{level:1})).toHaveText(entry.title);
     await expect(page.locator('[data-illustrative-example]')).toBeVisible();
     await expect(page.locator('#draft-prompt')).toHaveValue(/kein(?:en)? eigenen freigegebenen Build-DNA-Vertrag/);
