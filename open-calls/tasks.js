@@ -45,6 +45,12 @@ async function loadPack(manifest,task) {
     const response = await fetch(url);
     if (!response.ok) throw new Error('Could not load ' + path);
     if (response.redirected && !response.url.startsWith(root.href)) throw new Error('Source redirected outside project');
+    // A static host may return a rendered page or an HTML fallback for a source path.
+    // Never pass that off as the exact Markdown, JSON, script or fixture requested.
+    const mime = (response.headers.get('content-type') || '').toLowerCase();
+    if (!/\.html?$/i.test(path) && mime.includes('text/html')) {
+      throw new Error('Expected raw source, received HTML for ' + path + '. Retrieve it directly from the pinned repository commit.');
+    }
     const buffer = await response.arrayBuffer();
     bytes += buffer.byteLength;
     if (bytes > MAX_PACK_BYTES) throw new Error('Source pack exceeds 512 KiB. Choose the concise task or retrieve sources separately.');
@@ -85,7 +91,7 @@ async function init() {
         if (await copyToClipboard(prompt)) status.textContent = task.id + ' copied.';
         else manualCopy(prompt,'Clipboard unavailable. Copy the selected task manually.');
       });
-      const pack = elem('button', task.type === 'benchmark' ? 'Download coordinator pack' : 'Download task + sources');
+      const pack = elem('button', 'Download source pack');
       pack.type='button';
       pack.setAttribute('aria-label','Download source pack '+task.id);
       pack.addEventListener('click',async()=>{
