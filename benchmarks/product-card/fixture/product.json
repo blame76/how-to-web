@@ -1,0 +1,20 @@
+{
+  "fixture": "how-to-web-fictional-product-card-v1",
+  "demo_content": true,
+  "products": [
+    {
+      "product": {
+        "name": "Harbour Canvas Bag",
+        "brand": "Harbour Workshop",
+        "price": {"display":"42,00 €","amount":"42.00","currency":"EUR"},
+        "product_url": "/products/harbour-bag",
+        "variation_cue": "Slate · One size",
+        "images": [
+          {"id":"front","label":"Front","alt":"Synthetic bag illustration, front view.","width":480,"height":480,"fallback":"fixture/front-480.svg","srcset":"fixture/front-240.svg 240w, fixture/front-480.svg 480w"},
+          {"id":"side","label":"Side","alt":"Synthetic bag illustration, side view.","width":480,"height":480,"fallback":"fixture/side-480.svg","srcset":"fixture/side-240.svg 240w, fixture/side-480.svg 480w"}
+        ]
+      }
+    }
+  ],
+  "notes": "Fictional test data and original geometric fixture assets. No ratings, discounts, stock availability, shipping, sustainability or other commercial claims are supplied."
+}
