@@ -16,7 +16,7 @@ test('navbar and mega menu: expanded, escape, focus departure',async({page})=>{
  await trigger.click();await page.locator('#query').focus();await expect(trigger).toHaveAttribute('aria-expanded','false');
 });
 test('combobox: active option is not committed; escape then enter',async({page})=>{
- const q=page.getByRole('combobox');await q.fill('N');await q.press('ArrowDown');await expect(q).toHaveAttribute('aria-activedescendant',/option/);await expect(q).toBeFocused();await expect(page.locator('#selection')).toHaveText('Keine Auswahl.');
+ const q=page.getByRole('combobox',{name:'Bereich',exact:true});await q.fill('N');await q.press('ArrowDown');await expect(q).toHaveAttribute('aria-activedescendant',/option/);await expect(q).toBeFocused();await expect(page.locator('#selection')).toHaveText('Keine Auswahl.');
  await q.press('Escape');await expect(q).not.toHaveAttribute('aria-activedescendant',/./);await expect(q).toHaveValue('N');
  await q.press('ArrowDown');await q.press('Enter');await expect(page.locator('#selection')).toContainText('Ausgewählt:');await expect(q).toBeFocused();
 });
