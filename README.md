@@ -21,6 +21,10 @@ For coding agents it provides **Build DNA**: a portable reconstruction contract 
 
 The workbench is an additional user-facing layer. Existing canonical references and Build DNA remain authoritative. Product Card is the first specialized builder; all eight references have a generic build/review export. An envelope-valid contract is not proof of semantic correctness or reconstruction effectiveness.
 
+## Project integration
+
+[Integration guide](integration/index.html): add the reusable AGENTS.md rule and project profile; resolve concepts with the provider-independent Python CLI. The target-project Playwright template executes explicit mapped scenarios, not automatic conformance certification.
+
 ## Project library expansion
 
 - [Projektkonfigurator](project/index.html): combines complete, hash-checked contracts, with explicit opt-in for drafts and offline text/JSON exports.

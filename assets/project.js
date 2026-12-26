@@ -1,3 +1,4 @@
+import { assertProfile } from './project-profile.js';
 import { assertCanonical, copyToClipboard, downloadText } from './brief-core.js';
 const $=id=>document.getElementById(id);
 const base=new URL('../',location.href);
@@ -41,9 +42,26 @@ function makeText(data){
   '## Projektkontext\n'+JSON.stringify(data.context,null,2),
   ...data.contracts.map(c=>'## '+c.build_dna.title+' – '+(c.maturity==='draft'?'NICHT FREIGEGEBENER ENTWURF':'Verbindlicher Vertrag')+'\nQuelle: '+c.source+'\nSHA-256: '+c.sha256+'\n'+JSON.stringify(c.build_dna,null,2))].join('\n\n');
 }
+function currentProfile(){
+ return assertProfile({format:'how-to-web-project-profile',version:'0.1',project:$('project-name').value.trim(),goal:$('goal').value.trim(),stack:$('stack').value.trim(),decisions:$('decisions').value.trim(),design_tokens:$('tokens').value.trim()?JSON.parse($('tokens').value):{},constraints:$('constraints').value.split('\n').map(s=>s.trim()).filter(Boolean)});
+}
+let profileRevision=0;
+$('save-profile').addEventListener('click',()=>{
+ try{downloadText('how-to-web.config.json',JSON.stringify(currentProfile(),null,2),'application/json');$('profile-status').textContent='Projektprofil zum Herunterladen bereit.';}catch(err){$('profile-status').textContent='Profil nicht gespeichert: '+err.message;}
+});
+$('profile-file').addEventListener('change',async()=>{
+ const ticket=++profileRevision;const file=$('profile-file').files[0];if(!file)return;
+ try{
+  if(file.size>200000)throw Error('Datei ist zu groß.');
+  const p=assertProfile(JSON.parse(await file.text()));if(ticket!==profileRevision)return;
+  $('project-name').value=p.project;$('goal').value=p.goal;$('stack').value=p.stack;$('decisions').value=p.decisions;$('tokens').value=JSON.stringify(p.design_tokens,null,2);$('constraints').value=p.constraints.join('\n');
+  invalidate();$('profile-status').textContent='Projektprofil geladen.';
+ }catch(err){if(ticket===profileRevision)$('profile-status').textContent='Profil nicht geladen: '+err.message;}
+});
 async function generate(mode){
   invalidate();const ticket=revision; const snapshot=entries.filter(e=>selected.has(e.id));
-  const context={ziel:$('goal').value.trim()||null,zieltechnik:$('stack').value.trim()||null,entscheidungen:$('decisions').value.trim()||null};
+  let profile;try{profile=currentProfile();}catch(err){$('status').textContent='Ungültiges Projektprofil: '+err.message;return;}
+  const context={ziel:profile.goal||null,zieltechnik:profile.stack||null,entscheidungen:profile.decisions||null,projektprofil:profile};
   $('status').textContent='Verträge werden geladen und geprüft …';
   try{
     const contracts=await Promise.all(snapshot.map(async e=>{
@@ -65,7 +83,7 @@ async function generate(mode){
 $('search').addEventListener('input',render);
 $('allow-drafts').addEventListener('change',()=>{if(!$('allow-drafts').checked)for(const e of entries)if(e.maturity==='draft')selected.delete(e.id);invalidate();render();});
 $('clear').addEventListener('click',()=>{selected.clear();invalidate();render();$('search').focus();});
-for(const id of ['goal','stack','decisions'])$(id).addEventListener('input',invalidate);
+for(const id of ['project-name','goal','stack','decisions','tokens','constraints'])$(id).addEventListener('input',()=>{profileRevision++;invalidate();});
 $('generate').addEventListener('click',()=>generate('build'));
 $('review').addEventListener('click',()=>generate('review'));
 $('copy').addEventListener('click',async()=>{if(payload)$('export-status').textContent=await copyToClipboard($('output').value)?'Anleitung kopiert.':'Kopieren nicht möglich. Markiere den Text manuell oder lade ihn herunter.';});
