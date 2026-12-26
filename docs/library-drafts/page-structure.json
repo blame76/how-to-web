@@ -1,0 +1,90 @@
+[
+  {
+    "id": "article",
+    "title": "Article",
+    "intent": "Mark independently meaningful content",
+    "purpose": "Strukturiere einen eigenständigen Beitrag, der auch außerhalb der Seite Sinn ergibt.",
+    "guidance": "Eine sichtbare Überschrift und echte Metadaten helfen Orientierung; nicht jede Layoutkarte ist ein article.",
+    "decision": "Ist der Inhalt als eigenständige Einheit sinnvoll?",
+    "check": "Der Artikel hat einen verständlichen Titel und vollständigen Inhalt.",
+    "mode": "visual",
+    "example": "<article><h3>Werkstattnotiz</h3><p class=\"demo-kicker\"><time datetime=\"2026-12-20\">20. Dezember</time> · Fiktives Beispiel</p><p>Alte Werkzeuglisten werden neu sortiert.</p></article>"
+  },
+  {
+    "id": "aside",
+    "title": "Aside",
+    "intent": "Mark tangential supporting content",
+    "purpose": "Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.",
+    "guidance": "Nicht jede Seitenleiste ist semantisch aside. Benenne ergänzende Bereiche bei Bedarf.",
+    "decision": "Kann der Hauptinhalt ohne die Ergänzung verstanden werden?",
+    "check": "Der Zusatz ist klar als Kontextinformation erkennbar.",
+    "mode": "visual",
+    "example": "<p>Fiktiver Auftrag: Regal montieren.</p><aside class=\"demo-notice\" aria-label=\"Ergänzende Materialkunde\"><strong>Zusatzwissen</strong><p>Holzoberflächen benötigen je nach Nutzung unterschiedliche Pflege.</p></aside>"
+  },
+  {
+    "id": "landmark-regions",
+    "title": "Landmark Regions",
+    "intent": "Make major page regions navigable",
+    "purpose": "Strukturiere eine Seite in erkennbare semantische Hauptbereiche.",
+    "guidance": "Nutze native Elemente; gleichartige Regionen bei Bedarf unterscheiden. Kein zweites main als Demo im Hauptinhalt.",
+    "decision": "Welche Bereiche sind für Orientierung auf der echten Seite nötig?",
+    "check": "Ein Screenreader-Nutzer findet Hauptinhalt und Navigation der tatsächlichen Seite.",
+    "mode": "visual",
+    "example": "<div class=\"demo-structure\"><div><code>header</code> – Kopfbereich</div><div><code>nav</code> – Navigation</div><div><code>main</code> – Hauptinhalt</div><div><code>footer</code> – Seitenende</div></div><p>Semantische Skizze, keine verschachtelte Landmark-Demo.</p>"
+  },
+  {
+    "id": "main",
+    "title": "Main",
+    "intent": "Identify the primary document content",
+    "purpose": "Kennzeichne den zentralen, seitenspezifischen Inhalt.",
+    "guidance": "Wiederholte Kopf- und Fußnavigation gehören typischerweise außerhalb; nicht main für jeden Block verwenden.",
+    "decision": "Was ist der zentrale Inhalt der konkreten Seite?",
+    "check": "Der Hauptbereich ist in der Landmark-Liste der tatsächlichen Seite identifizierbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-structure\"><div>Kopfbereich</div><div class=\"demo-emphasis\"><code>main</code><p>Hier beginnt der eigentliche Artikel.</p></div><div>Fußbereich</div></div><p>Diese Seite besitzt selbst einen Hauptbereich; der Rahmen ist nur eine Skizze.</p>"
+  },
+  {
+    "id": "page-footer",
+    "title": "Page Footer",
+    "intent": "Provide the page-level closing area",
+    "purpose": "Schließe eine Seite mit relevanten Zusatzinformationen ab.",
+    "guidance": "Ein seitenweiter Footer unterscheidet sich von einem Artikel-Footer; Inhalt nach Zweck gruppieren.",
+    "decision": "Welche Informationen gehören zum Seitenabschluss?",
+    "check": "Der Fußbereich ist auch ohne Layout als eigener Bereich erkennbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-structure\"><div>Hauptinhalt endet hier</div><div class=\"demo-emphasis\"><code>footer</code><p>Werkstattjournal · Fiktive Ausgabe</p><a href=\"@ROOT@\">Zur Bibliothek</a></div></div>"
+  },
+  {
+    "id": "page-header",
+    "title": "Page Header",
+    "intent": "Introduce identity and primary navigation",
+    "purpose": "Gib dem Seitenkopf eine klare Identität und nachvollziehbare Hauptziele.",
+    "guidance": "Header und hero sind nicht synonym; der wiederkehrende Kopf darf Einstieg zum Hauptinhalt nicht behindern.",
+    "decision": "Welche Aktionen und Identität sind auf allen Seiten nötig?",
+    "check": "Inhalt und Navigation bleiben auch bei 320 Pixeln erreichbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-structure\"><div class=\"demo-emphasis\"><code>header</code><p class=\"demo-wordmark\">Werkstatt</p><p>Start · Themen · Kontakt (Skizze)</p></div><div>Hauptinhalt</div></div>"
+  },
+  {
+    "id": "section",
+    "title": "Section",
+    "intent": "Group a thematic part of a page",
+    "purpose": "Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.",
+    "guidance": "Section ist keine beliebige Styling-Hülle; Überschrift beschreibt den thematischen Zweck.",
+    "decision": "Ist ein eigener Abschnitt in der Dokumentstruktur nötig?",
+    "check": "Die Überschrift beschreibt die folgenden Inhalte.",
+    "mode": "visual",
+    "example": "<section aria-labelledby=\"demo-section-title\"><h3 id=\"demo-section-title\">Material vorbereiten</h3><p>Liste erstellen, Werkzeuge prüfen und Arbeitsplatz freiräumen.</p></section>"
+  },
+  {
+    "id": "skip-link",
+    "title": "Skip Link",
+    "intent": "Bypass repeated navigation with keyboard",
+    "purpose": "Ermögliche schnelleren Zugang zum Hauptinhalt.",
+    "guidance": "Link am Anfang der Fokusreihenfolge sichtbar bei Fokus; Ziel muss erreichbar sein und nicht hinter fixierter Navigation liegen.",
+    "decision": "Welche wiederkehrende Gruppe soll übersprungen werden?",
+    "check": "Der erste Fokuspfad dieser Referenz führt mit „Zum Inhalt“ zum Hauptinhalt.",
+    "mode": "native",
+    "example": "<p>Diese Seite hat einen echten Skip Link am Dokumentanfang. Teste ihn mit Tab nach Neuladen.</p><a class=\"button\" href=\"#details\">Beispiel eines Sprunglinks zu Details</a>"
+  }
+]

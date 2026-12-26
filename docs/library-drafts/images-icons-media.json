@@ -1,0 +1,145 @@
+[
+  {
+    "id": "audio",
+    "title": "Audio",
+    "intent": "Offer playable audio with alternatives",
+    "purpose": "Stelle Audio mit erreichbaren Bedienelementen und Textalternative bereit.",
+    "guidance": "Kein Autoplay; Nutzende steuern Wiedergabe. Inhaltlich relevante gesprochene Information braucht eine geeignete Textalternative.",
+    "decision": "Ist Audio Inhalt, Ergänzung oder Liveübertragung?",
+    "check": "Die zentrale Information ist ohne Ton zugänglich.",
+    "mode": "visual",
+    "example": "<div class=\"demo-media\"><p class=\"demo-kicker\">Beispiel für einen Audiobeitrag (ohne Tondatei)</p><h3>Interview: Werkstattalltag</h3><div class=\"demo-wave\" aria-hidden=\"true\">▂ ▄ ▇ ▃ ▆ ▂ ▅ ▃</div><details><summary>Beispiel-Transkript</summary><p>Heute zeigen wir, wie wir unsere Werkzeuglisten pflegen.</p></details></div>"
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "intent": "Represent a person or identity",
+    "purpose": "Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.",
+    "guidance": "Ist der Name bereits daneben, kann das Bild dekorativ sein; Initialen dürfen keine zusätzliche Identitätsbehauptung erzeugen.",
+    "decision": "Bild, Initialen oder neutraler Platzhalter?",
+    "check": "Die Person ist auch ohne Bild identifizierbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-line\"><span class=\"sample-avatar\" aria-hidden=\"true\">ML</span><div><strong>Mira L.</strong><p>Fiktives Teamprofil</p></div></div>"
+  },
+  {
+    "id": "embed",
+    "title": "Embed",
+    "intent": "Include external content with clear boundaries",
+    "purpose": "Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.",
+    "guidance": "Drittinhalte können Netzwerkzugriffe auslösen; biete eine Alternative, benenne Quelle und prüfe Einbettungsrechte.",
+    "decision": "Welche Freigabe, Sandbox und Ersatzansicht sind erforderlich?",
+    "check": "Ohne externen Abruf bleibt das Ziel nachvollziehbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-drop\"><strong>Externer Inhalt – nicht geladen</strong><p>Beispiel: eine Präsentation beim Herausgeber. Eine Einbettung benötigt dessen Freigabe.</p><a href=\"#details\">Hinweise zur Einbettung</a></div>"
+  },
+  {
+    "id": "figure-figcaption",
+    "title": "Figure & Figcaption",
+    "intent": "Give an illustration its own caption",
+    "purpose": "Verbinde eine Abbildung mit erklärender Bildunterschrift.",
+    "guidance": "Caption liefert Kontext; Alternativtext beschreibt bei Bedarf die relevante Bildinformation, statt Caption zu kopieren.",
+    "decision": "Welche Information vermittelt ausschließlich das Bild?",
+    "check": "Die Bildunterschrift ist als Teil der Abbildung nachvollziehbar.",
+    "mode": "visual",
+    "example": "<figure><div class=\"demo-diagram\" role=\"img\" aria-label=\"Zwei Arbeitsstationen verbunden durch einen Pfeil\">Planung → Werkstatt</div><figcaption>Fiktiver Arbeitsablauf: von Planung zur Werkstatt.</figcaption></figure>"
+  },
+  {
+    "id": "gallery",
+    "title": "Gallery",
+    "intent": "Present multiple images for inspection",
+    "purpose": "Stelle mehrere Medien übersichtlich dar, ohne einen Karussellzwang.",
+    "guidance": "Jedes relevante Bild braucht passenden Text; Reihenfolge und Detailansicht sollen nachvollziehbar sein.",
+    "decision": "Ist eine statische Galerie ausreichend oder wird eine Detailansicht gebraucht?",
+    "check": "Die einzelnen Bilder sind auch ohne horizontales Wischen erreichbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-grid\"><figure><img src=\"@IMAGE@\" alt=\"Vorderansicht des Beispiel-Hoodies\" width=\"480\" height=\"480\"><figcaption>Vorne</figcaption></figure><figure><img src=\"@IMAGEBACK@\" alt=\"Rückansicht des Beispiel-Hoodies\" width=\"480\" height=\"480\"><figcaption>Rückseite</figcaption></figure></div>"
+  },
+  {
+    "id": "icon",
+    "title": "Icon",
+    "intent": "Use symbols to reinforce meaning",
+    "purpose": "Ergänze Information mit einem klaren Symbol.",
+    "guidance": "Ein rein dekoratives Symbol vor Text wird nicht doppelt angekündigt; alleinstehende Bedeutung verlangt einen Textnamen.",
+    "decision": "Ist das Symbol dekorativ, informativ oder Teil einer Aktion?",
+    "check": "Bedeutung bleibt ohne Symbol erhalten.",
+    "mode": "visual",
+    "example": "<p class=\"demo-line\"><span aria-hidden=\"true\" class=\"demo-icon\">✓</span> Geprüft (Beispielstatus)</p><p class=\"demo-line\"><span aria-hidden=\"true\" class=\"demo-icon\">!</span> Hinweis beachten</p>"
+  },
+  {
+    "id": "illustration",
+    "title": "Illustration",
+    "intent": "Explain a concept visually",
+    "purpose": "Veranschauliche einen Zusammenhang, statt nur Atmosphäre zu erzeugen.",
+    "guidance": "Textalternative muss den Aussagegehalt abdecken; dekorative Bilder sollen nicht unnötig beschrieben werden.",
+    "decision": "Welche Aussage geht ohne Grafik verloren?",
+    "check": "Der vollständige Zusammenhang ist in Textform nachvollziehbar.",
+    "mode": "visual",
+    "example": "<figure><div class=\"demo-diagram\" role=\"img\" aria-label=\"Eingabe führt zur Prüfung, danach zur Ausgabe\">Eingabe → Prüfung → Ausgabe</div><figcaption>Beispiel: Eingaben werden geprüft, bevor ein Ergebnis entsteht.</figcaption></figure>"
+  },
+  {
+    "id": "image",
+    "title": "Image",
+    "intent": "Display a meaningful image",
+    "purpose": "Zeige ein Bild mit angemessenem Alternativtext und stabiler Geometrie.",
+    "guidance": "Intrinsische Maße reduzieren Layoutsprünge; Alternativtext hängt vom Zweck ab.",
+    "decision": "Ist das Bild inhaltlich relevant oder rein dekorativ?",
+    "check": "Ohne Bild bleibt die wesentliche Information verfügbar.",
+    "mode": "visual",
+    "example": "<figure><img src=\"@IMAGE@\" alt=\"Beispiel-Hoodie in Vorderansicht\" width=\"480\" height=\"480\"><figcaption>Vorhandenes Produkt-Beispielbild.</figcaption></figure>"
+  },
+  {
+    "id": "logo",
+    "title": "Logo",
+    "intent": "Identify the site or organization",
+    "purpose": "Zeige eine nachvollziehbare Identität, ohne Navigationszweck zu verschleiern.",
+    "guidance": "Verlinktes Logo braucht einen verständlichen Zielnamen. Markenrechte und tatsächliche Variante beachten.",
+    "decision": "Ist das Logo ein Startseitenlink oder nur eine Kennzeichnung?",
+    "check": "Der Textname bleibt ohne Bild verständlich.",
+    "mode": "visual",
+    "example": "<p class=\"demo-wordmark\">WERK<span>STATT</span></p><p>Fiktive Wortmarke, keine echte Organisation.</p>"
+  },
+  {
+    "id": "map",
+    "title": "Map",
+    "intent": "Explain a location with an accessible alternative",
+    "purpose": "Zeige räumliche Orientierung und eine nutzbare textliche Alternative.",
+    "guidance": "Keine entscheidende Information ausschließlich über Kartenpins; bei externen Karten Datenschutz und Routenlogik prüfen.",
+    "decision": "Brauchen Nutzer Orientierung, Adresse, Route oder mehrere Orte?",
+    "check": "Die textliche Beschreibung funktioniert ohne interaktive Karte.",
+    "mode": "visual",
+    "example": "<figure><div class=\"demo-map\" role=\"img\" aria-label=\"Schematisch: Werkstatt nördlich des fiktiven Platzes\"><span>Werkstatt</span><span>Platz</span></div><figcaption>Schematische Karte, keine reale Adresse: Werkstatt nördlich des Platzes.</figcaption></figure>"
+  },
+  {
+    "id": "placeholder",
+    "title": "Placeholder",
+    "intent": "Keep a layout stable when content is missing",
+    "purpose": "Ersetze fehlendes Medium durch eine ehrliche Darstellung.",
+    "guidance": "Platzhalter darf nicht als reales Bild oder Ladeergebnis erscheinen. Text erklärt den fehlenden Inhalt nur wenn relevant.",
+    "decision": "Fehlt das Medium dauerhaft oder wird es noch geladen?",
+    "check": "Es gibt keine irreführenden Bildbeschreibungen.",
+    "mode": "visual",
+    "example": "<div class=\"demo-drop demo-placeholder\"><strong>Kein Foto verfügbar</strong></div><p>Werkzeugkasten – Beschreibung bleibt lesbar.</p>"
+  },
+  {
+    "id": "responsive-image",
+    "title": "Responsive Image",
+    "intent": "Deliver an appropriately sized image",
+    "purpose": "Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.",
+    "guidance": "srcset und sizes müssen zur realen Layoutbreite passen; kein Upscaling als vermeintliche Variante. Intrinsische Maße und Alt-Text erhalten.",
+    "decision": "Braucht es Auflösungsvarianten oder unterschiedliche Ausschnitte?",
+    "check": "Browser kann eine geeignete vorhandene Variante wählen.",
+    "mode": "native",
+    "example": "<figure><img src=\"@IMAGE@\" srcset=\"@IMAGE@ 480w, @IMAGE960@ 960w\" sizes=\"(max-width: 600px) 80vw, 480px\" width=\"480\" height=\"480\" alt=\"Beispiel-Hoodie, Vorderansicht\"><figcaption>Vorhandene 480- und 960-Pixel-Bilder.</figcaption></figure>"
+  },
+  {
+    "id": "video",
+    "title": "Video",
+    "intent": "Present video with accessible controls and alternatives",
+    "purpose": "Vermittle Videoinhalte, ohne Wiedergabe zu erzwingen.",
+    "guidance": "Plane Bedienung, Untertitel, Transkript und je nach Aussage Audiodeskription; kein automatischer Ton.",
+    "decision": "Live oder aufgezeichnet, welche Audio- und Bildinformation ist wesentlich?",
+    "check": "Inhalt ist nicht ausschließlich über Ton verfügbar.",
+    "mode": "visual",
+    "example": "<div class=\"demo-media\"><div class=\"demo-film\" role=\"img\" aria-label=\"Platzhalter für ein Werkstattvideo\">Video-Standbild (Skizze)</div><p>Beispiel: Wie wir Werkzeug sortieren.</p><details><summary>Beispiel-Textalternative</summary><p>Schritt 1: Werkzeuge nach Funktion gruppieren. Schritt 2: Fächer beschriften.</p></details><p>Keine echte Videodatei in dieser Demo.</p></div>"
+  }
+]

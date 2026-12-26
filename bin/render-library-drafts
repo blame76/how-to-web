@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Render only the 120 draft study pages and catalog groups; never canonical DNA."""
+from pathlib import Path
+import html
+import json
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / 'docs/library-drafts'
+CHECK = '--check' in sys.argv
+GROUPS = {
+ 'blocks': ('Content blocks', 'Inhalte und Karten', 'Record, content, summary'),
+ 'feedback-states': ('Feedback and states', 'Rückmeldung und Zustände', 'Feedback, states, status'),
+ 'forms': ('Forms and inputs', 'Formulare und Eingaben', 'Form, input, choice'),
+ 'images-icons-media': ('Images and media', 'Bilder und Medien', 'Image, media, illustration'),
+ 'interactive': ('Interactive controls', 'Interaktionen', 'Interaction, controls'),
+ 'layout': ('Layout', 'Anordnung und Layout', 'Layout, arrangement'),
+ 'links-buttons': ('Links and actions', 'Links und Aktionen', 'Action, links, button'),
+ 'navigation': ('Navigation', 'Orientierung und Navigation', 'Navigation, orientation'),
+ 'page-structure': ('Page structure', 'Seitenstruktur', 'Structure, regions'),
+ 'text': ('Text and data', 'Text und Daten', 'Text, semantics, data'),
+}
+MODES = {
+ 'native': ('native-example', 'Bedienbares HTML-Beispiel', 'Das Beispiel nutzt native HTML-Funktionen; es ist keine vollständige Produktimplementierung.'),
+ 'local': ('local-demo', 'Lokale Interaktionsdemo', 'Die Interaktion läuft lokal mit fiktiven Daten. Kein Netzwerkzugriff, kein Speichern oder Absenden an einen Dienst.'),
+ 'visual': ('visual-study', 'Anschauung / Zustandszeichnung', 'Die Darstellung zeigt ein Konzept oder einen Zustand. Sie ist keine vollständige Interaktionsimplementierung.'),
+}
+CHANGE = []
+def write(path, content):
+    path = ROOT / path
+    if not content.endswith('\n'):
+        content += '\n'
+    if path.exists() and path.read_text(encoding='utf-8') == content:
+        return
+    CHANGE.append(str(path.relative_to(ROOT)))
+    if not CHECK:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding='utf-8')
+def esc(t): return html.escape(t, quote=True)
+def dumps(data): return json.dumps(data, ensure_ascii=False, indent=2)+'\n'
+
+def page(row, group):
+    ident, title, intent, purpose, guidance, decision, test, mode, markup = (row[k] for k in ('id','title','intent','purpose','guidance','decision','check','mode','example'))
+    ref= ('blocks/' if group=='blocks' else 'elements/'+group+'/')+ident+'/'
+    rel='../'*len(ref.rstrip('/').split('/'))
+    modeid, modelabel, modelimits = MODES[mode]
+    images=rel+'blocks/product-card/assets/generated/'
+    markup=markup.replace('@ROOT@',rel).replace('@IMAGE@',images+'hoodie-studio-front-480.webp').replace('@IMAGE960@',images+'hoodie-studio-front-960.webp').replace('@IMAGEBACK@',images+'hoodie-moon-back-480.webp').replace('\\n','\n')
+    assert '@IMAGE' not in markup and '@ROOT@' not in markup
+    source_notes=rel+'docs/library-drafts/RESEARCH.md'
+    related = {'forms':['patterns/form-submission/'],'navigation':['elements/navigation/navbar/'],'feedback-states':['patterns/form-submission/'],'interactive':['elements/interactive/dialog/'],'images-icons-media':['blocks/product-card/']}.get(group,[])
+    prompt=f'''# {title} — Bauanregung (Entwurf)
+
+Ziel: {purpose}
+
+Beispieltyp: {modelabel}. {modelimits}
+
+Erhalte bei der Umsetzung: {guidance}
+
+Kläre vor der Umsetzung: {decision}
+
+Konkrete Abnahme: {test}
+Prüfe auch lange/fehlende Inhalte, schmale Ansichten, Tastaturpfad, sinnvollen Fokus und die tatsächlichen Zustände, soweit sie auf diesen Baustein zutreffen. Wenn Angaben oder fachliche Voraussetzungen fehlen, frage nach. Fiktive Demo-Inhalte sind keine Produktdaten; keine externen Dienste oder Zugangsdaten voraussetzen.
+
+Quelle: https://blame76.github.io/how-to-web/{ref}
+Diese Skizze besitzt noch keinen eigenen freigegebenen Build-DNA-Vertrag.'''
+    e=esc
+    body=f'''<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)} – how-to-web</title>
+<meta name="description" content="{e(purpose)} Anschauungsbeispiel und Bauanregung.">
+<link rel="stylesheet" href="{rel}assets/workbench.css"><link rel="stylesheet" href="{rel}assets/previews.css"><link rel="stylesheet" href="{rel}assets/library-drafts.css">
+<link rel="alternate" type="text/markdown" href="index.md" title="Bauanregung (Entwurf)">
+<link rel="describedby" href="llms.txt">
+<link rel="alternate" type="application/json" href="examples/variants.json" title="Beispieltyp">
+<script src="{rel}assets/previews.js" defer></script><script src="{rel}assets/library-drafts.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="shell"><a class="brand" href="{rel}">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="{rel}#catalog">Bibliothek</a><a href="{rel}#topic-{group}">{e(GROUPS[group][1])}</a></nav></div></header>
+<main id="main" class="shell" tabindex="-1">
+<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>{e(title)}</h1><p class="lede">{e(purpose)}</p><p>Ein eigener vollständiger Build-DNA-Vertrag ist noch nicht verfügbar.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a></div></section>
+<section class="section" id="example" aria-labelledby="example-title"><h2 id="example-title">So kann es aussehen</h2><p><strong>{e(modelabel)}.</strong> {e(modelimits)}</p><div class="preview-stage draft-stage" data-illustrative-example data-example-mode="{mode}"><div class="demo-sample">{markup}</div></div></section>
+<section class="section" id="details"><h2>Worauf kommt es an?</h2><p>{e(guidance)}</p><h2>Was musst du entscheiden?</h2><p>{e(decision)}</p><p><a href="{source_notes}">Recherche-Leitplanken und offene Prüfung</a> (keine individuelle Quellenfreigabe für diesen Entwurf).</p></section>
+<section class="section" id="prompt"><h2>Mit eigener KI weiterbauen</h2><p>Diese Bauanregung ist ein Entwurf, kein geprüfter Rekonstruktionsvertrag.</p><div class="surface"><label for="draft-prompt">Bauanregung (vollständig kopierbar)</label><textarea id="draft-prompt" class="output" readonly spellcheck="false">{e(prompt)}</textarea><div class="row"><button id="copy-draft" class="primary" type="button" hidden>Bauanregung kopieren</button><a href="index.md">Markdown</a></div><p class="status" id="copy-status" role="status"></p></div></section>
+<section class="section" id="review"><h2>Ergebnis prüfen</h2><p>{e(test)}</p><p>Manuelle und automatisierte Prüfungen am eigenen Projekt bleiben notwendig.</p>'''
+    if related:
+        body+='\n<p>Weiterführende vollständige Referenz: '+', '.join(f'<a href="{rel}{r}">{e(r.rstrip("/").split("/")[-1].replace("-"," ").title())}</a>' for r in related)+'.</p>'
+    body+='''</section>
+</main><footer class="shell footer"><span>how-to-web · MIT</span><a href="'''+rel+'''#catalog">Zur Bibliothek</a></footer>
+</body></html>'''
+    write(ref+'index.html',body)
+    write(ref+'index.md',prompt)
+    write(ref+'llms.txt',f'# {title}\n\n> Illustrative draft only. Not a canonical Build DNA contract.\n\n- [Draft instruction](index.md)\n- [Illustration](index.html#example)\n- [Example manifest](examples/variants.json)\n- [Research boundaries]({source_notes})\n')
+    write(ref+'examples/variants.json',dumps({
+      'id':ident,'status':'illustrative-preview','preview':'../index.html#example',
+      'variants':[{'id':modeid,'title':modelabel,'example':'../index.html#example','mode':mode}],
+    }))
+    entry={'id':ident,'title':title,'intent':intent,'reference':ref,'status':'illustrative-preview',
+           'keywords':[ident.replace('-',' '), title, purpose, GROUPS[group][0], GROUPS[group][1]],
+           'variant':modeid,'related_contracts':related,'draft_source':group,'example_mode':mode,
+           'markdown':'index.md','llms':'llms.txt','source_notes':source_notes}
+    return entry
+
+def card(entry):
+    e=esc
+    search=' '.join(entry['keywords']+[entry['intent']])
+    return f'<article class="tile preview-tile" data-preview-id="{e(entry["id"])}" data-search="{e(search)}"><h4>{e(entry["title"])}</h4><p>{e(entry["intent"])}</p><a class="button" href="{e(entry["reference"])}">See example</a></article>'
+
+def main():
+    preview_data=json.loads((ROOT/'previews.json').read_text(encoding='utf-8'))
+    original=[c for c in preview_data['entries'] if 'draft_source' not in c]
+    assert len(original)==14, 'Existing fourteen original previews must stay distinct'
+    entries=[]; groups=[]
+    for group,(label, de, _) in GROUPS.items():
+        rows=json.loads((SOURCE/(group+'.json')).read_text(encoding='utf-8'))
+        group_entries=[page(row,group) for row in rows]
+        entries.extend(group_entries)
+        cards='\n'.join(card(entry) for entry in group_entries)
+        groups.append(f'<details class="topic-group" id="topic-{group}" data-topic-group><summary>{esc(label)} / <span lang="de">{esc(de)}</span> <span class="topic-count">({len(group_entries)})</span></summary>\n<div class="cards">\n{cards}\n</div></details>')
+    assert len(entries)==120 and len({c['id'] for c in entries+original})==134
+    preview_data['description']='Illustrative examples and study drafts, not canonical Build DNA. Each entry distinguishes shown examples from planned variants.'
+    preview_data['entries']=original+entries
+    write('previews.json',dumps(preview_data))
+    home=(ROOT/'index.html').read_text(encoding='utf-8')
+    start='<!-- LIBRARY_DRAFTS:START -->'
+    end='<!-- LIBRARY_DRAFTS:END -->'
+    assert home.count(start)==home.count(end)==1
+    before,tail=home.split(start,1)
+    _,after=tail.split(end,1)
+    write('index.html',before+start+'\n'+'\n'.join(groups)+'\n'+end+after)
+    if CHECK and CHANGE:
+        print('Draft render drift: '+', '.join(CHANGE),file=sys.stderr); return 1
+    print(f'PASS: {len(entries)} study drafts, {len(original)} existing previews; {len(CHANGE)} files changed' if not CHECK else 'PASS: 120 study drafts and grouped catalog source sync')
+    return 0
+if __name__=='__main__': sys.exit(main())

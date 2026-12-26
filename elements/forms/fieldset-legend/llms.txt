@@ -1,0 +1,8 @@
+# Fieldset & Legend
+
+> Illustrative draft only. Not a canonical Build DNA contract.
+
+- [Draft instruction](index.md)
+- [Illustration](index.html#example)
+- [Example manifest](examples/variants.json)
+- [Research boundaries](../../../docs/library-drafts/RESEARCH.md)

@@ -1,0 +1,13 @@
+{
+  "id": "time-date",
+  "status": "illustrative-preview",
+  "preview": "../index.html#example",
+  "variants": [
+    {
+      "id": "visual-study",
+      "title": "Anschauung / Zustandszeichnung",
+      "example": "../index.html#example",
+      "mode": "visual"
+    }
+  ]
+}
