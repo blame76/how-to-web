@@ -1,4 +1,4 @@
-# Primary Navigation — Bauanregung (Entwurf)
+# Hauptnavigation — Bauanregung (Entwurf)
 
 Ziel: Zeige die wichtigsten Ziele für typische Aufgaben.
 

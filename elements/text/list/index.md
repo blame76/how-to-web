@@ -1,4 +1,4 @@
-# List — Bauanregung (Entwurf)
+# Liste — Bauanregung (Entwurf)
 
 Ziel: Ordne zusammengehörige Dinge in einer semantischen Liste.
 

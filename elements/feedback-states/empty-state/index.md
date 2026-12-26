@@ -1,4 +1,4 @@
-# Empty State — Bauanregung (Entwurf)
+# Leerer Zustand — Bauanregung (Entwurf)
 
 Ziel: Erkläre einen leeren Zustand und zeige einen sinnvollen nächsten Schritt.
 

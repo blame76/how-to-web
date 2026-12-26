@@ -1,4 +1,4 @@
-# Help Text — Bauanregung (Entwurf)
+# Hilfetext — Bauanregung (Entwurf)
 
 Ziel: Erkläre Format, Umfang oder Konsequenz einer Eingabe vorab.
 

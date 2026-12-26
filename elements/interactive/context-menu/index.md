@@ -1,4 +1,4 @@
-# Context Menu — Bauanregung (Entwurf)
+# Kontextmenü — Bauanregung (Entwurf)
 
 Ziel: Zeige ortsbezogene Aktionen zu einem Objekt.
 

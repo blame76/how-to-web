@@ -1,4 +1,4 @@
-# Load More — Bauanregung (Entwurf)
+# Mehr laden — Bauanregung (Entwurf)
 
 Ziel: Lade zusätzliche Einträge bewusst auf Anforderung.
 

@@ -1,4 +1,4 @@
-# Icon — Bauanregung (Entwurf)
+# Symbol (Icon) — Bauanregung (Entwurf)
 
 Ziel: Ergänze Information mit einem klaren Symbol.
 

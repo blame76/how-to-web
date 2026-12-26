@@ -1,6 +1,6 @@
 {
   "id": "confirmation",
-  "label": "Destructive Confirmation",
+  "label": "Destruktive Bestätigung",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "dialog": {

@@ -1,4 +1,4 @@
-# Breadcrumb — Bauanregung (Entwurf)
+# Brotkrumennavigation — Bauanregung (Entwurf)
 
 Ziel: Zeige eine nachvollziehbare Seitenhierarchie und Elternziele.
 

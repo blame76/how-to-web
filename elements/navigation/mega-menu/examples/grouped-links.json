@@ -1,6 +1,6 @@
 {
   "id": "grouped-links",
-  "label": "Grouped Links",
+  "label": "Gruppierte Links",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "navigation": {

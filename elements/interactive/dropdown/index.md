@@ -1,4 +1,4 @@
-# Dropdown — Bauanregung (Entwurf)
+# Aufklappbare Auswahl — Bauanregung (Entwurf)
 
 Ziel: Blende eine begrenzte Auswahl ein, wenn sie benötigt wird.
 

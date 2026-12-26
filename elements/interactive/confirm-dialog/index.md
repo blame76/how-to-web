@@ -1,4 +1,4 @@
-# Confirmation Dialog — Bauanregung (Entwurf)
+# Bestätigungsdialog — Bauanregung (Entwurf)
 
 Ziel: Hole eine bewusste Entscheidung vor einer relevanten Änderung ein.
 

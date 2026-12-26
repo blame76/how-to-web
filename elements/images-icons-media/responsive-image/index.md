@@ -1,4 +1,4 @@
-# Responsive Image — Bauanregung (Entwurf)
+# Responsives Bild — Bauanregung (Entwurf)
 
 Ziel: Nutze geeignete Bildvarianten für unterschiedliche Darstellungsgrößen.
 

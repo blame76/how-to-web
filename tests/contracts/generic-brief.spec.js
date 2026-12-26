@@ -19,7 +19,7 @@ for(const entry of catalog.entries){
   test(entry.id+' generic brief preserves complete DNA and every acceptance criterion',async({page,request})=>{
     const dna=await (await request.get('/'+entry.reference+'build-dna.json')).json();
     await page.goto('/build/?id='+entry.id);
-    await expect(page.getByRole('button',{name:'Copy build brief'})).toBeEnabled();
+    await expect(page.getByRole('button',{name:'Bauanleitung kopieren'})).toBeEnabled();
     await expect(page.locator('#contract-title')).toHaveText(dna.title);
     await expect(page.locator('#contract-status')).toContainText(dna.status);
     const text=await page.locator('#brief').inputValue();
@@ -32,23 +32,23 @@ test('form submission preserves unknown decisions and does not invent backend gu
   await context.grantPermissions(['clipboard-read','clipboard-write']);
   await page.goto('/build/?id=form-submission');
   await expect(page.locator('#copy-brief')).toBeEnabled();
-  await page.getByLabel('What should people achieve?').fill('Contact a support team');
-  await page.getByLabel('Technology').selectOption('HTML, CSS and JavaScript');
+  await page.getByLabel('Was sollen Menschen erreichen?').fill('Contact a support team');
+  await page.getByLabel('Technik').selectOption('HTML, CSS und JavaScript');
   await page.locator('#contract-questions summary').click();
-  await page.getByLabel('Task decision: what the submission is meant to accomplish').fill('Send a message');
+  await page.getByLabel('Aufgabenentscheidung: Welches Ziel das Absenden erfüllen soll.').fill('Send a message');
   const download=page.waitForEvent('download');
-  await page.getByRole('button',{name:'Download JSON'}).click();
+  await page.getByRole('button',{name:'JSON herunterladen'}).click();
   const file=await download;
   const data=JSON.parse(fs.readFileSync(await file.path(),'utf8'));
   expect(data.decisions.goal).toBe('Contact a support team');
-  expect(data.decisions.answers.find(a=>a.question==='what the submission is meant to accomplish').answer).toBe('Send a message');
-  expect(data.decisions.unresolved).toContain('Retry decision: can the server detect or deduplicate repeated attempts');
+  expect(data.decisions.answers.find(a=>a.question==='Welches Ziel das Absenden erfüllen soll.').answer).toBe('Send a message');
+  expect(data.decisions.unresolved).toContain('Entscheidung zur Wiederholung: Kann der Server wiederholte Versuche erkennen oder deduplizieren?');
   expect(data.build_dna.id).toBe('form-submission');
-  await page.getByRole('button',{name:'Copy review brief'}).click();
-  await expect(page.locator('#review-status')).toContainText('Review brief copied');
-  expect(await page.evaluate(()=>navigator.clipboard.readText())).toContain('Unknown outcomes');
+  await page.getByRole('button',{name:'Prüfanleitung kopieren'}).click();
+  await expect(page.locator('#review-status')).toContainText('Prüfanleitung kopiert');
+  expect(await page.evaluate(()=>navigator.clipboard.readText())).toContain('Ungewisse Ergebnisse');
   await page.locator('#criterion-0').check();
-  await page.getByLabel('What do you want to build?').selectOption('dialog');
+  await page.getByLabel('Was möchtest du bauen?').selectOption('dialog');
   await expect(page.locator('#contract-title')).toHaveText('Dialog');
   await expect(page.locator('#goal')).toHaveValue('');
   await expect(page.locator('#criterion-0')).not.toBeChecked();
@@ -58,16 +58,16 @@ test('form submission preserves unknown decisions and does not invent backend gu
 });
 test('unknown, unavailable, or mismatched contracts cannot export',async({page})=>{
   await page.goto('/build/?id=not-an-id');
-  await expect(page.locator('#load-status')).toContainText('Unknown contract');
+  await expect(page.locator('#load-status')).toContainText('Unbekannter Vertrag');
   await expect(page.locator('#copy-brief')).toBeDisabled();
   await page.route('**/blocks/product-card/build-dna.json',route=>route.fulfill({status:503,body:'unavailable'}));
-  await page.getByLabel('What do you want to build?').selectOption('product-card');
-  await expect(page.locator('#load-status')).toContainText('Contract unavailable');
+  await page.getByLabel('Was möchtest du bauen?').selectOption('product-card');
+  await expect(page.locator('#load-status')).toContainText('Vertrag nicht verfügbar');
   await expect(page.locator('#copy-brief')).toBeDisabled();
   await page.unroute('**/blocks/product-card/build-dna.json');
   await page.route('**/elements/interactive/dialog/build-dna.json',route=>route.fulfill({status:200,json:{format:'how-to-web-build-dna',version:'0.1',id:'evil'}}));
-  await page.getByLabel('What do you want to build?').selectOption('dialog');
-  await expect(page.locator('#load-status')).toContainText('Contract unavailable');
+  await page.getByLabel('Was möchtest du bauen?').selectOption('dialog');
+  await expect(page.locator('#load-status')).toContainText('Vertrag nicht verfügbar');
   await expect(page.locator('#copy-brief')).toBeDisabled();
 });
 test('generic brief reflows with expanded decision fields at 320 CSS px and passes automated Axe A/AA checks',async({page})=>{

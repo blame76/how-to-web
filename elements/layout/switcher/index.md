@@ -1,4 +1,4 @@
-# Switcher — Bauanregung (Entwurf)
+# Flexibles Spaltenlayout — Bauanregung (Entwurf)
 
 Ziel: Wechsle ohne feste Gerätekategorie zwischen nebeneinander und untereinander.
 

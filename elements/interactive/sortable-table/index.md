@@ -1,4 +1,4 @@
-# Sortable Table — Bauanregung (Entwurf)
+# Sortierbare Tabelle — Bauanregung (Entwurf)
 
 Ziel: Ermögliche Sortierung bei sichtbarer Spalte und Richtung.
 

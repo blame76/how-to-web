@@ -5,27 +5,27 @@
   "variants": [
     {
       "id": "simple",
-      "label": "Simple",
+      "label": "Einfach",
       "description": "Wenige globale Links ohne Unterebenen; Narrow-State als ein einfaches Disclosure.",
       "example": "simple.html",
       "status": "ready"
     },
     {
       "id": "with-disclosures",
-      "label": "With Disclosures",
+      "label": "Mit Aufklappgruppen",
       "description": "Primäre Bereiche mit explizit aufklappbaren Linkgruppen; kein Hover-Zwang.",
       "example": "with-disclosures.html",
       "status": "ready"
     },
     {
       "id": "utility-plus-primary",
-      "label": "Utility + Primary",
+      "label": "Haupt- und Servicenavigation",
       "description": "Primäre Ziele und ergänzende Service-Links in klarer Hierarchie.",
       "example": "utility-plus-primary.html",
       "status": "ready"
     }
   ],
-  "responsive_rule": "Mobile is a responsive state of each variant, not a separate variant.",
+  "responsive_rule": "Mobil ist ein responsiver Zustand jeder Variante, keine eigene Variante.",
   "stage": {
     "manifest": "manifest.json",
     "autoload": true

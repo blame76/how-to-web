@@ -1,8 +1,8 @@
 [
   {
     "id": "button-group",
-    "title": "Button Group",
-    "intent": "Group related actions",
+    "title": "Schaltflächengruppe",
+    "intent": "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
     "purpose": "Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.",
     "guidance": "Jede Aktion bleibt eigenständig erreichbar; Gruppe ist nicht automatisch Toolbar mit Pfeiltastensteuerung.",
     "decision": "Welche Aktionen gehören zusammen, und welche ist primär?",
@@ -12,8 +12,8 @@
   },
   {
     "id": "button",
-    "title": "Button",
-    "intent": "Trigger a named action",
+    "title": "Schaltfläche",
+    "intent": "Löse eine klar benannte Handlung aus.",
     "purpose": "Löse eine klar benannte Handlung aus.",
     "guidance": "Für eine Aktion nativen Button, für Navigation Link. type bewusst setzen; Erfolg erst nach Ausführung melden.",
     "decision": "Was ändert die Aktion und welche Zustände sind nötig?",
@@ -23,8 +23,8 @@
   },
   {
     "id": "icon-button",
-    "title": "Icon Button",
-    "intent": "Trigger an action with a compact symbol",
+    "title": "Symbolschaltfläche",
+    "intent": "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
     "purpose": "Nutze ein Symbol nur mit eindeutigem Aktionsnamen.",
     "guidance": "Symbol ist dekorativ, der Button hat einen programmatischen Namen; ausreichend große Zielfläche und sichtbarer Fokus.",
     "decision": "Ist das Symbol ohne Text bekannt genug für die Zielgruppe?",
@@ -34,8 +34,8 @@
   },
   {
     "id": "icon-link",
-    "title": "Icon Link",
-    "intent": "Navigate with a compact symbol",
+    "title": "Symbol-Link",
+    "intent": "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
     "purpose": "Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.",
     "guidance": "Ein Link braucht echtes href; Symbol nicht als einziger zugänglicher Name.",
     "decision": "Welches Ziel öffnet sich und sollte es als sichtbarer Text angegeben werden?",
@@ -46,7 +46,7 @@
   {
     "id": "link",
     "title": "Link",
-    "intent": "Navigate to a meaningful destination",
+    "intent": "Führe zu einer anderen Seite oder einem Abschnitt.",
     "purpose": "Führe zu einer anderen Seite oder einem Abschnitt.",
     "guidance": "Echtes href, verständlicher Linktext und sichtbarer Fokus; keine Aktion mit Pseudolink ausführen.",
     "decision": "Welches Ziel ist stabil und öffnet es im selben Kontext?",
@@ -56,8 +56,8 @@
   },
   {
     "id": "split-button",
-    "title": "Split Button",
-    "intent": "Offer a primary action plus alternatives",
+    "title": "Geteilte Schaltfläche",
+    "intent": "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
     "purpose": "Zeige eine Hauptaktion und weitere verwandte Möglichkeiten getrennt.",
     "guidance": "Zwei eigenständig benannte Auslöser; zusätzliche Aktionen nicht mit der Hauptaktion verwechseln.",
     "decision": "Welche Aktion ist Standard, und sind Alternativen wirklich nötig?",

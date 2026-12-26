@@ -2,17 +2,17 @@
   "examples": [
     {
       "id": "free-text",
-      "label": "Free Text Suggestions",
+      "label": "Freie Texteingabe",
       "file": "free-text.html"
     },
     {
       "id": "restricted",
-      "label": "Restricted Selection",
+      "label": "Eingeschränkte Auswahl",
       "file": "restricted.html"
     },
     {
       "id": "rich-suggestions",
-      "label": "Rich Suggestions",
+      "label": "Erweiterte Vorschläge",
       "file": "rich-suggestions.html"
     }
   ]

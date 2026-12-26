@@ -3,9 +3,9 @@
   "version": "0.1",
   "id": "form-submission",
   "kind": "pattern",
-  "title": "Form Submission",
+  "title": "Formulare absenden",
   "status": "ready-for-review",
-  "purpose": "Carry a user's form input from submit intent to a clear outcome while preserving correctable input, distinguishing user-correctable errors from service failures, and defining safe recovery when the outcome is uncertain.",
+  "purpose": "Führe Formulareingaben vom Absendevorhaben zu einem klaren Ergebnis, bewahre korrigierbare Eingaben, unterscheide durch Menschen behebbare Fehler von Dienstfehlern und definiere sichere Wiederherstellung bei ungewissem Ergebnis.",
   "reconstruction_priority": [
     "purpose",
     "task_contract",
@@ -19,144 +19,144 @@
     "visual"
   ],
   "learning_contract": {
-    "false_simplification": "A form submission is not finished when a submit button was clicked or a request was sent.",
+    "false_simplification": "Ein Formular-Absendevorgang ist nicht abgeschlossen, sobald eine Schaltfläche geklickt oder eine Anfrage gesendet wurde.",
     "reader_should_understand": [
-      "validation failure and submission failure are different problems",
-      "a successful technical response still needs a clear user-visible completion state",
-      "entered data should normally survive recoverable errors",
-      "retry can be unsafe when the first submission may already have been processed",
-      "asynchronous submission adds states that native browser navigation may otherwise handle"
+      "Validierungsfehler und Absendeprobleme sind verschiedene Fehlerarten.",
+      "Eine technisch erfolgreiche Antwort benötigt weiterhin einen klaren sichtbaren Abschlusszustand für Menschen.",
+      "Eingegebene Daten sollten bei behebbaren Fehlern normalerweise erhalten bleiben.",
+      "Eine Wiederholung kann unsicher sein, wenn der erste Vorgang bereits verarbeitet worden sein könnte.",
+      "Asynchrones Absenden fügt Zustände hinzu, die sonst native Browsernavigation behandeln kann."
     ]
   },
   "task_contract": {
     "required_decisions": [
-      "what the submission is meant to accomplish",
-      "whether the action changes server-side state",
-      "what counts as successful completion for the user",
-      "how serious duplicate processing would be"
+      "Welches Ziel das Absenden erfüllen soll.",
+      "Ob die Aktion serverseitigen Zustand verändert.",
+      "Was für den Nutzer als erfolgreicher Abschluss gilt.",
+      "Wie gravierend doppelte Verarbeitung wäre."
     ],
-    "rule": "Choose transport and recovery behavior from the task consequences, not from visual preference."
+    "rule": "Wähle Transport und Wiederherstellungsverhalten nach den Aufgabenfolgen, nicht nach visuellen Vorlieben."
   },
   "data_contract": {
     "required": [
-      "fields actually needed to complete the task",
-      "which fields are required",
-      "server-side validation rules",
-      "how submitted values are encoded"
+      "Felder, die tatsächlich zur Aufgabenerfüllung erforderlich sind.",
+      "Welche Felder Pflichtfelder sind.",
+      "Serverseitige Validierungsregeln",
+      "Wie übermittelte Werte kodiert werden."
     ],
     "optional": [
-      "client-side validation hints",
-      "autocomplete/input-purpose metadata",
-      "file upload requirements",
-      "sensitive-data handling rules"
+      "Clientseitige Validierungshinweise",
+      "Metadaten zu autocomplete und Eingabezweck",
+      "Anforderungen zum Datei-Upload",
+      "Regeln zum Umgang mit sensiblen Daten"
     ],
     "minimize": true,
-    "rule": "Request only data needed for the task. Visible fields and actually submitted values must not be assumed to be identical."
+    "rule": "Fordere nur die für die Aufgabe benötigten Daten an. Sichtbare Felder und tatsächlich übermittelte Werte dürfen nicht als identisch angenommen werden."
   },
   "flow_contract": {
     "states": [
       {
         "id": "editing",
-        "meaning": "The user is entering or correcting data."
+        "meaning": "Der Nutzer gibt Daten ein oder korrigiert sie."
       },
       {
         "id": "invalid",
-        "meaning": "The submission cannot continue because user-correctable input is missing or invalid."
+        "meaning": "Der Absendevorgang kann nicht fortgesetzt werden, weil korrigierbare Eingaben fehlen oder ungültig sind."
       },
       {
         "id": "submitting",
-        "meaning": "A valid submission has been initiated and its outcome is not yet known."
+        "meaning": "Ein gültiger Absendevorgang wurde gestartet, sein Ergebnis ist noch nicht bekannt."
       },
       {
         "id": "success",
-        "meaning": "The task completed and the user receives clear confirmation."
+        "meaning": "Die Aufgabe ist abgeschlossen und der Nutzer erhält eine klare Bestätigung."
       },
       {
         "id": "validation_error",
-        "meaning": "The server rejected one or more submitted values and the user can correct them."
+        "meaning": "Der Server hat einen oder mehrere übermittelte Werte abgelehnt und der Nutzer kann sie korrigieren."
       },
       {
         "id": "submission_error",
-        "meaning": "The service could not complete the task for a technical or service reason."
+        "meaning": "Der Dienst konnte die Aufgabe aus technischen oder dienstbezogenen Gründen nicht abschließen."
       },
       {
         "id": "outcome_unknown",
-        "meaning": "The client cannot safely determine whether the server completed the action."
+        "meaning": "Der Client kann nicht sicher feststellen, ob der Server die Aktion abgeschlossen hat."
       }
     ],
     "transitions": [
-      "editing -> invalid when client-side checks intentionally block submission",
-      "editing -> submitting when submission begins",
-      "submitting -> success when completion is known",
-      "submitting -> validation_error when the server returns correctable input errors",
-      "submitting -> submission_error when the operation is known not to have completed",
-      "submitting -> outcome_unknown when the client loses certainty about whether the operation completed",
-      "invalid -> editing after correction begins",
-      "validation_error -> editing with entered values preserved",
-      "submission_error -> submitting only when retry is explicitly safe",
-      "outcome_unknown -> domain-specific recovery; do not assume blind retry is safe"
+      "editing -> invalid, wenn clientseitige Prüfungen das Absenden bewusst blockieren.",
+      "editing -> submitting, wenn das Absenden beginnt.",
+      "submitting -> success, wenn der Abschluss bekannt ist.",
+      "submitting -> validation_error, wenn der Server korrigierbare Eingabefehler meldet.",
+      "submitting -> submission_error, wenn bekannt ist, dass der Vorgang nicht abgeschlossen wurde.",
+      "submitting -> outcome_unknown, wenn der Client den Abschluss nicht mehr sicher feststellen kann.",
+      "invalid -> editing, sobald die Korrektur beginnt.",
+      "validation_error -> editing, mit erhaltenen Eingabewerten.",
+      "submission_error -> submitting, nur wenn Wiederholung ausdrücklich sicher ist.",
+      "outcome_unknown -> fachspezifische Wiederherstellung; blinde Wiederholung nicht als sicher annehmen."
     ],
-    "invariant": "Every terminal or blocking state must tell the user what is known and what they can do next."
+    "invariant": "Jeder abschließende oder blockierende Zustand muss vermitteln, was bekannt ist und was als Nächstes getan werden kann."
   },
   "validation_contract": {
     "client_side": {
-      "role": "early user feedback and optional prevention of obviously invalid submission",
+      "role": "Frühzeitige Rückmeldung und optionale Verhinderung offensichtlich ungültigen Absendens.",
       "authoritative": false,
-      "strategy": "native HTML constraints, controlled validation, or enhanced validation are product/platform decisions"
+      "strategy": "Native HTML-Beschränkungen, gesteuerte oder erweiterte Validierung sind Produkt-/Plattformentscheidungen."
     },
     "server_side": {
       "required": true,
       "authoritative": true,
-      "rule": "Server-side validation remains required even when the browser validates first."
+      "rule": "Serverseitige Validierung bleibt erforderlich, selbst wenn der Browser zuerst prüft."
     },
     "error_requirements": [
-      "identify the affected field or problem",
-      "describe the problem in text",
-      "provide a clear correction path",
-      "define focus/navigation behavior",
-      "preserve entered values unless there is a specific reason not to"
+      "Betroffenes Feld oder Problem identifizieren.",
+      "Problem in Text beschreiben.",
+      "Klaren Korrekturweg anbieten.",
+      "Fokus-/Navigationsverhalten definieren.",
+      "Eingabewerte erhalten, sofern kein konkreter Grund dagegen spricht."
     ],
-    "timing_rule": "Do not assume validation must run on every blur or keystroke; choose timing deliberately."
+    "timing_rule": "Gehe nicht davon aus, dass Validierung bei jedem Fokusverlust oder Tastendruck erfolgen muss; wähle den Zeitpunkt bewusst."
   },
   "submission_contract": {
     "method_decision": {
-      "get": "Prefer for retrieval/search-like tasks without intended side effects.",
-      "post": "Use for typical state-changing submissions; treat duplicate/retry behavior explicitly."
+      "get": "Bevorzugt für Abruf-/Suchaufgaben ohne beabsichtigte Nebenwirkungen.",
+      "post": "Für typische zustandsändernde Vorgänge verwenden; Mehrfachverarbeitung und Wiederholung ausdrücklich behandeln."
     },
-    "baseline": "Native HTML form submission is the baseline when the task allows it.",
-    "progressive_enhancement": "Asynchronous submission may enhance the flow, but it must preserve the same task, validation, response, retry and accessibility contracts.",
-    "submitter": "When a form has multiple submit controls, the actual submitter and its semantics are part of the contract.",
+    "baseline": "Natives HTML-Absenden ist die Grundlage, wenn die Aufgabe dies erlaubt.",
+    "progressive_enhancement": "Asynchrones Absenden kann den Ablauf verbessern, muss aber dieselben Aufgaben-, Validierungs-, Antwort-, Wiederholungs- und Barrierefreiheitsverträge erhalten.",
+    "submitter": "Bei mehreren Absendeelementen sind der tatsächliche Auslöser und dessen Semantik Teil des Vertrags.",
     "pending": {
       "required_for_async": true,
-      "rule": "Communicate that work is in progress and prevent accidental duplicate intent without indiscriminately disabling controls whose values or focus behavior are still needed.",
-      "focus_rule": "Prevent duplicate intent without causing avoidable focus loss. If a focused submit control remains discoverable via aria-disabled, suppress repeated activation in application logic.",
-      "editing_rule": "Define whether fields may change while a request is in flight. The visible form must not imply that post-submit edits alter an already-created request payload unless the implementation actually supports that behavior.",
-      "request_snapshot": "Values and submitter semantics that define the in-flight request are fixed at submit intent unless the target system explicitly models cancellation or mutation."
+      "rule": "Kommuniziere die laufende Verarbeitung und verhindere versehentliche Mehrfachauslösung, ohne wahllos Bedienelemente zu deaktivieren, deren Werte oder Fokusverhalten noch benötigt werden.",
+      "focus_rule": "Verhindere Mehrfachauslösung ohne vermeidbaren Fokusverlust. Bleibt ein fokussiertes Absendeelement über aria-disabled auffindbar, unterbinde erneute Aktivierung in der Anwendungslogik.",
+      "editing_rule": "Definiere, ob Felder während einer laufenden Anfrage verändert werden dürfen. Das sichtbare Formular darf nicht suggerieren, dass nachträgliche Änderungen eine bereits erzeugte Anfrage verändern, außer die Implementierung unterstützt dies tatsächlich.",
+      "request_snapshot": "Werte und Auslösersemantik, die die laufende Anfrage bestimmen, werden beim Absendevorhaben festgelegt, außer das Zielsystem modelliert ausdrücklich Abbruch oder Veränderung."
     }
   },
   "response_contract": {
     "success": {
       "required": true,
-      "rule": "Confirm completion in terms the user understands; an HTTP success status alone is not the user outcome."
+      "rule": "Bestätige den Abschluss in verständlichen Begriffen; ein HTTP-Erfolgsstatus allein ist nicht das Nutzerergebnis."
     },
     "validation_error": {
-      "recovery": "Return the user to correction with entered values preserved and affected inputs identifiable."
+      "recovery": "Führe zur Korrektur zurück, erhalte Eingabewerte und mache betroffene Eingaben erkennbar."
     },
     "submission_error": {
-      "recovery": "Explain that the service could not complete the task and offer only recovery actions known to be safe."
+      "recovery": "Erkläre, dass der Dienst die Aufgabe nicht abschließen konnte, und biete nur bekanntermaßen sichere Wiederherstellungsaktionen an."
     },
     "outcome_unknown": {
-      "recovery": "State uncertainty honestly and provide a domain-appropriate way to verify, wait, return, or retry only when safe."
+      "recovery": "Benenne Ungewissheit ehrlich und biete einen fachlich angemessenen Weg zum Prüfen, Warten, Zurückkehren oder gegebenenfalls sicheren Wiederholen."
     },
-    "server_rendered_baseline": "A POST followed by redirect to a confirmation GET is one established implementation, not a universal requirement."
+    "server_rendered_baseline": "Ein POST mit anschließender Weiterleitung auf eine Bestätigungs-GET-Seite ist eine etablierte Implementierung, keine universelle Pflicht."
   },
   "retry_contract": {
     "required_decisions": [
-      "can the same submission be processed twice without harm",
-      "can the server detect or deduplicate repeated attempts",
-      "what the user should do after an ambiguous network outcome"
+      "Kann derselbe Absendevorgang zweimal ohne Schaden verarbeitet werden?",
+      "Kann der Server wiederholte Versuche erkennen oder deduplizieren?",
+      "Was soll der Nutzer nach einem mehrdeutigen Netzwerkergebnis tun?"
     ],
-    "rule": "Do not promise that disabling a button makes a non-idempotent submission safe from duplicates.",
+    "rule": "Versprich nicht, dass die Deaktivierung einer Schaltfläche einen nicht idempotenten Absendevorgang vor Duplikaten schützt.",
     "automatic_retry_default": false
   },
   "accessibility": {
@@ -169,16 +169,16 @@
     "entered_values_preserved_on_recoverable_error": true,
     "zoom_test_percent": 200,
     "minimum_test_viewport_css_px": 320,
-    "pending_focus_behavior": "Pending-state duplicate prevention should avoid unnecessary focus loss."
+    "pending_focus_behavior": "Vermeidung von Mehrfachauslösung während laufender Verarbeitung sollte unnötigen Fokusverlust vermeiden."
   },
   "security_contract": {
     "server_validation": true,
     "state_change_via_get": false,
-    "csrf": "Required when applicable to authenticated state-changing browser requests; use the target application's established protection.",
-    "sensitive_data": "Do not expose or retain sensitive values beyond the task's actual need."
+    "csrf": "Erforderlich, wenn auf authentifizierte zustandsändernde Browseranfragen anwendbar; verwende den etablierten Schutz der Zielanwendung.",
+    "sensitive_data": "Lege sensible Werte nicht über den tatsächlichen Aufgabenbedarf hinaus offen und speichere sie nicht länger als nötig."
   },
   "visual": {
-    "priority": "communicate task state and next action before decoration",
+    "priority": "Aufgabenzustand und nächste Aktion vor Dekoration kommunizieren.",
     "adaptable_tokens": [
       "color",
       "typeface",
@@ -189,82 +189,82 @@
       "layout"
     ],
     "preserve": [
-      "clear distinction between input problems and service problems",
-      "visible progress for asynchronous submission",
-      "clear completion feedback",
-      "clear recovery action"
+      "Klare Unterscheidung zwischen Eingabeproblemen und Dienstproblemen",
+      "Sichtbarer Fortschritt beim asynchronen Absenden",
+      "Klare Abschlussrückmeldung",
+      "Klare Wiederherstellungsaktion"
     ]
   },
   "constraints": [
-    "Do not treat client-side validation as authoritative security or data-integrity validation.",
-    "Do not clear entered values after a recoverable validation or service error without a task-specific reason.",
-    "Do not present a service outage as if the user entered a field incorrectly.",
-    "Do not present a request with an unknown outcome as definitely failed.",
-    "Do not automatically retry a state-changing submission unless the contract makes retry safe.",
-    "Do not assume fetch rejection represents all HTTP error responses; HTTP status must be evaluated.",
-    "Do not disable all form controls during asynchronous submission without considering submitted values and focus behavior.",
-    "Do not let fields edited after submit appear to modify an already-created in-flight request unless that behavior is explicitly supported.",
-    "Do not change server-side state through GET.",
-    "Do not invent CSRF, idempotency or backend APIs absent from the target system."
+    "Behandle clientseitige Validierung nicht als maßgebliche Sicherheits- oder Datenintegritätsprüfung.",
+    "Lösche eingegebene Werte nach einem behebbaren Validierungs- oder Dienstfehler nicht ohne aufgabenspezifischen Grund.",
+    "Stelle einen Dienstausfall nicht so dar, als hätte jemand ein Feld falsch ausgefüllt.",
+    "Stelle eine Anfrage mit ungewissem Ausgang nicht als definitiv fehlgeschlagen dar.",
+    "Wiederhole einen zustandsändernden Absendevorgang nicht automatisch, außer der Vertrag macht die Wiederholung sicher.",
+    "Gehe nicht davon aus, dass eine fetch-Ablehnung alle HTTP-Fehlerantworten erfasst; prüfe den HTTP-Status.",
+    "Deaktiviere bei asynchronem Absenden nicht alle Formularfelder, ohne übermittelte Werte und Fokusverhalten zu berücksichtigen.",
+    "Lass nach dem Absenden bearbeitete Felder nicht so erscheinen, als würden sie eine bereits erzeugte laufende Anfrage verändern, sofern dieses Verhalten nicht ausdrücklich unterstützt wird.",
+    "Verändere keinen serverseitigen Zustand über GET.",
+    "Erfinde keine CSRF-, Idempotenz- oder Backend-Schnittstellen, die im Zielsystem fehlen."
   ],
   "adaptation_contract": {
     "may_change": [
       "framework",
-      "template language",
-      "CSS architecture",
-      "transport implementation",
-      "server framework",
-      "visual tokens",
-      "whether success is a new page or in-page state"
+      "Vorlagensprache",
+      "CSS-Architektur",
+      "Transportimplementierung",
+      "Server-Framework",
+      "Gestaltungsvariablen",
+      "Ob Erfolg eine neue Seite oder einen Zustand auf derselben Seite bedeutet."
     ],
     "must_preserve": [
       "purpose",
-      "task consequences",
-      "flow states relevant to the task",
-      "distinction between validation and submission errors",
-      "authoritative server validation",
-      "entered-value preservation on recoverable error",
-      "user-visible success",
-      "retry/duplicate policy",
-      "honest handling of unknown outcomes",
-      "accessibility contract"
+      "Aufgabenfolgen",
+      "Für die Aufgabe relevante Ablaufzustände",
+      "Unterscheidung zwischen Validierungs- und Absendeproblemen",
+      "Maßgebliche serverseitige Validierung",
+      "Erhalten der Eingabewerte bei behebbaren Fehlern",
+      "Sichtbarer Erfolg für den Nutzer",
+      "Wiederholungs-/Duplikatregeln",
+      "Ehrlicher Umgang mit ungewissen Ergebnissen",
+      "Barrierefreiheitsvertrag"
     ]
   },
   "agent_contract": {
-    "instruction": "Reconstruct the submission flow from this Build DNA, not from the demo form markup. First determine the task, side effects, validation authority, response classes and retry safety. Ask for missing backend or domain decisions instead of inventing them.",
-    "when_conflicting": "Task consequences, flow/recovery rules, constraints and accessibility override visual resemblance or convenience.",
-    "output_expectation": "A complete form-submission flow appropriate to the target stack, including explicit error, success and retry behavior plus unresolved backend/domain decisions.",
+    "instruction": "Rekonstruiere den Absendeablauf anhand dieser Build DNA, nicht anhand des Beispiel-Formularcodes. Kläre zuerst Aufgabe, Nebenwirkungen, maßgebliche Validierung, Antwortklassen und Sicherheit einer Wiederholung. Frage nach fehlenden Backend- oder Fachentscheidungen, statt sie zu erfinden.",
+    "when_conflicting": "Aufgabenfolgen, Ablauf- und Wiederherstellungsregeln, Einschränkungen und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit oder Bequemlichkeit.",
+    "output_expectation": "Ein vollständiger Absendeablauf für die Zieltechnik einschließlich ausdrücklichem Fehler-, Erfolgs- und Wiederholungsverhalten plus offenen Backend- und Fachentscheidungen.",
     "request_examples": [
       {
         "id": "generic-flow",
-        "intent": "Design or implement a complete form-submission lifecycle.",
-        "prompt": "Baue den Submission-Flow nach https://blame76.github.io/how-to-web/patterns/form-submission/ und nutze die Build DNA als Vertrag. Definiere Erfolg, Validierungsfehler, Servicefehler und Retry-Verhalten explizit."
+        "intent": "Entwirf oder implementiere einen vollständigen Formular-Absendeablauf.",
+        "prompt": "Baue den Absendeablauf nach https://blame76.github.io/how-to-web/patterns/form-submission/ und nutze die Build DNA als Vertrag. Definiere Erfolg, Validierungsfehler, Servicefehler und Wiederholungs-Verhalten explizit."
       },
       {
         "id": "existing-form-review",
-        "intent": "Review an existing form for missing submission states and recovery.",
-        "prompt": "Prüfe mein bestehendes Formular gegen die how-to-web Form-Submission-Build-DNA. Liste fehlende Zustände, Fehlerwege, Recovery- und Retry-Entscheidungen auf, bevor du Code änderst."
+        "intent": "Prüfe ein bestehendes Formular auf fehlende Absendezustände und Wiederherstellung.",
+        "prompt": "Prüfe mein bestehendes Formular gegen die how-to-web Build DNA zum Formularabsenden. Liste fehlende Zustände, Fehlerwege, Wiederherstellungs- und Wiederholungs-Entscheidungen auf, bevor du Code änderst."
       },
       {
         "id": "async-enhancement",
-        "intent": "Enhance a native form with asynchronous submission without losing the baseline contract.",
-        "prompt": "Erweitere mein natives Formular um asynchrones Senden. Bewahre den bestehenden Submission-Vertrag und definiere Pending, HTTP-Fehler, Network Failure, Erfolg und sicheren Retry."
+        "intent": "Erweitere ein natives Formular um asynchrones Absenden, ohne den grundlegenden Vertrag zu verlieren.",
+        "prompt": "Erweitere mein natives Formular um asynchrones Senden. Bewahre den bestehenden Absendevertrag und definiere laufende Verarbeitung, HTTP-Fehler, Netzwerkfehler, Erfolg und sicheren Wiederholungs."
       }
     ]
   },
   "acceptance": [
-    "The task and side effects of submission are explicit.",
-    "User-correctable validation errors are distinguishable from service failures.",
-    "Server-side validation remains authoritative.",
-    "Recoverable errors preserve entered values.",
-    "Asynchronous submission exposes a clear pending state without losing required submitted data.",
-    "Pending-state duplicate prevention does not discard required form values or cause avoidable focus loss.",
-    "The pending UI does not create ambiguity between the visible field values and the request that is already in flight.",
-    "Success is communicated as task completion, not merely as a transport status.",
-    "Unknown outcomes are not falsely described as definite failure.",
-    "Retry behavior is explicit and automatic retry is not assumed safe for state-changing submissions.",
-    "Dynamic status changes are accessible without unnecessary focus theft.",
-    "The flow remains understandable at 320 CSS px and 200% zoom."
+    "Aufgabe und Nebenwirkungen des Absendens sind ausdrücklich benannt.",
+    "Durch Menschen korrigierbare Validierungsfehler sind von Dienstfehlern unterscheidbar.",
+    "Serverseitige Validierung bleibt maßgeblich.",
+    "Bei behebbaren Fehlern bleiben eingegebene Werte erhalten.",
+    "Asynchrones Absenden zeigt einen klaren laufenden Zustand, ohne benötigte übermittelte Daten zu verlieren.",
+    "Vermeidung von Mehrfachauslösung während der Verarbeitung verwirft keine benötigten Formularwerte und verursacht keinen vermeidbaren Fokusverlust.",
+    "Die Oberfläche während der Verarbeitung erzeugt keine Mehrdeutigkeit zwischen sichtbaren Feldwerten und der bereits laufenden Anfrage.",
+    "Erfolg wird als abgeschlossene Aufgabe kommuniziert, nicht bloß als Transportstatus.",
+    "Ungewisse Ergebnisse werden nicht fälschlich als definitiver Fehlschlag beschrieben.",
+    "Wiederholungsverhalten ist ausdrücklich festgelegt; automatische Wiederholung wird für zustandsänderndes Absenden nicht als sicher vorausgesetzt.",
+    "Dynamische Statusänderungen sind barrierefrei zugänglich, ohne unnötig den Fokus zu verschieben.",
+    "Der Ablauf bleibt bei 320 CSS-Pixeln und 200 % Zoom verständlich."
   ],
   "public": {
     "human_page": "./",
@@ -279,7 +279,7 @@
       "id": "contact-message",
       "human": "./examples/contact-message.html",
       "data": "./examples/contact-message.json",
-      "note": "A deliberately ordinary contact form used only to demonstrate the generic submission lifecycle."
+      "note": "Bewusst gewöhnliches Kontaktformular ausschließlich zur Veranschaulichung des allgemeinen Absendeablaufs."
     }
   ]
 }

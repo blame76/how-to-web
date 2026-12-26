@@ -1,4 +1,4 @@
-# Split Layout — Bauanregung (Entwurf)
+# Geteiltes Layout — Bauanregung (Entwurf)
 
 Ziel: Stelle zwei inhaltlich verbundene Bereiche gegenüber.
 

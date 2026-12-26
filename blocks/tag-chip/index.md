@@ -1,4 +1,4 @@
-# Tag / Chip — Bauanregung (Entwurf)
+# Schlagwort — Bauanregung (Entwurf)
 
 Ziel: Ordne Inhalte nach nachvollziehbaren Kategorien ein.
 

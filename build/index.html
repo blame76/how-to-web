@@ -1,66 +1,66 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Build &amp; review brief — how-to-web</title>
-  <meta name="description" content="Build and review web functionality with the full, portable Build DNA and your own requirements.">
+  <title>Bau- und Prüfanleitung — how-to-web</title>
+  <meta name="description" content="Webfunktionen mit der vollständigen übertragbaren Build DNA und deinen Anforderungen bauen und prüfen.">
   <link rel="stylesheet" href="../assets/workbench.css">
-  <link rel="alternate" type="application/json" href="../catalog.json" title="Machine-readable contract catalog">
+  <link rel="alternate" type="application/json" href="../catalog.json" title="Maschinenlesbarer Vertragskatalog">
   <script type="module" src="brief.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="shell"><a class="brand" href="../">how-to-web.</a><nav class="nav" aria-label="Main"><a href="../#catalog">Browse</a><a href="../#previews">Examples</a><a href="../catalog.json">Catalog JSON</a></nav></div></header>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="shell"><a class="brand" href="../">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="../#catalog">Bibliothek</a><a href="../#previews">Beispiele</a><a href="../catalog.json">Katalog (JSON)</a></nav></div></header>
 <main id="main" class="shell">
-  <section class="hero"><h1>Tell your AI what to build.</h1><p class="lede">Choose a web feature, explain your actual goal, and export a complete build and review brief. No account or model required.</p></section>
-  <noscript><p class="note">JavaScript is required for this export tool. The <a href="../catalog.json">machine-readable catalog</a> and <a href="../#catalog">reference pages</a> remain available.</p></noscript>
+  <section class="hero"><h1>Sag deiner KI, was sie bauen soll.</h1><p class="lede">Wähle eine Webfunktion, beschreibe dein tatsächliches Ziel und exportiere eine vollständige Bau- und Prüfanleitung. Ohne Konto oder bestimmtes KI-Modell.</p></section>
+  <noscript><p class="note">Dieses Exportwerkzeug benötigt JavaScript. Der <a href="../catalog.json">maschinenlesbare Katalog</a> und die <a href="../#catalog">Referenzseiten</a> bleiben verfügbar.</p></noscript>
   <section class="section" aria-labelledby="selection-title">
-    <h2 id="selection-title">1. Choose a contract</h2>
+    <h2 id="selection-title">1. Vertrag auswählen</h2>
     <div class="surface">
-      <div class="field"><label for="contract-select">What do you want to build?</label><select id="contract-select" disabled><option value="">Select a building block</option></select></div>
-      <p class="status" role="status" id="load-status">Loading catalog…</p>
+      <div class="field"><label for="contract-select">Was möchtest du bauen?</label><select id="contract-select" disabled><option value="">Baustein auswählen</option></select></div>
+      <p class="status" role="status" id="load-status">Katalog wird geladen …</p>
       <div id="contract-summary" hidden>
         <h3 id="contract-title"></h3><p id="contract-purpose"></p>
         <p id="contract-status" class="note"></p>
-        <div class="row"><a class="button" id="reference-link" href="../#catalog">Read reference</a><a class="button" id="contract-link" href="../catalog.json">Canonical JSON</a><a class="button primary" id="specialized-link" href="../build/product-card/" hidden>Open specialised builder</a></div>
+        <div class="row"><a class="button" id="reference-link" href="../#catalog">Referenz lesen</a><a class="button" id="contract-link" href="../catalog.json">Verbindliches JSON</a><a class="button primary" id="specialized-link" href="../build/product-card/" hidden>Spezialkonfigurator öffnen</a></div>
       </div>
     </div>
   </section>
   <section class="section" aria-labelledby="decisions-title" id="decisions" hidden>
-    <h2 id="decisions-title">2. Make your decisions</h2>
+    <h2 id="decisions-title">2. Entscheidungen treffen</h2>
     <form class="surface" id="decision-form">
-      <div class="field"><label for="goal">What should people achieve?</label><textarea id="goal" maxlength="1600" rows="3" placeholder="Describe the real task, not just how it looks."></textarea></div>
-      <div class="field"><label for="technology">Technology</label>
-        <select id="technology"><option value="">Not decided — ask before choosing</option><option>Use my existing project and inspect its stack</option><option>HTML, CSS and JavaScript</option><option>React</option><option>Vue</option><option>PHP / server-rendered templates</option><option>Magento 2</option><option>Shopware</option><option>Other — specify in context</option></select>
+      <div class="field"><label for="goal">Was sollen Menschen erreichen?</label><textarea id="goal" maxlength="1600" rows="3" placeholder="Beschreibe die tatsächliche Aufgabe, nicht nur das Aussehen."></textarea></div>
+      <div class="field"><label for="technology">Technik</label>
+        <select id="technology"><option value="">Noch offen – vor der Auswahl nachfragen</option><option>Mein bestehendes Projekt und dessen Technik berücksichtigen</option><option>HTML, CSS und JavaScript</option><option>React</option><option>Vue</option><option>PHP / serverseitige Vorlagen</option><option>Magento 2</option><option>Shopware</option><option>Andere – im Kontext angeben</option></select>
       </div>
-      <div class="field"><label for="context">Project context (optional)</label><textarea id="context" maxlength="2400" rows="4" placeholder="Supply actual requirements, not credentials or private data."></textarea></div>
-      <details id="contract-questions"><summary>Contract-specific questions and required data</summary>
-        <p>These are taken directly from the selected contract. Leave an answer blank if you do not know it. Unanswered questions travel with the brief as open decisions; do not invent answers.</p>
+      <div class="field"><label for="context">Projektkontext (optional)</label><textarea id="context" maxlength="2400" rows="4" placeholder="Gib tatsächliche Anforderungen an, keine Zugangsdaten oder privaten Daten."></textarea></div>
+      <details id="contract-questions"><summary>Vertragsspezifische Fragen und benötigte Daten</summary>
+        <p>Diese Fragen stammen direkt aus dem ausgewählten Vertrag. Lass Antworten frei, wenn du sie nicht kennst. Offene Entscheidungen werden mit exportiert; erfinde keine Antworten.</p>
         <div id="question-list"></div>
       </details>
       <p id="open-decisions" class="status" role="status"></p>
-      <p class="muted">All inputs stay in this page until you explicitly copy or download the brief. No backend requests are made for your answers.</p>
+      <p class="muted">Alle Eingaben bleiben auf dieser Seite, bis du die Anleitung kopierst oder herunterlädst. Deine Antworten werden nicht an einen Server übertragen.</p>
     </form>
   </section>
   <section class="section" aria-labelledby="export-title">
-    <h2 id="export-title">3. Export your build brief</h2>
+    <h2 id="export-title">3. Bauanleitung exportieren</h2>
     <div class="surface">
-      <label for="brief">Full offline-capable build brief</label>
-      <textarea class="output" id="brief" readonly spellcheck="false">Select a contract to generate a brief.</textarea>
-      <div class="row"><button id="copy-brief" type="button" class="primary" disabled>Copy build brief</button><button id="download-brief" type="button" disabled>Download Markdown</button><button id="download-json" type="button" disabled>Download JSON</button></div>
+      <label for="brief">Vollständige offline nutzbare Bauanleitung</label>
+      <textarea class="output" id="brief" readonly spellcheck="false">Wähle einen Vertrag, um eine Anleitung zu erstellen.</textarea>
+      <div class="row"><button id="copy-brief" type="button" class="primary" disabled>Bauanleitung kopieren</button><button id="download-brief" type="button" disabled>Markdown herunterladen</button><button id="download-json" type="button" disabled>JSON herunterladen</button></div>
       <p id="export-status" class="status" role="status"></p>
     </div>
   </section>
   <section class="section" aria-labelledby="review-title">
-    <h2 id="review-title">4. Review the result</h2>
+    <h2 id="review-title">4. Ergebnis prüfen</h2>
     <div class="surface">
-      <p>Check the implementation, not just an image. Automated tests and human judgement are separate.</p>
-      <div id="review-checklist" class="checklist"><p>Select a contract to see its acceptance criteria.</p></div>
+      <p>Prüfe die Umsetzung, nicht nur ein Bild. Automatische Tests und menschliche Beurteilung bleiben getrennt.</p>
+      <div id="review-checklist" class="checklist"><p>Wähle einen Vertrag, um seine Abnahmekriterien zu sehen.</p></div>
       <p id="review-status" class="status" role="status"></p>
-      <div class="row"><button id="copy-review" type="button" disabled>Copy review brief</button><button id="download-review" type="button" disabled>Download review brief</button><button id="reset-review" type="button" disabled>Reset checks</button></div>
-      <div id="review-fallback" class="field" hidden><label for="review-text">Review brief (manual copy)</label><textarea id="review-text" class="output" readonly></textarea></div>
+      <div class="row"><button id="copy-review" type="button" disabled>Prüfanleitung kopieren</button><button id="download-review" type="button" disabled>Prüfanleitung herunterladen</button><button id="reset-review" type="button" disabled>Prüfungen zurücksetzen</button></div>
+      <div id="review-fallback" class="field" hidden><label for="review-text">Prüfanleitung (manuell kopieren)</label><textarea id="review-text" class="output" readonly></textarea></div>
     </div>
   </section>
 </main>
-<footer class="shell footer"><span>how-to-web · MIT</span><div class="row"><a href="../catalog.json">For machines</a><a href="../#catalog">Browse the library</a></div></footer>
+<footer class="shell footer"><span>how-to-web · MIT</span><div class="row"><a href="../catalog.json">Für Maschinen</a><a href="../#catalog">Bibliothek durchsuchen</a></div></footer>
 </body></html>

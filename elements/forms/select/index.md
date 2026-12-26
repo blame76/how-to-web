@@ -1,4 +1,4 @@
-# Select — Bauanregung (Entwurf)
+# Auswahlliste — Bauanregung (Entwurf)
 
 Ziel: Biete eine nachvollziehbare Liste bekannter Optionen.
 

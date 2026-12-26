@@ -5,22 +5,22 @@
   "variants": [
     {
       "id": "free-text",
-      "label": "Free Text Suggestions",
-      "description": "Manual list autocomplete; suggestions help, arbitrary text remains valid.",
+      "label": "Freie Texteingabe",
+      "description": "Manuelle Listenvervollständigung; Vorschläge helfen, beliebiger Text bleibt gültig.",
       "example": "free-text.html",
       "status": "ready"
     },
     {
       "id": "restricted",
-      "label": "Restricted Selection",
-      "description": "Typing filters known values; a listed option must be explicitly committed.",
+      "label": "Eingeschränkte Auswahl",
+      "description": "Tippen filtert bekannte Werte; ein Listenwert muss ausdrücklich übernommen werden.",
       "example": "restricted.html",
       "status": "ready"
     },
     {
       "id": "rich-suggestions",
-      "label": "Rich Suggestions",
-      "description": "Listbox options include secondary descriptive metadata but remain one selectable value each.",
+      "label": "Erweiterte Vorschläge",
+      "description": "Listenoptionen enthalten zusätzliche beschreibende Metadaten, bleiben aber je ein auswählbarer Wert.",
       "example": "rich-suggestions.html",
       "status": "ready"
     }

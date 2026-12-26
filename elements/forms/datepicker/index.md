@@ -1,4 +1,4 @@
-# Date Picker — Bauanregung (Entwurf)
+# Datumsauswahl — Bauanregung (Entwurf)
 
 Ziel: Ermögliche eine Datumsangabe als Datum statt frei formatiertem Text.
 

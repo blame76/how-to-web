@@ -1,4 +1,4 @@
-# Footer Navigation — Bauanregung (Entwurf)
+# Fußnavigation — Bauanregung (Entwurf)
 
 Ziel: Biete am Seitenende dauerhaft nützliche Ziele an.
 

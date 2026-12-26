@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mega Menu – how-to-web</title>
+<title>Großes Navigationsmenü (Mega-Menü) – how-to-web</title>
 <meta name="description" content="Entscheidungs- und Referenzseite für Mega Menus: Wann sie helfen, wann nicht und welcher Interaktionsvertrag daraus folgt.">
 <meta name="how-to-web:build-dna" content="./build-dna.json">
 <link rel="alternate" type="text/markdown" href="./index.md" title="Mega Menu – Markdown">
@@ -12,8 +12,8 @@
 </head>
 <body><main>
 <header class="site-intro">
-  <p class="eyebrow">how-to-web · organism</p>
-  <h1>Mega Menu</h1>
+  <p class="eyebrow">how-to-web · Organismus</p>
+  <h1>Großes Navigationsmenü (Mega-Menü)</h1>
   <p class="lead"><strong>Ein Mega Menu verdient seine Fläche nur, wenn die Fläche Überblick erzeugt.</strong></p>
   <p>Die erste Frage ist deshalb nicht „Wie bauen wir eins?“, sondern: <strong>Welches Navigationsproblem löst es besser als eine einfachere Alternative?</strong></p>
 </header>
@@ -34,7 +34,7 @@
     </div>
 
     <div class="pattern-switch" role="group" aria-label="Navigationsform vergleichen">
-      <button type="button" data-pattern="simple" aria-pressed="true">Simple Dropdown</button>
+      <button type="button" data-pattern="simple" aria-pressed="true">Einfach Dropdown</button>
       <button type="button" data-pattern="cascade" aria-pressed="false">Cascading</button>
       <button type="button" data-pattern="mega" aria-pressed="false">Mega Menu</button>
     </div>
@@ -95,11 +95,11 @@
 
 <section aria-labelledby="showcase-title">
   <div class="section-heading">
-    <div><p class="eyebrow">03 · Wenn Mega das Gate besteht</p><h2 id="showcase-title">Showcase</h2></div>
+    <div><p class="eyebrow">03 · Wenn Mega das Gate besteht</p><h2 id="showcase-title">Beispiele</h2></div>
     <p>Erst jetzt lohnt sich die Frage, welche Ausprägung zur Informationsarchitektur passt.</p>
   </div>
-  <div class="stage"><div class="stage-toolbar" data-stage-toolbar aria-label="Mega-Menu-Beispiele wechseln"><button type="button" aria-pressed="true">Grouped Links</button></div><div class="stage-frame" data-stage-frame><iframe src="./examples/grouped-links.html" title="Grouped Links"></iframe></div></div>
-  <ul class="variant-list" data-variants><li><strong>Grouped Links</strong> – klassische Kategorien in scanbaren Gruppen.</li><li><strong>Task Based</strong> – Navigation nach Nutzeraufgaben.</li><li><strong>Featured Content</strong> – Linkgruppen plus ein klar untergeordneter visueller Teaser.</li></ul>
+  <div class="stage"><div class="stage-toolbar" data-stage-toolbar aria-label="Mega-Menu-Beispiele wechseln"><button type="button" aria-pressed="true">Gruppierte Links</button></div><div class="stage-frame" data-stage-frame><iframe src="./examples/grouped-links.html" title="Gruppierte Links"></iframe></div></div>
+  <ul class="variant-list" data-variants><li><strong>Gruppierte Links</strong> – klassische Kategorien in scanbaren Gruppen.</li><li><strong>Aufgabenorientiert</strong> – Navigation nach Nutzeraufgaben.</li><li><strong>Hervorgehobene Inhalte</strong> – Linkgruppen plus ein klar untergeordneter visueller Teaser.</li></ul>
 </section>
 
 <section aria-labelledby="semantics-title">
@@ -156,7 +156,7 @@
   <p class="eyebrow">07 · Weitergeben</p>
   <h2 id="machine-title">Maschinenlesbar</h2>
   <p class="machine-lead">Build DNA beschreibt jetzt nicht nur den Bauvertrag, sondern auch das **Selection Gate**: Ein Coding-Agent soll nicht automatisch ein Mega Menu produzieren, nur weil es angefordert wurde.</p>
-  <div class="build-dna-panel"><div><p class="eyebrow">how-to-web · Build DNA 0.1</p><h3>Portable Reconstruction Contract</h3><p>Stack, Grid und Styling dürfen sich ändern. Zweck, Informationsarchitektur, Linksemantik, Disclosure-Zustand, Dismiss-Regeln und Responsive-Hierarchie müssen erhalten bleiben.</p></div><ul class="machine-links"><li><a href="./build-dna.json"><strong>Build DNA öffnen</strong> · JSON</a></li><li><a href="./index.md">LLM-Referenz · Markdown</a></li><li><a href="./llms.txt">Agent Discovery · llms.txt</a></li><li><a href="./examples/grouped-links.json">Grouped Links · JSON</a></li><li><a href="./examples/task-based.json">Task Based · JSON</a></li><li><a href="./examples/featured-content.json">Featured Content · JSON</a></li></ul></div>
+  <div class="build-dna-panel"><div><p class="eyebrow">how-to-web · Build DNA 0.1</p><h3>Übertragbarer Rekonstruktionsvertrag</h3><p>Stack, Grid und Styling dürfen sich ändern. Zweck, Informationsarchitektur, Linksemantik, Disclosure-Zustand, Dismiss-Regeln und Responsive-Hierarchie müssen erhalten bleiben.</p></div><ul class="machine-links"><li><a href="./build-dna.json"><strong>Build DNA öffnen</strong> · JSON</a></li><li><a href="./index.md">LLM-Referenz · Markdown</a></li><li><a href="./llms.txt">Agent Discovery · llms.txt</a></li><li><a href="./examples/grouped-links.json">Gruppierte Links · JSON</a></li><li><a href="./examples/task-based.json">Aufgabenorientiert · JSON</a></li><li><a href="./examples/featured-content.json">Hervorgehobene Inhalte · JSON</a></li></ul></div>
 
   <div class="agent-prompts"><h3>Für Coding-Agenten</h3><div class="prompt-grid">
     <article class="prompt-card"><p class="eyebrow">Entscheidung zuerst</p><h4>Pattern prüfen</h4><pre><code>Prüfe zuerst, ob ein Mega Menu für meine Navigation
@@ -171,10 +171,10 @@ https://blame76.github.io/how-to-web/elements/navigation/mega-menu/
 
 Nutze die Build DNA als Rekonstruktionsvertrag.
 Behandle Website-Navigation nicht als ARIA-Menubar.</code></pre></article>
-    <article class="prompt-card"><p class="eyebrow">Task Based</p><h4>Nach Aufgaben strukturieren</h4><pre><code>Baue mir die Variante „Task Based“.
+    <article class="prompt-card"><p class="eyebrow">Aufgabenorientiert</p><h4>Nach Aufgaben strukturieren</h4><pre><code>Baue mir die Variante „Aufgabenorientiert“.
 Gruppiere nach Nutzeraufgaben,
 nicht nach internen Abteilungen.</code></pre></article>
-    <article class="prompt-card"><p class="eyebrow">Featured</p><h4>Teaser ergänzen</h4><pre><code>Baue mir die Variante „Featured Content“.
+    <article class="prompt-card"><p class="eyebrow">Featured</p><h4>Teaser ergänzen</h4><pre><code>Baue mir die Variante „Hervorgehobene Inhalte“.
 Der Teaser unterstützt Navigation,
 aber verdrängt Links und Gruppen nicht.</code></pre></article>
     <article class="prompt-card"><p class="eyebrow">Projektbezogen</p><h4>Übertragen</h4><pre><code>Übertrage das how-to-web Mega Menu in mein Projekt.

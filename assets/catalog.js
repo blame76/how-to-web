@@ -28,7 +28,7 @@ function filterCatalog() {
     else if (savedOpen !== null) topic.open = savedOpen[i];
   }
   if (!tokens.length) savedOpen = null;
-  status.textContent = tokens.length ? count + (count === 1 ? ' result' : ' results') : groups[0].cards.length + ' documented building blocks · ' + groups[1].cards.length + ' illustrated examples';
+  status.textContent = tokens.length ? count + (count === 1 ? ' Treffer' : ' Treffer') : groups[0].cards.length + ' dokumentierte Bausteine · ' + groups[1].cards.length + ' Anschauungsbeispiele';
 }
 search.addEventListener('input', filterCatalog);
 filterCatalog();

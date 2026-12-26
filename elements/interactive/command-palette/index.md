@@ -1,4 +1,4 @@
-# Command Palette — Bauanregung (Entwurf)
+# Befehlssuche — Bauanregung (Entwurf)
 
 Ziel: Lasse Aktionen gezielt suchen, statt alle Menüs durchlaufen zu müssen.
 

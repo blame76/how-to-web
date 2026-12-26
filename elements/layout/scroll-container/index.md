@@ -1,4 +1,4 @@
-# Scroll Container — Bauanregung (Entwurf)
+# Scrollbereich — Bauanregung (Entwurf)
 
 Ziel: Begrenze eine lange Liste auf einen klar benannten Bereich.
 

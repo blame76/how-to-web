@@ -1,4 +1,4 @@
-# Icon Button — Bauanregung (Entwurf)
+# Symbolschaltfläche — Bauanregung (Entwurf)
 
 Ziel: Nutze ein Symbol nur mit eindeutigem Aktionsnamen.
 

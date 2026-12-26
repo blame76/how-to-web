@@ -1,4 +1,4 @@
-# Time & Date — Bauanregung (Entwurf)
+# Datum und Uhrzeit — Bauanregung (Entwurf)
 
 Ziel: Zeige Datum oder Zeitpunkt verständlich und bei Bedarf maschinenlesbar.
 

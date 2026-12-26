@@ -1,4 +1,4 @@
-# Sticky Position — Bauanregung (Entwurf)
+# Haftende Position — Bauanregung (Entwurf)
 
 Ziel: Halte eine kontextbezogene Überschrift innerhalb ihres Bereichs sichtbar.
 

@@ -1,4 +1,4 @@
-# Dropdown Menu — Bauanregung (Entwurf)
+# Aufklappmenü — Bauanregung (Entwurf)
 
 Ziel: Blende unter einem Navigationsauslöser Ziele ein.
 

@@ -1,4 +1,4 @@
-# Checkbox — Bauanregung (Entwurf)
+# Kontrollkästchen — Bauanregung (Entwurf)
 
 Ziel: Erlaube eine oder mehrere unabhängig auswählbare Optionen.
 

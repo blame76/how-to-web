@@ -1,4 +1,4 @@
-# Infinite Scroll — Bauanregung (Entwurf)
+# Endloses Scrollen — Bauanregung (Entwurf)
 
 Ziel: Erweitere eine Liste, ohne Orientierung und Seitenende zu verlieren.
 

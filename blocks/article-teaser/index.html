@@ -2,8 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Article Teaser – how-to-web</title>
-<meta name="description" content="Warum sollte ich genau diesen Beitrag öffnen? Anschauungsbeispiel und Bauanregung für Article Teaser.">
+<title>Artikelvorschau – how-to-web</title>
+<meta name="description" content="Warum sollte ich genau diesen Beitrag öffnen? Anschauungsbeispiel und Bauanregung für Artikelvorschau.">
 <link rel="stylesheet" href="../../assets/workbench.css"><link rel="stylesheet" href="../../assets/previews.css">
 <link rel="alternate" type="application/json" href="examples/variants.json" title="Illustrierte und geplante Varianten">
 <script src="../../assets/previews.js" defer></script>
@@ -12,11 +12,11 @@
 <a class="skip" href="#main">Zum Inhalt</a>
 <header class="top"><div class="shell"><a class="brand" href="../../">how-to-web.</a><nav class="nav" aria-label="Hauptnavigation"><a href="../../#catalog">Bibliothek</a><a href="../../#previews">Anschauungsbeispiele</a></nav></div></header>
 <main id="main" class="shell">
-<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>Article Teaser</h1><p class="lede">Warum sollte ich genau diesen Beitrag öffnen?</p><p>Diese Seite zeigt eine konkrete Variante und vorhandene Überlegungen. Ein eigener vollständiger Build-DNA-Vertrag ist noch nicht verfügbar.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a></div></section>
-<section class="section" id="example" aria-labelledby="example-title"><h2 id="example-title">So kann es aussehen</h2><p>Überschrift, kurze Zusammenfassung und eine Metadatenzeile geben einen Grund zum Weiterlesen.</p><div class="preview-stage" data-illustrative-example><article class="sample-card"><p class="sample-kicker">Beispielbeitrag · 5 Min. Lesezeit</p><h3>Eine Werkbank für alle</h3><p>Wie eine kleine Sammlung aus Ideen, Prototypen und nachvollziehbaren Entscheidungen entsteht.</p><a href="#details">Aufbau dieses Teasers ansehen</a></article></div><details><summary>Geplante Varianten</summary><ul><li>Editorial – hier gezeigt</li><li>Compact – geplant</li><li>Image Led – geplant</li></ul><a href="examples/variants.json">Varianten als JSON</a></details></section>
-<section class="section" id="details"><h2>Anatomie</h2><ul class="anatomy-list"><li><code>headline</code></li><li><code>summary</code></li><li><code>metadata</code></li><li><code>optional-image</code></li><li><code>link</code></li></ul><h2>Worauf kommt es an?</h2><ul><li>Teasers should expose only the metadata needed to decide whether to open the content.</li><li>Related content should be scannable and each item independently understandable.</li><li>Large collections need search/index behavior rather than endlessly growing teaser groups.</li></ul><p><a href="RESEARCH.md">Vorhandene Recherche und Quellen</a> (in diesem Update nicht erneut extern geprüft).</p></section>
+<section class="preview-intro"><p class="sample-kicker">Anschauungsbeispiel · Entwurf</p><h1>Artikelvorschau</h1><p class="lede">Warum sollte ich genau diesen Beitrag öffnen?</p><p>Diese Seite zeigt eine konkrete Variante und vorhandene Überlegungen. Ein eigener vollständiger Build-DNA-Vertrag ist noch nicht verfügbar.</p><div class="row"><a class="button primary" href="#example">Beispiel ansehen</a><a class="button" href="#prompt">Bauanregung für KI</a></div></section>
+<section class="section" id="example" aria-labelledby="example-title"><h2 id="example-title">So kann es aussehen</h2><p>Überschrift, kurze Zusammenfassung und eine Metadatenzeile geben einen Grund zum Weiterlesen.</p><div class="preview-stage" data-illustrative-example><article class="sample-card"><p class="sample-kicker">Beispielbeitrag · 5 Min. Lesezeit</p><h3>Eine Werkbank für alle</h3><p>Wie eine kleine Sammlung aus Ideen, Prototypen und nachvollziehbaren Entscheidungen entsteht.</p><a href="#details">Aufbau dieses Teasers ansehen</a></article></div><details><summary>Geplante Varianten</summary><ul><li>Redaktionell – hier gezeigt</li><li>Kompakt – geplant</li><li>Bildorientiert – geplant</li></ul><a href="examples/variants.json">Varianten als JSON</a></details></section>
+<section class="section" id="details"><h2>Anatomie</h2><ul class="anatomy-list"><li><code>headline</code></li><li><code>summary</code></li><li><code>metadata</code></li><li><code>optional-image</code></li><li><code>link</code></li></ul><h2>Worauf kommt es an?</h2><ul><li>Artikelvorschauen sollen nur Metadaten zeigen, die für die Entscheidung zum Öffnen benötigt werden.</li><li>Verwandte Inhalte sollen gut erfassbar sein und jeder Eintrag für sich verständlich bleiben.</li><li>Große Sammlungen benötigen Suche oder Inhaltsverzeichnis statt endlos wachsender Vorschaugruppen.</li></ul><p><a href="RESEARCH.md">Vorhandene Recherche und Quellen</a> (in diesem Update nicht erneut extern geprüft).</p></section>
 <section class="section"><h2>Was musst du entscheiden?</h2><div class="cards"><div class="tile"><h3>Inhalt</h3><p>Welche Informationen sind Pflicht, was ist optional?</p></div><div class="tile"><h3>Hierarchie</h3><p>Was soll zuerst verstanden werden?</p></div><div class="tile"><h3>Interaktion</h3><p>Welche Aktionen und Zustände werden tatsächlich gebraucht?</p></div><div class="tile"><h3>Darstellung</h3><p>Welche Variante passt zu Aufgabe und Inhalt?</p></div></div></section>
-<section class="section" id="prompt"><h2>Mit eigener KI weiterbauen</h2><p>Die folgende Anregung enthält die vorhandene Skizze und offene Entscheidungen. Sie ist kein vollständiger, geprüfter Vertrag.</p><div class="surface"><label for="draft-prompt">Bauanregung (vollständig kopierbar)</label><textarea id="draft-prompt" class="output" readonly spellcheck="false"># Article Teaser — Bauanregung (Entwurf)
+<section class="section" id="prompt"><h2>Mit eigener KI weiterbauen</h2><p>Die folgende Anregung enthält die vorhandene Skizze und offene Entscheidungen. Sie ist kein vollständiger, geprüfter Vertrag.</p><div class="surface"><label for="draft-prompt">Bauanregung (vollständig kopierbar)</label><textarea id="draft-prompt" class="output" readonly spellcheck="false"># Artikelvorschau — Bauanregung (Entwurf)
 
 Nutze die folgende Anschauungsreferenz als Inspiration, nicht als normativen Build-DNA-Vertrag. Ziel: Warum sollte ich genau diesen Beitrag öffnen?
 
@@ -30,9 +30,9 @@ Anatomie aus der vorhandenen Skizze:
 - link
 
 Vorhandene Recherche-Leitplanken (nicht neu verifiziert):
-- Teasers should expose only the metadata needed to decide whether to open the content.
-- Related content should be scannable and each item independently understandable.
-- Large collections need search/index behavior rather than endlessly growing teaser groups.
+- Artikelvorschauen sollen nur Metadaten zeigen, die für die Entscheidung zum Öffnen benötigt werden.
+- Verwandte Inhalte sollen gut erfassbar sein und jeder Eintrag für sich verständlich bleiben.
+- Große Sammlungen benötigen Suche oder Inhaltsverzeichnis statt endlos wachsender Vorschaugruppen.
 
 Vor einer produktiven Umsetzung kläre tatsächliche Inhalte, Aktionen, Zustände, Zielgruppe, Stack und projektspezifische Anforderungen. Erfinde keine Preise, Personen, Aussagen, Backend-Garantien oder Accessibility-Nachweise. Beispielinhalte sind fiktiv; übernimm sie nicht als Fakten.
 

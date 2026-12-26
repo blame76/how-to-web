@@ -1,128 +1,128 @@
-# Navbar
+# Hauptnavigation (Navbar)
 
-> A Navbar provides consistent global navigation to the site's most important destinations while preserving orientation and operability across responsive states.
+> Eine Hauptnavigation bietet konsistente globale Navigation zu den wichtigsten Zielen einer Webseite, während Orientierung und Bedienbarkeit über responsive Zustände hinweg erhalten bleiben.
 
-## Build first from the DNA
+## Zuerst anhand der Build DNA bauen
 
 - [Build DNA](./build-dna.json)
-- [Agent discovery](./llms.txt)
-- [Human reference](./)
-- [Research](./RESEARCH.md)
-- [Source repository](https://github.com/blame76/how-to-web/tree/main/elements/navigation/navbar)
+- [Agentenreferenz](./llms.txt)
+- [Interaktive Referenz](./)
+- [Recherche](./RESEARCH.md)
+- [Quellcode](https://github.com/blame76/how-to-web/tree/main/elements/navigation/navbar)
 
-Preserve information architecture, link/button semantics, current-page orientation, disclosure behavior, responsive continuity and accessibility. Framework, breakpoint and visual tokens may adapt.
+Bewahre Informationsarchitektur, Link-/Schaltflächensemantik, Orientierung zur aktuellen Seite, Aufklappverhalten, responsive Kontinuität und Barrierefreiheit. Framework, Umbruchpunkt und Gestaltungsvariablen dürfen angepasst werden.
 
-## Scope
+## Umfang
 
-Included:
+Enthalten:
 
-- home/brand link
-- primary global links
-- current-page state
-- optional disclosure groups
-- optional narrow/mobile trigger
-- optional utility links
+- Startseiten-/Markenlink
+- globale Hauptlinks
+- Zustand der aktuellen Seite
+- optionale Aufklappgruppen
+- optionaler Auslöser für schmale/mobile Ansichten
+- optionale Servicelinks
 
-Not included:
+Nicht enthalten:
 
-- promo/announcement bar
-- complete search system
-- cart or checkout state
-- complex account workflow
-- mega menu
-- complete Site Header composition
+- Werbe-/Hinweisleiste
+- vollständiges Suchsystem
+- Warenkorb oder Bestellvorgang
+- komplexer Kontovorgang
+- Mega-Menü
+- vollständiger Seitenkopf
 
-## Anatomy
+## Aufbau
 
-Required:
+Erforderlich:
 
-- navigation landmark
-- home link
-- primary link list
+- Navigationsbereich
+- Startseitenlink
+- Hauptlinkliste
 
 Optional:
 
-- current page
-- disclosure buttons and child link groups
-- narrow/mobile disclosure trigger
-- utility link group
+- aktuelle Seite
+- Aufklappschaltflächen und untergeordnete Linkgruppen
+- Auslöser für schmale/mobile Ansichten
+- Servicelinkgruppe
 
-## Behavior contract
+## Verhaltensvertrag
 
-- Links navigate.
-- Buttons disclose.
-- A control should not navigate and disclose at the same time.
-- Ordinary site navigation does not use ARIA menu/menubar semantics by default.
-- Disclosure buttons expose expanded state.
-- Hover is never required.
-- Tab and Shift+Tab remain the keyboard baseline.
-- Escape closes an open disclosure and produces logical focus behavior.
-- Arrow-key navigation is optional, not required.
+- Links navigieren.
+- Schaltflächen klappen Inhalte auf.
+- Ein Bedienelement soll nicht gleichzeitig navigieren und aufklappen.
+- Gewöhnliche Seitennavigation nutzt nicht standardmäßig ARIA-menu/menubar-Semantik.
+- Aufklappschaltflächen machen den Öffnungszustand erkennbar.
+- Überfahren mit der Maus ist nie erforderlich.
+- Tab und Shift+Tab bleiben die Tastaturgrundlage.
+- Escape schließt einen offenen Aufklappbereich und erzeugt logisches Fokusverhalten.
+- Pfeiltastennavigation ist optional, nicht erforderlich.
 
-## Responsive contract
+## Responsives Verhalten
 
-Mobile is **not** a separate variant.
+Mobil ist **keine** eigene Variante.
 
-Across responsive states:
+Über responsive Zustände hinweg:
 
-- labels remain the same,
-- destinations remain the same,
-- ordering remains the same,
-- essential destinations remain reachable,
-- presentation may collapse behind one explicit disclosure trigger.
+- Beschriftungen bleiben gleich,
+- Ziele bleiben gleich,
+- Reihenfolge bleibt gleich,
+- wesentliche Ziele bleiben erreichbar,
+- die Darstellung kann hinter einem ausdrücklichen Aufklappauslöser zusammengefasst werden.
 
-## Accessibility contract
+## Barrierefreiheit
 
-- use native `nav`, links and buttons
-- keep list semantics for navigation groups
-- distinguish multiple navigation landmarks when present
-- expose the current page with `aria-current="page"`
-- expose disclosure state with `aria-expanded`
-- keep visible keyboard focus
-- meet WCAG 2.2 target-size minimum or an applicable exception
-- do not let sticky/overlay content completely obscure focused components
-- integrate a page-level bypass mechanism for repeated global navigation
+- natives `nav`, Links und Schaltflächen nutzen
+- Listensemantik für Navigationsgruppen erhalten
+- mehrere Navigationsbereiche unterscheidbar machen
+- aktuelle Seite mit `aria-current="page"` kennzeichnen
+- Aufklappzustand mit `aria-expanded` kennzeichnen
+- sichtbaren Tastaturfokus erhalten
+- WCAG-2.2-Zielgrößenminimum oder anwendbare Ausnahme erfüllen
+- fokussierte Komponenten nicht vollständig durch haftende/überlagernde Inhalte verdecken
+- Sprungmöglichkeit auf Seitenebene für wiederholte globale Navigation integrieren
 
-## Variants
+## Varianten
 
-- [Simple](./examples/simple.html) — direct global links.
-- [With Disclosures](./examples/with-disclosures.html) — grouped destinations opened by buttons.
-- [Utility + Primary](./examples/utility-plus-primary.html) — primary and service links with explicit hierarchy.
+- [Einfach (Simple)](./examples/simple.html) – direkte globale Links.
+- [Aufklappgruppen (With Disclosures)](./examples/with-disclosures.html) – gruppierte Ziele, über Schaltflächen geöffnet.
+- [Haupt- und Servicenavigation (Utility + Primary)](./examples/utility-plus-primary.html) – klare Hierarchie beider Linkgruppen.
 
-Each variant owns its own responsive state. The examples demonstrate the contract; none of them is the contract itself.
+Jede Variante besitzt ihren eigenen responsiven Zustand. Die Beispiele veranschaulichen den Vertrag; keines ersetzt ihn.
 
-## Coding-agent instruction
+## Anweisungen für KI
 
-The Build DNA is the contract. Prompt examples are entry points, not alternate specifications.
+Build DNA ist der Vertrag. Prompt-Beispiele sind Einstiegspunkte, keine alternativen Spezifikationen.
 
-### Generic reconstruction
+### Allgemeine Rekonstruktion
 
 ```text
-Baue mir eine Navbar nach
+Baue mir eine Hauptnavigation nach
 https://blame76.github.io/how-to-web/elements/navigation/navbar/
 ```
 
-### Variant reconstruction
+### Variantenrekonstruktion
 
 ```text
-Baue mir die Variante "With Disclosures" nach
+Baue mir die Variante mit Aufklappgruppen (With Disclosures) nach
 https://blame76.github.io/how-to-web/elements/navigation/navbar/
 ```
 
-### Project adaptation
+### Anpassung an ein bestehendes Projekt
 
 ```text
-Übertrage die Navbar nach
+Übertrage die Hauptnavigation nach
 https://blame76.github.io/how-to-web/elements/navigation/navbar/
 in mein bestehendes Projekt.
-Nutze meine vorhandenen Tokens und Komponenten.
+Nutze meine vorhandenen Gestaltungsvariablen und Komponenten.
 ```
 
-For all three:
+Für alle drei Einstiege:
 
-1. Read `build-dna.json` first.
-2. Treat Purpose, Constraints, Behavior and Accessibility as normative.
-3. Preserve supplied labels, destinations, ordering and hierarchy.
-4. Adapt framework, CSS methodology, visual tokens and exact breakpoint to the target project.
-5. Do not infer missing navigation groups from screenshots or examples.
-6. Report missing information-architecture decisions rather than inventing them.
+1. Lies zuerst `build-dna.json`.
+2. Behandle Zweck, Einschränkungen, Verhalten und Barrierefreiheit als verbindlich.
+3. Bewahre bereitgestellte Beschriftungen, Ziele, Reihenfolge und Hierarchie.
+4. Passe Framework, CSS-Methodik, Gestaltungsvariablen und genauen Umbruchpunkt an das Zielprojekt an.
+5. Leite fehlende Navigationsgruppen nicht aus Screenshots oder Beispielen ab.
+6. Melde fehlende Entscheidungen zur Informationsarchitektur, statt sie zu erfinden.

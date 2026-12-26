@@ -1,4 +1,4 @@
-# Popover — Bauanregung (Entwurf)
+# Einblendung (Popover) — Bauanregung (Entwurf)
 
 Ziel: Zeige Zusatzinformationen neben dem Auslöser, ohne unnötig modal zu werden.
 

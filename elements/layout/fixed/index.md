@@ -1,4 +1,4 @@
-# Fixed Position — Bauanregung (Entwurf)
+# Fixierte Position — Bauanregung (Entwurf)
 
 Ziel: Halte eine Funktion beim Scrollen erreichbar, ohne Inhalt zu verdecken.
 

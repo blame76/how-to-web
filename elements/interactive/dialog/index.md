@@ -1,83 +1,83 @@
 # Dialog
 
-> A modal Dialog interrupts the current context only when a focused task or decision requires temporary modal attention.
+> Ein modaler Dialog unterbricht den aktuellen Kontext nur, wenn eine gezielte Aufgabe oder Entscheidung vorübergehend modale Aufmerksamkeit verlangt.
 
-## Build first from the DNA
+## Zuerst anhand der Build DNA bauen
 
 - [Build DNA](./build-dna.json)
-- [Agent discovery](./llms.txt)
-- [Human reference](./)
-- [Research](./RESEARCH.md)
-- [Source repository](https://github.com/blame76/how-to-web/tree/main/elements/interactive/dialog)
+- [Agentenreferenz](./llms.txt)
+- [Interaktive Referenz](./)
+- [Recherche](./RESEARCH.md)
+- [Quellcode](https://github.com/blame76/how-to-web/tree/main/elements/interactive/dialog)
 
-## Scope
+## Umfang
 
-This reference covers modal dialogs.
+Diese Referenz behandelt modale Dialoge.
 
-Not covered here:
+Nicht behandelt werden:
 
-- popovers
-- tooltips
-- drawers/off-canvas navigation
-- toasts
-- non-modal floating panels
+- Popover-Einblendungen
+- Kurzhinweise (Tooltips)
+- aufklappbare Seitenleisten
+- Kurzmeldungen (Toasts)
+- nicht modale schwebende Bereiche
 
-## Baseline
+## Grundlagen
 
-Prefer native `<dialog>` with `showModal()` when the target platform supports it.
+Bevorzuge natives `<dialog>` mit `showModal()`, wenn die Zielplattform es unterstützt.
 
-The contract includes:
+Der Vertrag umfasst:
 
-- accessible name
-- initial focus
-- background inertness
-- Tab/Shift+Tab containment
-- Escape dismissal
-- explicit close/cancel
-- focus return
+- zugänglichen Namen
+- anfänglichen Fokus
+- inaktiven Hintergrund
+- Begrenzung von Tab/Shift+Tab auf den Dialog
+- Schließen mit Escape
+- ausdrücklich sichtbares Schließen/Abbrechen
+- Fokusrückgabe
 
-## Accessible description
+## Zugängliche Beschreibung
 
-Use `aria-describedby` when a short, simple description benefits from being announced with the dialog. Do not flatten long structured content into one large description; let its headings, paragraphs and lists remain navigable.
+Nutze `aria-describedby`, wenn eine kurze einfache Beschreibung sinnvoll zusammen mit dem Dialog angesagt werden kann. Fasse lange strukturierte Inhalte nicht zu einer einzigen großen Beschreibung zusammen; Überschriften, Absätze und Listen sollen navigierbar bleiben.
 
-## Initial-focus strategies
+## Strategien für den anfänglichen Fokus
 
-### Information / Long Content
+### Informationen / längere Inhalte
 
-Focus a static start point such as the dialog title with `tabindex="-1"` when reading the content from the beginning matters.
+Fokussiere einen statischen Startpunkt wie den Dialogtitel mit `tabindex="-1"`, wenn der Inhalt von Anfang an gelesen werden soll.
 
-### Form
+### Formular
 
-Focus the first field that is actually relevant to the task.
+Fokussiere das erste für die Aufgabe tatsächlich relevante Feld.
 
-### Destructive Confirmation
+### Destruktive Bestätigung
 
-Focus the less destructive action, usually Cancel.
+Fokussiere die weniger destruktive Aktion, meist Abbrechen.
 
-## Closing
+## Schließen
 
-Escape closes the modal. There must also be a visible explicit close/cancel action.
+Escape schließt den modalen Dialog. Eine sichtbare ausdrückliche Schließen- oder Abbrechen-Aktion muss ebenfalls vorhanden sein.
 
-For explicit cancellation/dismissal, prefer `requestClose()` where supported so the same cancelable close-request path is used; fall back to `close()` for older browser targets. Successful task completion may close directly with a result value.
+Bevorzuge für ausdrückliches Abbrechen/Schließen `requestClose()`, wo unterstützt, damit derselbe abbrechbare Schließanforderungsweg verwendet wird; nutze `close()` für ältere Zielbrowser. Erfolgreicher Aufgabenabschluss kann direkt mit einem Ergebniswert schließen.
 
-After closing, return focus to the invoker unless the workflow has a documented better target.
+Gib den Fokus nach dem Schließen an den Auslöser zurück, sofern der Arbeitsablauf kein dokumentiertes besseres Ziel hat.
 
-Backdrop/light-dismiss is a product decision, not a default. `closedby="any"` can express it declaratively where supported, but `closedby` is not yet a baseline requirement.
+Schließen per Hintergrundklick ist eine Produktentscheidung, kein Standardverhalten. `closedby="any"` kann dies deklarativ ausdrücken, wo unterstützt; `closedby` ist noch keine Baseline-Anforderung.
 
-The Invoker Commands API (`commandfor` + `command="show-modal|request-close|close"`) is a valid progressive implementation option on current browsers; it does not change the Build DNA contract.
+Die Invoker Commands API (`commandfor` + `command="show-modal|request-close|close"`) ist in aktuellen Browsern eine mögliche fortschreitende Verbesserung der Implementierung; sie ändert den Build-DNA-Vertrag nicht.
 
-## Responsive
+## Responsives Verhalten
 
-At narrow widths the dialog may become nearly or fully edge-to-edge. Content and actions remain reachable at 320 CSS px and 200% zoom.
+Bei schmalen Ansichten kann der Dialog nahezu oder vollständig bis zum Rand reichen. Inhalt und Aktionen bleiben bei 320 CSS-Pixeln und 200 % Zoom erreichbar.
 
-## Coding-agent entry points
+## Einstiege für KI
 
-The Build DNA is normative:
+Build DNA ist verbindlich:
 
-- generic Dialog
-- Information / Long Content
-- Form
-- Destructive Confirmation
-- adaptation into an existing project
+- allgemeiner Dialog
+- Informationen / längere Inhalte
+- Formular
+- destruktive Bestätigung
+- Anpassung an ein bestehendes Projekt
 
-Do not infer destructive defaults, backdrop-close behavior or focus strategy from visual appearance.
+Leite destruktive Standardaktionen, Schließen per Hintergrundklick oder Fokusstrategie nicht aus dem Aussehen ab.

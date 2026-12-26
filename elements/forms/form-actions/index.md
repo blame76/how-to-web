@@ -1,4 +1,4 @@
-# Form Actions — Bauanregung (Entwurf)
+# Formularaktionen — Bauanregung (Entwurf)
 
 Ziel: Trenne die eigentliche Aktion von ungefährlichen Alternativen.
 

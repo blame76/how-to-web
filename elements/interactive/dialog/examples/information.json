@@ -1,6 +1,6 @@
 {
   "id": "information",
-  "label": "Information / Long Content",
+  "label": "Informationen / längere Inhalte",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "dialog": {

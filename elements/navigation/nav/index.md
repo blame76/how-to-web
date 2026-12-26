@@ -1,4 +1,4 @@
-# Navigation Landmark — Bauanregung (Entwurf)
+# Navigationsbereich — Bauanregung (Entwurf)
 
 Ziel: Kennzeichne eine Gruppe wichtiger Navigationslinks.
 

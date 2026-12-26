@@ -1,4 +1,4 @@
-# Main — Bauanregung (Entwurf)
+# Hauptinhalt — Bauanregung (Entwurf)
 
 Ziel: Kennzeichne den zentralen, seitenspezifischen Inhalt.
 

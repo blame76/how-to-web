@@ -1,4 +1,4 @@
-# Cluster — Bauanregung (Entwurf)
+# Flexible Gruppe — Bauanregung (Entwurf)
 
 Ziel: Gruppiere kurze Elemente, die bei Platzmangel in nächste Zeile umbrechen.
 

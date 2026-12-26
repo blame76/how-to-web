@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "editorial",
-      "label": "Editorial",
+      "label": "Redaktionell",
       "example": "../index.html#example"
     },
     {
       "id": "compact",
-      "label": "Compact",
+      "label": "Kompakt",
       "example": null
     },
     {
       "id": "image-led",
-      "label": "Image Led",
+      "label": "Bildorientiert",
       "example": null
     }
   ],

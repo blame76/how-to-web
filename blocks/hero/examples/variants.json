@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "statement",
-      "label": "Statement",
+      "label": "Kernaussage",
       "example": "../index.html#example"
     },
     {
       "id": "media-split",
-      "label": "Media Split",
+      "label": "Geteilte Medienfläche",
       "example": null
     },
     {
       "id": "product",
-      "label": "Product",
+      "label": "Produkt",
       "example": null
     }
   ],

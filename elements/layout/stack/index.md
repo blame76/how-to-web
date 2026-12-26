@@ -1,4 +1,4 @@
-# Stack — Bauanregung (Entwurf)
+# Vertikale Gruppe — Bauanregung (Entwurf)
 
 Ziel: Forme eine vertikale Gruppe mit nachvollziehbarem Abstand.
 

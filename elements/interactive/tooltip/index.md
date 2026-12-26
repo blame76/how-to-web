@@ -1,4 +1,4 @@
-# Tooltip — Bauanregung (Entwurf)
+# Kurzhinweis (Tooltip) — Bauanregung (Entwurf)
 
 Ziel: Zeige kurze Zusatzinformation an einem Element.
 

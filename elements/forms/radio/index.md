@@ -1,4 +1,4 @@
-# Radio Button — Bauanregung (Entwurf)
+# Einzelauswahl (Radiobutton) — Bauanregung (Entwurf)
 
 Ziel: Erlaube eine Auswahl aus einer Gruppe sich gegenseitig ausschließender Optionen.
 

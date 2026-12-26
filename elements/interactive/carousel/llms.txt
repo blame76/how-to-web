@@ -1,25 +1,45 @@
-# how-to-web Carousel
+# how-to-web – Karussell
 
-> Reconstruction guidance for the how-to-web Carousel organism.
+> Zeige eine kontrollierbare Folge zusammengehöriger Inhalte, wenn eine gleichzeitige Anzeige aller Elemente unpraktisch wäre oder die beabsichtigte Hierarchie schwächen würde.
 
-Use [Build DNA](./build-dna.json) as the normative contract. The three examples demonstrate different carousel problems; no example replaces the generic contract.
+## Verbindlicher Vertrag
 
-## Primary
+Rekonstruiere anhand dieser Build DNA, statt Referenz-HTML zu kopieren. Frage nach fehlenden Karussellentscheidungen wie Umlauf, Anzahl sichtbarer Elemente oder automatischer Wiedergabe, statt sie zu erfinden.
 
-- [Build DNA](./build-dna.json)
-- [Carousel reference](./index.md)
-- [Research](./RESEARCH.md)
-- [Human reference](./)
+Zweck, Einschränkungen, Verhalten und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.
 
-## Variants
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- [Editorial / Visual Story data](./examples/editorial-story.json)
-- [Editorial / Visual Story](./examples/editorial-story.html)
-- [Content Rail data](./examples/content-rail.json)
-- [Content Rail](./examples/content-rail.html)
-- [Media Gallery data](./examples/media-gallery.json)
-- [Media Gallery](./examples/media-gallery.html)
+## Ressourcen
 
-## Agent instruction
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktive Referenz](./)
+- [Beispieldaten](./examples/editorial-story.json)
+- [Interaktives Beispiel](./examples/editorial-story.html)
+- [Beispieldaten](./examples/content-rail.json)
+- [Interaktives Beispiel](./examples/content-rail.html)
+- [Beispieldaten](./examples/media-gallery.json)
+- [Interaktives Beispiel](./examples/media-gallery.html)
 
-Preserve sequence meaning, native controls, focus behavior, hidden-content accessibility, reduced-motion support and explicit autoplay/wrapping decisions. Adapt framework, layout and visual tokens to the target project. Do not infer interaction rules from visual examples.
+## Einstiegspunkte für KI
+
+- Baue ein allgemeines Karussell anhand des gemeinsamen Vertrags.
+- Baue die dokumentierte flächenfüllende redaktionelle Bildgeschichte.
+- Baue die dokumentierte Leiste mit mehreren Karten.
+- Baue die dokumentierte Mediengalerie.
+- Passe den Karussellvertrag an eine bestehende Technik an.
+
+## Abnahmekriterien
+
+- Jedes Karussell lässt sich vollständig per Tastatur bedienen, ohne Überfahren, Wischen oder Ziehen zu verlangen.
+- Vor- und Zurück-Steuerungen sind native Schaltflächen mit verständlichen Namen.
+- Vor- und Zurück-Navigation verschiebt den Tastaturfokus nicht unerwartet.
+- Einzelfolienvarianten nehmen inaktive interaktive Folieninhalte aus Tastatur- und Barrierefreiheitsinteraktion heraus.
+- Die aktuelle Folie oder Ansichtsposition ist verständlich, wo die Variante ausdrückliche Orientierung benötigt.
+- Die Implementierung respektiert prefers-reduced-motion.
+- Keine automatische Wiedergabe ohne ausdrückliche Konfiguration.
+- Falls automatische Wiedergabe konfiguriert ist, sind Start/Stopp und Pause bei Fokus implementiert.
+- Die Folge bleibt bei 320 CSS-Pixeln und 200 % Zoom nutzbar.
+- Die umgebende Seite erhält keinen unbeabsichtigten horizontalen Überlauf.

@@ -1,4 +1,4 @@
-# Button — Bauanregung (Entwurf)
+# Schaltfläche — Bauanregung (Entwurf)
 
 Ziel: Löse eine klar benannte Handlung aus.
 

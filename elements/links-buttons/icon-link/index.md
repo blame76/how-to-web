@@ -1,4 +1,4 @@
-# Icon Link — Bauanregung (Entwurf)
+# Symbol-Link — Bauanregung (Entwurf)
 
 Ziel: Verlinke ein Ziel mit einem visuellen Symbol und verständlichem Namen.
 

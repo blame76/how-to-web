@@ -1,4 +1,4 @@
-# Burger Button — Bauanregung (Entwurf)
+# Menüschaltfläche — Bauanregung (Entwurf)
 
 Ziel: Öffne eine Navigation bei begrenztem Platz über einen klar benannten Auslöser.
 

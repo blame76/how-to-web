@@ -1,4 +1,4 @@
-# Avatar — Bauanregung (Entwurf)
+# Profilbild (Avatar) — Bauanregung (Entwurf)
 
 Ziel: Ergänze einen Namen mit einem kleinen Wiedererkennungsmerkmal.
 

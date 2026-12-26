@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Navbar – how-to-web</title>
+  <title>Hauptnavigation (Navbar) – how-to-web</title>
   <meta name="description" content="Interaktive Referenz für globale Website-Navigation: Struktur, Verhalten, Responsive Transformation und Accessibility.">
   <meta name="how-to-web:build-dna" content="./build-dna.json">
   <link rel="alternate" type="text/markdown" href="./index.md" title="Navbar – Markdown">
@@ -15,8 +15,8 @@
 <body>
 <main>
   <header class="site-intro">
-    <p class="eyebrow">how-to-web · organism</p>
-    <h1>Navbar</h1>
+    <p class="eyebrow">how-to-web · Organismus</p>
+    <h1>Hauptnavigation (Navbar)</h1>
     <p class="lead"><strong>Wie finden Menschen die wichtigsten Bereiche, ohne die Struktur der Website erst lernen zu müssen?</strong></p>
     <p>Eine Navbar bildet die globale primäre Navigation ab. Sie hält Informationsarchitektur, aktuelle Position und notwendige Zustände über unterschiedliche Viewports hinweg verständlich.</p>
   </header>
@@ -25,16 +25,16 @@
     <div class="section-heading">
       <div>
         <p class="eyebrow">01 · Erst sehen</p>
-        <h2 id="live-title">Showcase</h2>
+        <h2 id="live-title">Beispiele</h2>
       </div>
       <p>Drei Varianten zeigen dieselbe Grundidee mit unterschiedlicher Hierarchie. Mobile ist dabei keine eigene Variante, sondern der responsive Zustand derselben Navigation.</p>
     </div>
     <div class="stage" data-stage>
       <div class="stage-toolbar" data-stage-toolbar aria-label="Navbar-Beispiele wechseln">
-        <button type="button" aria-pressed="true">Simple</button>
+        <button type="button" aria-pressed="true">Einfach</button>
       </div>
       <div class="stage-frame" data-stage-frame>
-        <iframe src="./examples/simple.html" title="Simple Navbar"></iframe>
+        <iframe src="./examples/simple.html" title="Einfach Navbar"></iframe>
       </div>
     </div>
   </section>
@@ -43,9 +43,9 @@
     <p class="eyebrow">02 · Varianten erkennen</p>
     <h2 id="variants-title">Drei sinnvolle Ausprägungen</h2>
     <ul class="variant-list" data-variants>
-      <li><strong>Simple</strong> – wenige globale Ziele ohne Unterebenen.</li>
-      <li><strong>With Disclosures</strong> – Linkgruppen werden bewusst per Button geöffnet.</li>
-      <li><strong>Utility + Primary</strong> – primäre Ziele und ergänzende Service-Links bleiben hierarchisch getrennt.</li>
+      <li><strong>Einfach</strong> – wenige globale Ziele ohne Unterebenen.</li>
+      <li><strong>Mit Aufklappgruppen</strong> – Linkgruppen werden bewusst per Button geöffnet.</li>
+      <li><strong>Haupt- und Servicenavigation</strong> – primäre Ziele und ergänzende Service-Links bleiben hierarchisch getrennt.</li>
     </ul>
   </section>
 
@@ -85,7 +85,7 @@
       <div class="panel"><h3>Informationsarchitektur</h3><p>Welche wenigen Ziele sind wirklich global und in welcher Reihenfolge brauchen Menschen sie?</p></div>
       <div class="panel"><h3>Hierarchietiefe</h3><p>Reichen direkte Links oder brauchen einzelne Bereiche echte Untergruppen?</p></div>
       <div class="panel"><h3>Responsive Verhalten</h3><p>Ab wann wird verdichtet, und wie bleibt dieselbe Struktur auf schmalen Viewports erreichbar?</p></div>
-      <div class="panel"><h3>Utility</h3><p>Welche ergänzenden Links gehören noch zur Navigation – und was ist bereits ein eigener Header-Baustein?</p></div>
+      <div class="panel"><h3>Servicelinks</h3><p>Welche ergänzenden Links gehören noch zur Navigation – und was ist bereits ein eigener Header-Baustein?</p></div>
       <div class="panel"><h3>Persistenz</h3><p>Ist sticky Verhalten wirklich nötig? Wenn ja, darf es fokussierte Inhalte nicht verdecken.</p></div>
       <div class="panel"><h3>Disclosure-Regeln</h3><p>Welche Gruppen sind aufklappbar, darf mehr als eine offen sein und wie werden Escape/Fokusrückgabe behandelt?</p></div>
     </div>
@@ -93,7 +93,7 @@
 
   <section aria-labelledby="review-title">
     <p class="eyebrow">06 · Selbst prüfen</p>
-    <h2 id="review-title">Review it yourself</h2>
+    <h2 id="review-title">Selbst prüfen</h2>
     <ul class="check-list">
       <li>Kannst du alle globalen Ziele allein mit <kbd>Tab</kbd>, <kbd>Shift</kbd>+<kbd>Tab</kbd>, <kbd>Enter</kbd> und <kbd>Space</kbd> erreichen?</li>
       <li>Öffnen Disclosure-Buttons nur Inhalte und navigieren nicht gleichzeitig?</li>
@@ -115,7 +115,7 @@
     <div class="build-dna-panel">
       <div>
         <p class="eyebrow">how-to-web · Build DNA 0.1</p>
-        <h3>Portable Reconstruction Contract</h3>
+        <h3>Übertragbarer Rekonstruktionsvertrag</h3>
         <p>Ein Coding-Agent darf Framework, CSS-System und visuelle Tokens austauschen. Die Navigation muss aber dieselben Ziele, Rollen, Zustände, Responsive-Regeln und Accessibility-Verträge bewahren.</p>
       </div>
       <ul class="machine-links">
@@ -147,7 +147,7 @@ Passe die Umsetzung an meinen Stack an.</code></pre>
         <article class="prompt-card">
           <p class="eyebrow">Variantenbezogen</p>
           <h4>Disclosure-Navigation bauen</h4>
-          <pre><code>Baue mir die Variante „With Disclosures“ nach
+          <pre><code>Baue mir die Variante „Mit Aufklappgruppen“ nach
 https://blame76.github.io/how-to-web/elements/navigation/navbar/
 
 Nutze die Build DNA als Vertrag und das Beispiel nur

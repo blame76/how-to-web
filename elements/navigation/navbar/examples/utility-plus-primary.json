@@ -1,6 +1,6 @@
 {
   "id": "utility-plus-primary",
-  "label": "Utility + Primary",
+  "label": "Haupt- und Servicenavigation",
   "status": "ready",
   "demo_content": true,
   "context": "Global navigation with distinct primary and service destinations",

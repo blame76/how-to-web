@@ -1,4 +1,4 @@
-# Secondary Navigation — Bauanregung (Entwurf)
+# Sekundärnavigation — Bauanregung (Entwurf)
 
 Ziel: Biete Ziele innerhalb eines bereits gewählten Themenbereichs.
 

@@ -45,26 +45,26 @@ export function makeBrief(dna, source, decisions) {
 export function formatBuildBrief(payload) {
   const { build_dna: dna, decisions, source } = payload;
   return [
-    '# Build ' + dna.title,
-    'Use the full canonical Build DNA embedded below as the normative reconstruction contract; no network access is required. Adapt the implementation to the target project instead of copying a reference implementation or fictional example.',
-    'Use the decisions as implementation direction, not as overrides. Missing or unresolved answers are not instructions to guess. Ask for clarification and report blockers before implementing affected behaviour. If a selection gate exists and the pattern choice is open, assess the simplest suitable alternative first. Do not invent business data, backend guarantees, URLs, claims, or technical requirements.',
-    'Do not interpret contract status as certification. Current source status: ' + dna.status + '. If a contract is ready-for-review, review it and record limitations before presenting a production-ready result. Preserve required semantics, behaviour and accessibility; do not claim readiness based on a visual match.',
-    'Use existing components/tokens where appropriate. Report unresolved decisions, files changed, tests actually run and evidence.',
-    '## Selected decisions (project context; subordinate to the contract)',
+    '# Umsetzung: ' + dna.title,
+    'Verwende die unten vollständig eingebettete verbindliche Build DNA als Rekonstruktionsvertrag; ein Netzwerkzugriff ist nicht erforderlich. Passe die Umsetzung an das Zielprojekt an, statt die Referenzimplementierung oder ein fiktives Beispiel zu kopieren.',
+    'Nutze die Entscheidungen als Richtung für die Umsetzung, nicht zur Aufhebung vertraglicher Vorgaben. Fehlende oder ungeklärte Antworten sind keine Aufforderung zum Raten. Frage nach und melde Hindernisse, bevor du betroffenes Verhalten implementierst. Gibt es eine Auswahlprüfung und ist die Wahl des Musters offen, prüfe zuerst die einfachste geeignete Alternative. Erfinde keine Geschäftsdaten, Backend-Garantien, URLs, Behauptungen oder technischen Anforderungen.',
+    'Verstehe den Vertragsstatus nicht als Zertifizierung. Aktueller Quellenstatus: ' + dna.status + '. Wenn ein Vertrag den Status ready-for-review hat (zur Prüfung bereit), prüfe ihn und dokumentiere Einschränkungen, bevor du ein produktionsreifes Ergebnis präsentierst. Erhalte vorgeschriebene Semantik, Verhalten und Barrierefreiheit; behaupte keine Einsatzreife allein aufgrund optischer Übereinstimmung.',
+    'Nutze vorhandene Komponenten und Gestaltungsvorgaben, wo sinnvoll. Nenne offene Entscheidungen, geänderte Dateien, tatsächlich ausgeführte Tests und Nachweise.',
+    '## Gewählte Entscheidungen (Projektkontext; dem Vertrag untergeordnet)',
     JSON.stringify(decisions, null, 2),
-    '## Canonical Build DNA (version ' + dna.version + ')',
-    'Source: ' + source,
+    '## Verbindliche Build DNA (Version ' + dna.version + ')',
+    'Quelle: ' + source,
     JSON.stringify(dna, null, 2)
   ].join('\n\n');
 }
 
 export function formatReviewBrief(dna) {
   return [
-    '# Independent ' + dna.title + ' review',
-    'Inspect the actual implementation; do not treat a checked manual box as evidence. Run applicable interaction, reflow, accessibility and domain-specific tests. For every criterion, report PASS, FAIL, NOT APPLICABLE with reason, or NOT TESTED with reason and evidence. Report fixes separately. A schema-valid brief or automated accessibility check is not proof of full conformance.',
-    '## Acceptance criteria',
+    '# Unabhängige Prüfung: ' + dna.title + '',
+    'Untersuche die tatsächliche Umsetzung; ein gesetztes Kontrollkästchen ist kein Nachweis. Führe die relevanten Prüfungen zu Interaktion, Umbruch, Barrierefreiheit und fachlichen Anforderungen durch. Melde für jedes Kriterium BESTANDEN, NICHT BESTANDEN, NICHT ANWENDBAR mit Begründung oder NICHT GEPRÜFT mit Begründung und Nachweisen. Führe Korrekturen getrennt auf. Eine schemagültige Anleitung oder eine automatisierte Barrierefreiheitsprüfung beweist keine vollständige Konformität.',
+    '## Abnahmekriterien',
     dna.acceptance.map((item, index) => '- ' + (index + 1) + '. ' + item).join('\n'),
-    '## Canonical contract',
+    '## Verbindlicher Vertrag',
     JSON.stringify(dna, null, 2)
   ].join('\n\n');
 }

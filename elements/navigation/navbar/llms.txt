@@ -1,26 +1,44 @@
-# how-to-web Navbar
+# how-to-web – Hauptnavigation (Navbar)
 
-> Machine-readable reconstruction guidance for the how-to-web Navbar organism.
+> Biete konsistente globale Navigation zu den wichtigsten Zielen der Webseite und erhalte Orientierung und Bedienbarkeit über responsive Zustände hinweg.
 
-This path documents a framework-independent global website Navbar. Coding agents should use the Build DNA as the primary reconstruction contract. The visual examples demonstrate three implementations and are not the specification.
+## Verbindlicher Vertrag
 
-## Primary
+Rekonstruiere die Hauptnavigation anhand dieser Build DNA, statt Referenz-HTML zu kopieren. Passe Umsetzungsdetails an die Zieltechnik an. Bewahre die bereitgestellte Informationsarchitektur und frage nach fehlenden Navigationsentscheidungen, statt sie zu erfinden.
 
-- [Build DNA](./build-dna.json): Canonical reconstruction contract. Read this first.
-- [Navbar reference](./index.md): LLM-friendly anatomy, behavior, responsive and accessibility contract.
-- [Research](./RESEARCH.md): Current evidence and source links.
-- [Human reference](./): Interactive showcase and self-review guidance.
+Zweck, Einschränkungen, Verhalten und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.
 
-## Examples
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- [Simple](./examples/simple.json): Direct global navigation.
-- [With Disclosures](./examples/with-disclosures.json): Navigation with disclosure groups.
-- [Utility + Primary](./examples/utility-plus-primary.json): Primary plus service navigation.
+## Ressourcen
 
-## Source
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktive Referenz](./)
+- [Beispieldaten](./examples/simple.json)
+- [Beispieldaten](./examples/with-disclosures.json)
+- [Beispieldaten](./examples/utility-plus-primary.json)
+- [Quellrepository](https://github.com/blame76/how-to-web/tree/main/elements/navigation/navbar)
 
-- [GitHub source](https://github.com/blame76/how-to-web/tree/main/elements/navigation/navbar)
+## Einstiegspunkte für KI
 
-## Agent instruction
+- Baue eine Hauptnavigation anhand des allgemeinen how-to-web-Vertrags.
+- Baue eine dokumentierte Variante und erhalte den allgemeinen Vertrag als verbindlich.
+- Passe den Navigationsvertrag an bestehende Technik und Gestaltung an.
 
-Reconstruct from Build DNA rather than copying HTML. Preserve the supplied information architecture, native link/button semantics, current-page state, disclosure behavior, responsive continuity and accessibility. Mobile is a responsive state, not a different navigation model. Ask for missing navigation decisions instead of inventing them.
+## Abnahmekriterien
+
+- Jedes bereitgestellte globale Ziel ist als echter Link erreichbar.
+- Das Startseiten-/Markenziel ist ein echter Link.
+- Die aktuelle Seite ist sichtbar unterscheidbar und programmatisch erkennbar, wenn sie vorgegeben ist.
+- Aufklappgruppen verwenden Schaltflächen mit erkennbarem Öffnungszustand und benötigen kein Überfahren mit der Maus.
+- Normale Navigation mit Tab und Shift+Tab erreicht alle bedienbaren Steuerelemente und Links.
+- Escape schließt einen geöffneten Aufklappbereich oder das schmale Navigationsfeld und stellt logischen Fokus wieder her.
+- Breite und schmale Zustände bewahren Beschriftungen, Linkziele und Reihenfolge.
+- Bei schmalen Ansichten verschwindet kein wesentliches Navigationsziel.
+- Bei 320 CSS-Pixeln entsteht kein horizontaler Überlauf.
+- Die Navigation bleibt bei 200 % Zoom nutzbar.
+- Zeiger-Zielgrößen erfüllen das WCAG-2.2-Minimum oder eine dokumentierte Ausnahme.
+- Haftende oder überlagernde Elemente verdecken fokussierte Komponenten nicht vollständig.
+- Die umgebende Seite bietet eine Möglichkeit zum Überspringen wiederholter Navigation.

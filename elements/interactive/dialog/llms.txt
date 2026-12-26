@@ -1,33 +1,45 @@
-# how-to-web Dialog
+# how-to-web – Dialog
 
-> Reconstruction guidance for the how-to-web modal Dialog organism.
+> Unterbrich den aktuellen Kontext nur, wenn eine gezielte Aufgabe oder Entscheidung vorübergehend modale Aufmerksamkeit erfordert.
 
-Use [Build DNA](./build-dna.json) as the normative contract. The examples demonstrate different focus strategies; they are not separate specifications.
+## Verbindlicher Vertrag
 
-## Primary
+Rekonstruiere anhand dieser Build DNA, statt Referenz-HTML zu kopieren. Nutze natives Dialogverhalten, wenn die Zielplattform es unterstützt. Frage nach fehlenden Entscheidungen zu Modalität, Schließen, Fokus und Arbeitsablauf, statt sie zu erfinden.
 
-- [Build DNA](./build-dna.json)
-- [Dialog reference](./index.md)
-- [Research](./RESEARCH.md)
-- [Human reference](./)
+Zweck, Einschränkungen, Verhalten und Barrierefreiheit haben Vorrang vor optischer Ähnlichkeit.
 
-## Variants
+Die Beispiele zeigen konkrete Ausprägungen und ersetzen nicht den allgemeinen Vertrag.
 
-- [Information data](./examples/information.json)
-- [Information example](./examples/information.html)
-- [Form data](./examples/form.json)
-- [Form example](./examples/form.html)
-- [Confirmation data](./examples/confirmation.json)
-- [Confirmation example](./examples/confirmation.html)
+## Ressourcen
 
-## Platform notes
+- [Build DNA – verbindlicher Vertrag](./build-dna.json)
+- [Deutschsprachige Kurzreferenz](./index.md)
+- [Recherche und Quellen](./RESEARCH.md)
+- [Interaktive Referenz](./)
+- [Beispieldaten](./examples/information.json)
+- [Interaktives Beispiel](./examples/information.html)
+- [Beispieldaten](./examples/form.json)
+- [Interaktives Beispiel](./examples/form.html)
+- [Beispieldaten](./examples/confirmation.json)
+- [Interaktives Beispiel](./examples/confirmation.html)
 
-- Prefer native `<dialog>` + `showModal()`.
-- For cancellation/dismissal, `requestClose()` is the preferred modern close-request API when supported; fall back as needed.
-- `closedby` may express light dismiss but is not a required baseline capability.
-- Invoker Commands may be used declaratively on current browser targets, but are an implementation option rather than part of the normative contract.
-- Use `aria-describedby` selectively; avoid flattening long structured content into one large description.
+## Einstiegspunkte für KI
 
-## Agent instruction
+- Baue einen allgemeinen modalen Dialog.
+- Baue den Dialog für längere Informationen.
+- Baue einen Dialog mit Aufgabenformular.
+- Baue einen Bestätigungsdialog für eine destruktive Aktion.
+- Passe den Dialogvertrag an vorhandene Technik an.
 
-Preserve modal semantics, accessible naming, initial-focus strategy, background inertness, Escape, explicit dismissal and focus return. Prefer native dialog behavior when available. Do not invent backdrop-close, destructive defaults or workflow side effects.
+## Abnahmekriterien
+
+- Der Dialog hat einen zugänglichen Namen.
+- Beim Öffnen des modalen Dialogs wird Hintergrundinhalt nicht interaktiv.
+- Der anfängliche Fokus entspricht der dokumentierten aufgabenspezifischen Strategie.
+- Tab und Shift+Tab bleiben innerhalb des modalen Dialogs.
+- Escape schließt den obersten modalen Dialog.
+- Eine sichtbare ausdrückliche Schließen- oder Abbrechen-Aktion existiert.
+- Beim Schließen kehrt der Fokus zum Auslöser zurück, sofern kein anderes logisches Ziel im Arbeitsablauf dokumentiert ist.
+- Eine destruktive Bestätigung fokussiert nicht anfänglich die destruktive Aktion.
+- Der Dialog bleibt bei 320 CSS-Pixeln und 200 % Zoom nutzbar.
+- Bei geöffnetem Dialog entsteht kein unbeabsichtigter horizontaler Seitenüberlauf.

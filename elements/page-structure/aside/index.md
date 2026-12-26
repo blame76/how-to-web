@@ -1,4 +1,4 @@
-# Aside — Bauanregung (Entwurf)
+# Ergänzender Inhalt — Bauanregung (Entwurf)
 
 Ziel: Kennzeichne Inhalt, der den Hauptinhalt ergänzt, aber für ihn nicht zwingend ist.
 

@@ -1,4 +1,4 @@
-# Embed — Bauanregung (Entwurf)
+# Eingebetteter Inhalt — Bauanregung (Entwurf)
 
 Ziel: Bette Inhalte nur ein, wenn ihr Nutzen die Abhängigkeit rechtfertigt.
 

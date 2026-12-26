@@ -1,4 +1,4 @@
-# Disclosure — Bauanregung (Entwurf)
+# Aufklappbarer Inhalt — Bauanregung (Entwurf)
 
 Ziel: Zeige ergänzenden Inhalt mit einem verständlichen Umschalter.
 

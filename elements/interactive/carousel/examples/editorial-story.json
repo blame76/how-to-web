@@ -1,6 +1,6 @@
 {
   "id": "editorial-story",
-  "label": "Editorial / Visual Story",
+  "label": "Redaktionelle Bildgeschichte",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "carousel": {

@@ -1,4 +1,4 @@
-# Image — Bauanregung (Entwurf)
+# Bild — Bauanregung (Entwurf)
 
 Ziel: Zeige ein Bild mit angemessenem Alternativtext und stabiler Geometrie.
 

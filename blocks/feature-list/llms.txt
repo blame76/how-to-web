@@ -1,8 +1,8 @@
-# Feature List
+# Eigenschaftenliste
 
-> Illustrative draft only. Not a canonical Build DNA contract.
+> Anschauungsentwurf, kein verbindlicher Build-DNA-Vertrag.
 
-- [Draft instruction](index.md)
-- [Illustration](index.html#example)
-- [Example manifest](examples/variants.json)
-- [Research boundaries](../../docs/library-drafts/RESEARCH.md)
+- [Bauanregung](index.md)
+- [Anschauungsbeispiel](index.html#example)
+- [Beispielmanifest](examples/variants.json)
+- [Recherche-Leitplanken](../../docs/library-drafts/RESEARCH.md)

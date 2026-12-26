@@ -1,4 +1,4 @@
-# Paragraph — Bauanregung (Entwurf)
+# Absatz — Bauanregung (Entwurf)
 
 Ziel: Forme gut lesbare Absätze um einen zusammengehörigen Gedanken.
 

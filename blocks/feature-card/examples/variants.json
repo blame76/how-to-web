@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "icon-led",
-      "label": "Icon Led",
+      "label": "Symbolorientiert",
       "example": null
     },
     {
       "id": "image-led",
-      "label": "Image Led",
+      "label": "Bildorientiert",
       "example": null
     },
     {
       "id": "text-only",
-      "label": "Text Only",
+      "label": "Nur Text",
       "example": "../index.html#example"
     }
   ],

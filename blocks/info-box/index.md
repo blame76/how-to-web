@@ -1,4 +1,4 @@
-# Info Box — Bauanregung (Entwurf)
+# Infokasten — Bauanregung (Entwurf)
 
 Ziel: Gib eine Zusatzinformation an der Stelle, an der sie gebraucht wird.
 

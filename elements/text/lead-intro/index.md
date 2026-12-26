@@ -1,4 +1,4 @@
-# Lead / Intro — Bauanregung (Entwurf)
+# Einleitung — Bauanregung (Entwurf)
 
 Ziel: Gib am Anfang kurz Orientierung zu Inhalt und Nutzen.
 

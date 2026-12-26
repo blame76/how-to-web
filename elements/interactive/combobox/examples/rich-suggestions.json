@@ -1,6 +1,6 @@
 {
   "id": "rich-suggestions",
-  "label": "Rich Suggestions",
+  "label": "Erweiterte Vorschläge",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "combobox": {

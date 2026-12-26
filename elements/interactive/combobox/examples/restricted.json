@@ -1,6 +1,6 @@
 {
   "id": "restricted",
-  "label": "Restricted Selection",
+  "label": "Eingeschränkte Auswahl",
   "status": "ready",
   "conforms_to": "../build-dna.json",
   "combobox": {

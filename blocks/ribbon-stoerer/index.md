@@ -1,4 +1,4 @@
-# Ribbon / Störer — Bauanregung (Entwurf)
+# Störer — Bauanregung (Entwurf)
 
 Ziel: Markiere einen zeitlich begrenzten Hinweis, ohne die Hauptinformation zu verdecken.
 

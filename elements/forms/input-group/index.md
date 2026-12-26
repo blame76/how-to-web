@@ -1,4 +1,4 @@
-# Input Group — Bauanregung (Entwurf)
+# Eingabegruppe — Bauanregung (Entwurf)
 
 Ziel: Kombiniere Eingabe und ergänzende Einheit oder Aktion.
 

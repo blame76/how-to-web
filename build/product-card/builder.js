@@ -6,17 +6,17 @@ const status = byId('export-status');
 const ref = '../../blocks/product-card/build-dna.json';
 const source = 'https://blame76.github.io/how-to-web/blocks/product-card/build-dna.json';
 const variants = {
-  'premium-retail': 'Prioritize useful product imagery and visual comparison.',
-  'technical-retail': 'Prioritize supplied, structured specifications; never invent technical data.',
-  compact: 'Reduce secondary information, but retain required semantics, content and controls.'
+  'premium-retail': 'Priorisiere nützliche Produktbilder und den visuellen Vergleich.',
+  'technical-retail': 'Priorisiere bereitgestellte strukturierte Eigenschaften; erfinde keine technischen Daten.',
+  compact: 'Reduziere Zusatzinformationen, erhalte aber vorgeschriebene Semantik, Inhalte und Bedienelemente.'
 };
 let dna = null;
 let payload = null;
 const preview = byId('preview-image');
 const views = {
-  front: ['hoodie-studio-front-480.webp','Example: grey oversized hoodie, front view'],
-  detail: ['hoodie-studio-front-480.webp','Example: cropped detail of the grey hoodie'],
-  back: ['hoodie-moon-back-480.webp','Example: rear view of a person in a hoodie on the Moon']
+  front: ['hoodie-studio-front-480.webp','Beispiel: grauer Oversize-Kapuzenpullover, Vorderansicht'],
+  detail: ['hoodie-studio-front-480.webp','Beispiel: vergrößerter Ausschnitt des grauen Kapuzenpullovers'],
+  back: ['hoodie-moon-back-480.webp','Beispiel: Rückansicht einer Person im Kapuzenpullover auf dem Mond']
 };
 function setView(view) {
   const [file, alt] = views[view];
@@ -59,10 +59,10 @@ function update() {
   brief.value = formatBuildBrief(payload);
 }
 async function copyText(value, fallbackElement) {
-  if (await copyToClipboard(value)) status.textContent = 'Copied. Paste into your preferred AI or share with a developer.';
+  if (await copyToClipboard(value)) status.textContent = 'Kopiert. Füge den Text in deine bevorzugte KI ein oder teile ihn mit einem Entwickler.';
   else {
     fallbackElement.focus(); fallbackElement.select();
-    status.textContent = 'Clipboard unavailable. The text is selected; copy it manually.';
+    status.textContent = 'Zwischenablage nicht verfügbar. Der Text ist ausgewählt; kopiere ihn manuell.';
   }
 }
 
@@ -74,7 +74,7 @@ function getCheckState() {
 function reportCheckState() {
   if (!dna) return;
   const items = getCheckState();
-  byId('check-status').textContent = items.filter(item => item.checked).length + ' of ' + items.length + ' checks marked reviewed.';
+  byId('check-status').textContent = items.filter(item => item.checked).length + ' von ' + items.length + ' Prüfungen als geprüft markiert.';
 }
 function renderChecklist() {
   const target = byId('checklist');
@@ -93,7 +93,7 @@ function renderChecklist() {
   fallback.id = 'review-output';
   fallback.hidden = true;
   const label = document.createElement('label');
-  label.htmlFor = 'review-text'; label.textContent = 'Review brief';
+  label.htmlFor = 'review-text'; label.textContent = 'Prüfanleitung';
   const review = document.createElement('textarea');
   review.id = 'review-text'; review.className = 'output'; review.readOnly = true;
   fallback.append(label, review);
@@ -106,11 +106,11 @@ async function init() {
     update();
     renderChecklist();
     for (const id of ['copy-brief','download-brief','download-json','copy-review']) byId(id).disabled = false;
-    status.textContent = 'Build DNA ' + dna.version + ' loaded.';
+    status.textContent = 'Build DNA ' + dna.version + ' geladen.';
   } catch {
-    brief.value = 'The build contract could not be loaded. Download the canonical Build DNA via the link below. No partial brief has been generated.';
-    status.textContent = 'Export unavailable: the canonical contract could not be loaded.';
-    byId('checklist').textContent = 'Acceptance criteria unavailable. Open the canonical Build DNA.';
+    brief.value = 'Der Bauvertrag konnte nicht geladen werden. Lade die verbindliche Build DNA über den folgenden Link herunter. Es wurde keine unvollständige Anleitung erstellt.';
+    status.textContent = 'Export nicht verfügbar: Der verbindliche Vertrag konnte nicht geladen werden.';
+    byId('checklist').textContent = 'Abnahmekriterien nicht verfügbar. Öffne die verbindliche Build DNA.';
   }
 }
 form.addEventListener('input', update);
@@ -126,14 +126,14 @@ byId('download-json').addEventListener('click', () => downloadText('product-card
 byId('copy-review').addEventListener('click', async () => {
   const review = formatReviewBrief(dna);
   if (await copyToClipboard(review)) {
-    byId('check-status').textContent = 'Review brief copied.';
+    byId('check-status').textContent = 'Prüfanleitung kopiert.';
   } else {
     const fallback = byId('review-output');
     fallback.hidden = false;
     byId('review-text').value = review;
     byId('review-text').focus();
     byId('review-text').select();
-    byId('check-status').textContent = 'Clipboard unavailable. Copy the selected review text manually.';
+    byId('check-status').textContent = 'Zwischenablage nicht verfügbar. Kopiere die ausgewählte Prüfanleitung manuell.';
   }
 });
 byId('reset-checks').addEventListener('click', () => {

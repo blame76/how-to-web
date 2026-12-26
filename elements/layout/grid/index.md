@@ -1,4 +1,4 @@
-# Grid — Bauanregung (Entwurf)
+# Raster — Bauanregung (Entwurf)
 
 Ziel: Definiere Spalten und Zeilen für zusammengehörige Inhalte.
 

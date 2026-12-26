@@ -1,4 +1,4 @@
-# Toast — Bauanregung (Entwurf)
+# Kurzmeldung (Toast) — Bauanregung (Entwurf)
 
 Ziel: Zeige kurzes Feedback, ohne den laufenden Arbeitsablauf zu unterbrechen.
 

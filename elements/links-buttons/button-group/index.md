@@ -1,4 +1,4 @@
-# Button Group — Bauanregung (Entwurf)
+# Schaltflächengruppe — Bauanregung (Entwurf)
 
 Ziel: Ordne mehrere zusammengehörige Aktionen als erkennbare Gruppe.
 

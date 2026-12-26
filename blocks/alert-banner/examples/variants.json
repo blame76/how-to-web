@@ -5,17 +5,17 @@
   "variants": [
     {
       "id": "informational",
-      "label": "Informational",
+      "label": "Information",
       "example": "../index.html#example"
     },
     {
       "id": "urgent",
-      "label": "Urgent",
+      "label": "Dringend",
       "example": null
     },
     {
       "id": "outcome",
-      "label": "Outcome",
+      "label": "Ergebnis",
       "example": null
     }
   ],

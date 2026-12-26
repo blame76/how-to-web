@@ -1,4 +1,4 @@
-# Section — Bauanregung (Entwurf)
+# Abschnitt — Bauanregung (Entwurf)
 
 Ziel: Fasse einen zusammengehörigen Themenabschnitt mit sichtbarem Titel.
 

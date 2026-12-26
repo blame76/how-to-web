@@ -1,4 +1,4 @@
-# Code — Bauanregung (Entwurf)
+# Quellcode — Bauanregung (Entwurf)
 
 Ziel: Stelle Code als Code dar, ohne ihn auszuführen.
 

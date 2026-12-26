@@ -1,4 +1,4 @@
-# Anchor Navigation — Bauanregung (Entwurf)
+# Sprungnavigation — Bauanregung (Entwurf)
 
 Ziel: Führe gezielt zu Abschnitten derselben Seite.
 

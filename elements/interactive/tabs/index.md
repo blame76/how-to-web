@@ -1,4 +1,4 @@
-# Tabs — Bauanregung (Entwurf)
+# Registerkarten (Tabs) — Bauanregung (Entwurf)
 
 Ziel: Wechsle innerhalb einer Ansicht zwischen mehreren gleichrangigen Inhalten.
 

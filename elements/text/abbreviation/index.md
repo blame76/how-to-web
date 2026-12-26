@@ -1,4 +1,4 @@
-# Abbreviation — Bauanregung (Entwurf)
+# Abkürzung — Bauanregung (Entwurf)
 
 Ziel: Mache Abkürzungen beim ersten Auftreten verständlich.
 

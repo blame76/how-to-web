@@ -1,4 +1,4 @@
-# Skeleton — Bauanregung (Entwurf)
+# Ladeplatzhalter — Bauanregung (Entwurf)
 
 Ziel: Reserviere beim Laden Platz für die spätere Darstellung.
 
