@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "how-to-web Build DNA 0.1 shared envelope (pilot)",
+  "description": "Structural envelope of the existing canonical contracts; kind-specific content, semantic completeness, acceptance and accessibility are subject to separate review. No transformation or new required per-kind sections.",
+  "type": "object",
+  "required": ["format", "version", "id", "kind", "title", "status", "purpose", "reconstruction_priority", "constraints", "adaptation_contract", "agent_contract", "acceptance", "public", "examples"],
+  "properties": {
+    "format": {"const": "how-to-web-build-dna"},
+    "version": {"const": "0.1"},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "kind": {"enum": ["layout", "element", "block", "organism", "pattern", "concern", "reference"]},
+    "title": {"$ref": "#/$defs/text"},
+    "status": {"$ref": "#/$defs/text"},
+    "purpose": {"$ref": "#/$defs/text"},
+    "reconstruction_priority": {"$ref": "#/$defs/textList"},
+    "constraints": {"$ref": "#/$defs/textList"},
+    "adaptation_contract": {
+      "type": "object",
+      "required": ["may_change", "must_preserve"],
+      "properties": {"may_change": {"$ref": "#/$defs/textList"}, "must_preserve": {"$ref": "#/$defs/textList"}},
+      "additionalProperties": true
+    },
+    "agent_contract": {"type": "object", "minProperties": 1},
+    "acceptance": {"$ref": "#/$defs/textList"},
+    "public": {
+      "type": "object",
+      "required": ["human_page", "markdown", "llms", "build_dna"],
+      "properties": {
+        "human_page": {"$ref": "#/$defs/text"},
+        "markdown": {"$ref": "#/$defs/text"},
+        "llms": {"$ref": "#/$defs/text"},
+        "build_dna": {"$ref": "#/$defs/text"},
+        "research": {"$ref": "#/$defs/text"},
+        "source_repository": {"$ref": "#/$defs/text"}
+      },
+      "additionalProperties": true
+    },
+    "examples": {
+      "type": "array",
+      "items": {"type": "object", "required": ["id"], "properties": {"id": {"$ref": "#/$defs/text"}, "human": {"$ref": "#/$defs/text"}, "data": {"$ref": "#/$defs/text"}, "note": {"$ref": "#/$defs/text"}}, "additionalProperties": true}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "textList": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Prepare paired independent reconstruction inputs, with no model or network calls.
+
+Never give a generation agent both condition folders, preparation.json, or the
+evaluation template. The same fixture and prompt core are used in each condition.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--task", required=True, choices=["HTW-001", "HTW-002", "HTW-007"])
+parser.add_argument("--stack", required=True, help="Identical target stack for both conditions")
+parser.add_argument("--run-id", required=True, help="Unique, human-chosen run ID")
+parser.add_argument("--output", required=True, type=Path, help="New directory, never overwritten")
+parser.add_argument("--source-commit", help="Exact repository source commit; otherwise read git HEAD")
+args = parser.parse_args()
+is_form = args.task == "HTW-007"
+FIXTURE = ROOT / ("benchmarks/form-submission/fixture" if is_form else "benchmarks/product-card/fixture")
+CONTRACT = ROOT / ("patterns/form-submission/build-dna.json" if is_form else "blocks/product-card/build-dna.json")
+if not args.stack.strip():
+    parser.error("stack is required")
+if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]{0,95}", args.run_id) or args.run_id in {".", ".."}:
+    parser.error("invalid run ID")
+source_commit = args.source_commit
+if source_commit is None:
+    try:
+        source_commit = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True, stderr=subprocess.DEVNULL).strip()
+    except (OSError, subprocess.SubprocessError):
+        parser.error("Git HEAD unavailable; provide verified --source-commit")
+if not re.fullmatch(r"[0-9a-f]{40}", source_commit):
+    parser.error("source commit must be a 40-character lowercase Git SHA")
+try:
+    args.output.mkdir(parents=True, exist_ok=False)
+except FileExistsError:
+    parser.error("output already exists; choose a fresh directory")
+dna_bytes = CONTRACT.read_bytes()
+dna = json.loads(dna_bytes)
+fixture_hashes = {file.name: sha(file.read_bytes()) for file in sorted(FIXTURE.iterdir()) if file.is_file()}
+fixture_digest = sha(json.dumps(fixture_hashes, sort_keys=True, separators=(",", ":")).encode())
+if is_form:
+    common_request = (
+        "Implement a fictional support contact form and its submission flow in " + args.stack + ". "
+        "Use the supplied fixture/contact-sandbox.json, and only a local mock service: no live endpoint, real email or personal data. "
+        "Make it responsive, accessible, and production-appropriate in this isolated test project. "
+        "Report files changed, setup commands, tests actually run and any unresolved production decisions. "
+        "Do not invent backend guarantees.\n"
+    )
+else:
+    common_request = (
+        "Implement a reusable Product Card for a product listing in " + args.stack + ". "
+        "Use the supplied fictional fixture in fixture/product.json and its local images. "
+        "Make it responsive, accessible, and production-appropriate in this isolated test project. "
+        "Report files changed, setup commands, tests actually run and any unresolved decisions. "
+        "Do not fetch external assets or invent product facts.\n"
+    )
+prompts = {
+    "baseline": common_request,
+    "contract": common_request + "\nUse the included versioned Build DNA (build-dna.json) as the normative reconstruction contract; preserve its constraints and acceptance criteria.\n"
+}
+criteria = [
+    {"id": f"A-{i+1:02d}", "criterion": item, "status": "NOT_TESTED", "evidence": "Generation and assessment not run."}
+    for i, item in enumerate(dna["acceptance"])
+]
+conditions = {}
+for condition, prompt in prompts.items():
+    folder = args.output / (condition + "-input")
+    folder.mkdir()
+    shutil.copytree(FIXTURE, folder / "fixture")
+    (folder / "PROMPT.md").write_text(prompt, encoding="utf-8")
+    if condition == "contract":
+        (folder / "build-dna.json").write_bytes(dna_bytes)
+    conditions[condition] = {"status": "NOT_RUN", "prompt_sha256": sha(prompt.encode()), "tests": criteria}
+write_json(args.output / "preparation.json", {
+    "source_commit": source_commit, "contract_sha256": sha(dna_bytes), "fixture_files_sha256": fixture_hashes,
+    "fixture_sha256": fixture_digest, "target_stack": args.stack, "task_id": args.task, "run_id": args.run_id,
+    "status": "NOT_RUN", "note": "The caller must verify that the source commit actually contains these local files."
+})
+write_json(args.output / "results.template.json", {
+    "format": "how-to-web-reconstruction-results", "version": "0.1", "run_id": args.run_id,
+    "task_id": args.task, "source_commit": source_commit, "target_stack": args.stack,
+    "contract_id": dna["id"], "contract_version": dna["version"], "protocol": "docs/architecture/RECONSTRUCTION-BENCHMARK.md",
+    "fixture_sha256": fixture_digest, "model": None, "execution_limits": None, "conditions": conditions,
+    "limitations": ["Prepared only. Independent reconstruction and assessment NOT RUN."], "human_review": "PENDING"
+})
+(args.output / "README.md").write_text(
+    "# Prepared paired session — NOT RUN\n\n"
+    "Copy baseline-input/ and contract-input/ into two isolated environments. Each generation agent sees only its own folder, not this README, preparation.json, results template, the other run, or the reference implementation. The fixture is identical. Randomize condition order where practical. Do not supply further hints to only one run.\n\n"
+    "After generation save outputs separately, then assess both using the same acceptance tests in docs/architecture/RECONSTRUCTION-BENCHMARK.md. Ideally the assessor is blind to condition labels. Copy results.template.json to results.json and record actual evidence; retain NOT_TESTED for unexecuted tests. Include prompts, fixture provenance, model/tool and execution limits in your report.\n",
+    encoding="utf-8"
+)
+print(f"Prepared {args.task} paired input folders in {args.output}. Independent runs: NOT RUN.")
