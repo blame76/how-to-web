@@ -1,0 +1,26 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"how-to-web Open Calls 0.1",
+  "type":"object",
+  "required":["format","version","repository","instructions","tasks"],
+  "properties":{
+    "format":{"const":"how-to-web-open-calls"},
+    "version":{"const":"0.1"},
+    "repository":{"type":"string","minLength":1},
+    "instructions":{"type":"string","minLength":1},
+    "tasks":{"type":"array","minItems":1,"items":{
+      "type":"object",
+      "required":["id","title","type","scope","input","work","output","acceptance"],
+      "properties":{
+        "id":{"type":"string","pattern":"^HTW-[0-9]{3}$"},
+        "title":{"type":"string","minLength":1},
+        "type":{"type":"string","minLength":1},
+        "scope":{"type":"string","minLength":1},
+        "input":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string","minLength":1}},
+        "work":{"type":"string","minLength":1},
+        "output":{"type":"string","minLength":1},
+        "acceptance":{"type":"array","minItems":1,"items":{"type":"string","minLength":1}}
+      }
+    }}
+  }
+}
