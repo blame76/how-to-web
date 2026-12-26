@@ -2,67 +2,120 @@
   "format": "how-to-web-open-calls",
   "version": "0.1",
   "repository": "https://github.com/blame76/how-to-web",
-  "instructions": "Read AGENTS.md and CONTRIBUTING.md from the repository. Work on one task, from the latest reviewed main. Coordinate before coding; use a unique branch, never push main or merge automatically. For a chat-only assistant, return the requested report as Markdown for a human to review. Use only material you are authorized to access, disclose tool limitations, and never submit secrets, private data, false evidence or copyrighted third-party assets. Code and documentation must be compatible with MIT. Report model/tools if known, actual tests run, limits and human review status. Keep changes in the permitted output paths. If blocked, deliver a findings-only report instead of improvising requirements.",
+  "instructions": "Read AGENTS.md and CONTRIBUTING.md from the repository. Work on one task, from the latest reviewed main. During the public workbench pilot, if this manifest is not yet on main, use the draft PR head branch feature/public-workbench-open-calls as the read-only source and pin its commit; place proposed results on your own separate branch. Coordinate before coding; use a unique branch, never push main or merge automatically. For a chat-only assistant, return the requested report as Markdown for a human to review. Use only material you are authorized to access, disclose tool limitations, and never submit secrets, private data, false evidence or copyrighted third-party assets. Code and documentation must be compatible with MIT. Report model/tools if known, actual tests run, limits and human review status. Keep changes in the permitted output paths. If blocked, deliver a findings-only report instead of improvising requirements.",
   "tasks": [
     {
       "id": "HTW-001",
       "title": "Product card: blind reconstruction in plain HTML",
       "type": "benchmark",
       "scope": "60–90 min; browser/test runner useful",
-      "input": ["blocks/product-card/build-dna.json", "docs/architecture/BUILD-DNA.md", "docs/architecture/RECONSTRUCTION-BENCHMARK.md"],
+      "input": [
+        "blocks/product-card/build-dna.json",
+        "docs/architecture/BUILD-DNA.md",
+        "docs/architecture/RECONSTRUCTION-BENCHMARK.md"
+      ],
       "work": "Run the benchmark using plain HTML/CSS/JS and fixed fictional input. Compare a short baseline request against a request with the exact canonical Build DNA. Isolate contexts and do not read reference implementation code. Record both outputs and assessment independently; if you cannot execute tests, mark NOT TESTED.",
       "output": "contributions/HTW-001/<unique-run-id>/ (report.md, input.md, baseline/, contract/, results.json; do not edit production code)",
-      "acceptance": ["Pin commit, model/version if known and prompts. Include neutral identical fixture and exact contract version.", "Report each criterion for both conditions with evidence or NOT TESTED; no invented metrics.", "Record divergences, limitations, failures and any follow-up hypotheses without claiming statistical significance."]
+      "acceptance": [
+        "Pin commit, model/version if known and prompts. Include neutral identical fixture and exact contract version.",
+        "Report each criterion for both conditions with evidence or NOT TESTED; no invented metrics.",
+        "Record divergences, limitations, failures and any follow-up hypotheses without claiming statistical significance."
+      ]
     },
     {
       "id": "HTW-002",
       "title": "Product card: independent reconstruction in React or Vue",
       "type": "benchmark",
       "scope": "60–90 min; framework tooling useful",
-      "input": ["blocks/product-card/build-dna.json", "docs/architecture/BUILD-DNA.md", "docs/architecture/RECONSTRUCTION-BENCHMARK.md"],
+      "input": [
+        "blocks/product-card/build-dna.json",
+        "docs/architecture/BUILD-DNA.md",
+        "docs/architecture/RECONSTRUCTION-BENCHMARK.md"
+      ],
       "work": "Repeat the paired benchmark in a framework of your choice. Use the same task and fixture for both conditions; do not consume the reference HTML or change the shared contract. Explain framework-specific blockers and whether the contract remains portable.",
       "output": "contributions/HTW-002/<unique-run-id>/ (report.md, input.md, baseline/, contract/, results.json)",
-      "acceptance": ["Report stack/version, setup commands and environment assumptions.", "Compare behavioural acceptance criteria for both conditions with evidence or NOT TESTED.", "No production dependency changes, no claim of general superiority based on one run."]
+      "acceptance": [
+        "Report stack/version, setup commands and environment assumptions.",
+        "Compare behavioural acceptance criteria for both conditions with evidence or NOT TESTED.",
+        "No production dependency changes, no claim of general superiority based on one run."
+      ]
     },
     {
       "id": "HTW-003",
       "title": "Audit the Build DNA for over-specification",
       "type": "review",
       "scope": "30–45 min; chat-only suitable",
-      "input": ["blocks/product-card/build-dna.json", "blocks/product-card/RESEARCH.md", "docs/architecture/BUILD-DNA.md"],
+      "input": [
+        "blocks/product-card/build-dna.json",
+        "blocks/product-card/RESEARCH.md",
+        "docs/architecture/BUILD-DNA.md"
+      ],
       "work": "Identify normative requirements that are really design defaults, genuine quality constraints, ambiguous or contradictory requirements, and data assumptions. In particular evaluate media ratio, width cap, precedence of accessibility, and variant interactions. Do not change the contract.",
       "output": "contributions/HTW-003/<unique-run-id>/report.md",
-      "acceptance": ["For each finding cite exact JSON path and text; distinguish evidence from recommendation.", "Propose a backwards-compatible migration or explicitly flag a breaking change.", "Separate objectively testable requirements from contextual/manual checks."]
+      "acceptance": [
+        "For each finding cite exact JSON path and text; distinguish evidence from recommendation.",
+        "Propose a backwards-compatible migration or explicitly flag a breaking change.",
+        "Separate objectively testable requirements from contextual/manual checks."
+      ]
     },
     {
       "id": "HTW-004",
       "title": "Form submission: requirements builder specification",
       "type": "design",
       "scope": "30–60 min; chat-only suitable",
-      "input": ["patterns/form-submission/build-dna.json", "patterns/form-submission/RESEARCH.md", "build/product-card/index.html", "build/product-card/builder.js"],
+      "input": [
+        "patterns/form-submission/build-dna.json",
+        "patterns/form-submission/RESEARCH.md",
+        "build/product-card/index.html",
+        "build/product-card/builder.js"
+      ],
       "work": "Draft the decisions, user-facing wording, export structure and manual acceptance checks for a future form-submission builder. Preserve unknown outcome, retry safety and server validation. Do not implement or modify the live builder.",
       "output": "contributions/HTW-004/<unique-run-id>/report.md",
-      "acceptance": ["Map every proposed question to the existing contract and identify unanswered decisions.", "Include a safe example for a failed or uncertain submission, without inventing back-end guarantees.", "Provide a standalone example build brief and review brief."]
+      "acceptance": [
+        "Map every proposed question to the existing contract and identify unanswered decisions.",
+        "Include a safe example for a failed or uncertain submission, without inventing back-end guarantees.",
+        "Provide a standalone example build brief and review brief."
+      ]
     },
     {
       "id": "HTW-005",
       "title": "Accessibility and plain-language review of the public workbench",
       "type": "review",
       "scope": "30–60 min; browser or human review",
-      "input": ["index.html", "build/product-card/index.html", "build/product-card/builder.js", "assets/workbench.css", "open-calls/index.html"],
+      "input": [
+        "index.html",
+        "build/product-card/index.html",
+        "build/product-card/builder.js",
+        "assets/workbench.css",
+        "open-calls/index.html"
+      ],
       "work": "Review actual keyboard operation, narrow-screen layout, labels, contrast, status messages, copy/download and user comprehension. If only source access is available, mark browser checks NOT TESTED. List reproducible problems before suggesting changes.",
       "output": "contributions/HTW-005/<unique-run-id>/report.md",
-      "acceptance": ["Give exact route, browser/viewport, steps and expected/observed results.", "Separate automated, manual and source-only evidence.", "Prioritize concrete barriers; do not claim WCAG conformance."]
+      "acceptance": [
+        "Give exact route, browser/viewport, steps and expected/observed results.",
+        "Separate automated, manual and source-only evidence.",
+        "Prioritize concrete barriers; do not claim WCAG conformance."
+      ]
     },
     {
       "id": "HTW-006",
       "title": "Propose a common machine-readable contract schema",
       "type": "architecture",
       "scope": "45–90 min; chat-only or local validator",
-      "input": ["docs/architecture/BUILD-DNA.md", "blocks/product-card/build-dna.json", "patterns/form-submission/build-dna.json", "elements/interactive/dialog/build-dna.json", "concerns/page-metadata/build-dna.json"],
+      "input": [
+        "docs/architecture/BUILD-DNA.md",
+        "blocks/product-card/build-dna.json",
+        "patterns/form-submission/build-dna.json",
+        "elements/interactive/dialog/build-dna.json",
+        "concerns/page-metadata/build-dna.json"
+      ],
       "work": "Propose a small JSON Schema for genuine common fields, allowing kind-specific contractual content. Test against the available fixtures where possible. Do not change canonical contracts or claim semantic validity from schema validation alone.",
       "output": "contributions/HTW-006/<unique-run-id>/ (report.md, optional draft.schema.json and validation results)",
-      "acceptance": ["Distinguish required shared fields from kind-specific extensions.", "Document each validation failure, schema assumptions and migration impact.", "Avoid premature ontology redesign or adding dependencies to production."]
+      "acceptance": [
+        "Distinguish required shared fields from kind-specific extensions.",
+        "Document each validation failure, schema assumptions and migration impact.",
+        "Avoid premature ontology redesign or adding dependencies to production."
+      ]
     }
   ]
 }
