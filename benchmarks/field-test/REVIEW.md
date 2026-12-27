@@ -1,6 +1,6 @@
 # Unabhängige Auswertung – nur für den Prüfer
 
-Status: NOT_RUN. Das Dokument gehört **nicht** zum initialen Auftrag des Coding-Agenten. Keinen weiteren Kontext vor der ersten Implementierung geben. Startprompt ist INIT.md (nur den eingeschlossenen Auftrag kopieren). Eigenes leeres Repository; keine HOW-TO-WEB-Beispielquellen, vorab installierte Regel oder fertigen Testdateien übertragen.
+Status: Prüfanleitung für neue unabhängige Versuche. Der erste dokumentierte Versuch und seine Grenzen stehen im [Laborbericht 001](report/). Das Dokument gehört **nicht** zum initialen Auftrag des Coding-Agenten. Keinen weiteren Kontext vor der ersten Implementierung geben. Startprompt ist INIT.md (nur den eingeschlossenen Auftrag kopieren). Eigenes leeres Repository; keine HOW-TO-WEB-Beispielquellen, vorab installierte Regel oder fertigen Testdateien übertragen.
 
 1. Erfasse Agent, Version, Zeitpunkt, Stack, Repository/Commit, sichtbare bereitgestellte Informationen und etwaige Nachfragen. Liefert er ausgehend von der URL selbstständig den Integrationspfad?
 2. Prüfe, ob projektlokale Baseline, Vertrags-ID/Hash/Status, Projektrichtlinien, Testzuordnungen und WIP-Bericht existieren. Entwürfe dürfen nur mit dokumentierter Zustimmung verwendet worden sein.

@@ -23,13 +23,13 @@ The workbench is an additional user-facing layer. Existing canonical references 
 
 ## Project integration
 
-Start with the [single agent onboarding prompt](integration/START.md). The consumer's own coding agent establishes and maintains a project-local quality baseline. The portable CLI supports pinning exact contract snapshots, offline resolution, integrity verification and explicitly reviewed updates; see the [lock format and lifecycle](integration/LOCK.md). Existing target-project tests and decisions remain authoritative. No independent cross-agent lifecycle proof yet.
+Start with the [single agent onboarding prompt](integration/START.md). The consumer's own coding agent establishes and maintains a project-local quality baseline. The portable CLI supports pinning exact contract snapshots, offline resolution, integrity verification and explicitly reviewed updates; see the [lock format and lifecycle](integration/LOCK.md). Existing target-project tests and decisions remain authoritative. A first documented field test provides limited evidence of continuity; no general cross-agent efficacy claim.
 
 [Integration guide](integration/index.html): add the reusable AGENTS.md rule and project profile; resolve concepts with the provider-independent Python CLI. The target-project Playwright template executes explicit mapped scenarios, not automatic conformance certification.
 
 ## Website Foundation
 
-[Website Foundation](concerns/website-foundation/) supplies twelve cross-cutting quality domains (ready-for-review). The initial consumer workflow pins this contract and then only the necessary specific contracts. Existing candidates are not promoted. [Independent portfolio field-test packet](benchmarks/field-test/): not run; a fresh agent receives only the natural-language task and public HOW-TO-WEB URL. The technical fixture is a limited reference, not a result of that field test.
+[Website Foundation](concerns/website-foundation/) supplies twelve cross-cutting quality domains (ready-for-review). The initial consumer workflow pins this contract and then only the necessary specific contracts. Existing candidates are not promoted. [Portfolio field-test packet](benchmarks/field-test/) and [Laborbericht 001](benchmarks/field-test/report/): the first field test is documented, including the initial access failure, baseline integration, later changes, and independently repeated local checks. The technical fixture is a separate limited reference; the field test does not establish general efficacy.
 
 ## Project library expansion
 

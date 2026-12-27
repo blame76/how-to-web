@@ -26,9 +26,14 @@ test('foundation is discoverable, ready-for-review and has twelve individually m
   const start=await (await request.get('/integration/START.md')).text();
   expect(start).toContain('website-foundation');
   await page.getByRole('link',{name:'Unabhängiger Praxisversuch'}).click();
-  await expect(page.getByText('Status: noch nicht durchgeführt.')).toBeVisible();
+  await expect(page.getByText('Status: erster Praxisversuch dokumentiert.')).toBeVisible();
+  await page.getByRole('link',{name:'Laborbericht 001 lesen'}).click();
+  await expect(page.getByRole('heading',{level:1,name:'Vom ersten Prompt zur nächsten Version.'})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Live-Demo öffnen'})).toHaveAttribute('href','https://benjamin-lam.github.io/how-to-web-lab/');
+  await expect(page.getByRole('link',{name:'Quellcode und Historie'})).toHaveAttribute('href','https://github.com/benjamin-lam/how-to-web-lab');
+  await expect(page.getByRole('heading',{name:'So kannst du den Versuch selbst nachbauen'})).toBeVisible();
 });
-for(const p of ['/concerns/website-foundation/',fixture,'/benchmarks/field-test/']){
+for(const p of ['/concerns/website-foundation/',fixture,'/benchmarks/field-test/','/benchmarks/field-test/report/']){
   test(p+' narrow reflow and automatic accessibility checks',async({page})=>{
     await page.setViewportSize({width:320,height:900});
     await page.goto(p);

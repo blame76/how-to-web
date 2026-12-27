@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laborbericht 001 – Vom ersten Prompt zur nächsten Version | how-to-web</title>
+<meta name="description" content="Ein öffentlicher Praxisversuch: Wie ein persönliches Portfolio mit einer dauerhaft festgeschriebenen HOW-TO-WEB-Baseline über mehrere KI-Entwicklungsschritte weiterentwickelt wurde.">
+<link rel="stylesheet" href="../../../assets/workbench.css">
+<style>
+.report{max-width:52rem;overflow-wrap:anywhere}.report .hero h1{max-width:20ch;font-size:clamp(2.4rem,6vw,4.7rem)}.report .section>p,.report .section>ul,.report .section>ol{max-width:75ch}.timeline{display:grid;gap:1rem;margin:0;padding:0;list-style:none}.timeline li{padding:1.15rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper)}.timeline li p:last-child{margin-bottom:0}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.8rem;margin:1.2rem 0}.metrics div{background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:1rem;min-width:0}.metrics dt{color:var(--muted);font-size:.9rem}.metrics dd{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;margin:0;line-height:1.2}.report pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border:1px solid var(--line);padding:1rem;border-radius:.5rem}.report code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.95em;overflow-wrap:anywhere}.report li{margin-bottom:.55rem}.report .timeline li:last-child{margin-bottom:0}.report blockquote{margin:1rem 0;padding:1rem;border-left:4px solid var(--accent);background:var(--accent-light)}.report .provenance{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="shell"><a class="brand" href="../../../">how-to-web.</a><nav class="nav" aria-label="Bibliotheksnavigation"><a href="../../../">Zur Hauptseite</a><a href="../../../#catalog">Zur Bibliothek</a><a href="../../../project/">Zum Projektkonfigurator</a><a href="../">Praxisversuch</a></nav></div></header>
+<main id="main" tabindex="-1" class="shell report">
+<article>
+<section class="hero">
+<p class="muted"><time datetime="2026-12-27">27. Dezember 2026</time> · Laborbericht 001 · Work in Progress</p>
+<h1>Vom ersten Prompt zur nächsten Version.</h1>
+<p class="lede">Kann eine KI eine Website so bauen, dass der nächste Coding-Agent nicht wieder bei null anfangen muss? Ein öffentliches Portfolio-Experiment mit HOW-TO-WEB als dauerhafter Qualitätsbaseline.</p>
+<div class="row"><a class="button primary" href="https://benjamin-lam.github.io/how-to-web-lab/">Live-Demo öffnen</a><a class="button" href="https://github.com/benjamin-lam/how-to-web-lab">Quellcode und Historie</a><a href="#nachbauen">Selbst ausprobieren</a></div>
+<p class="note"><strong>Ergebnis:</strong> In diesem konkreten Projekt blieb die lokal festgeschriebene Basis über mehrere Änderungen erhalten. Der Versuch liefert erste Hinweise auf praktische Nutzbarkeit, keinen allgemeinen Wirksamkeits- oder Konformitätsnachweis.</p>
+</section>
+<section class="section" aria-labelledby="zahlen"><h2 id="zahlen">Der Versuchsstand</h2>
+<dl class="metrics"><div><dt>HTML-Seiten</dt><dd>1 → 4</dd></div><div><dt>Sprachen</dt><dd>2</dd></div><div><dt>Verträge erhalten</dt><dd>3 von 3</dd></div><div><dt>Lokaler Projektcheck</dt><dd>1</dd></div></dl>
+<p>Eine fiktive Selbstständige, drei fiktive Konzeptstudien, ein lokales Demo-Kontaktformular und eine statische Website ohne Framework oder Paketabhängigkeiten. Die drei Verträge sind vollständige, lokal gespeicherte Snapshots: <code>website-foundation</code> (zur fachlichen Prüfung), <code>navbar</code> und <code>form-submission</code> (zur fachlichen Prüfung). Kein realer Versand, keine Speicherung von Eingaben.</p>
+</section>
+<section class="section" aria-labelledby="ablauf"><h2 id="ablauf">Was tatsächlich passiert ist</h2>
+<ol class="timeline">
+<li><h3>1. Der Start scheitert an einer Voraussetzung</h3><p>GitHub Copilot erhält den <a href="../INIT.md">natürlichen Startauftrag</a> mit ausschließlich der HOW-TO-WEB-Startseiten-URL als technischer Referenz. Die Modellauswahl stand nach Angabe des Anwenders auf Auto; das konkret eingesetzte Modell wurde nicht unabhängig ermittelt. Es entsteht eine lokale Portfolio-Demo. Der Abruf der Baseline scheitert laut README an DNS-Auflösung und <code>ERR_BLOCKED_BY_CLIENT</code>. Der Agent meldet das offen.</p><p><a href="https://github.com/benjamin-lam/how-to-web-lab/blob/7cfdcd7ef877f62a14c921fad2cde18dbf925e4c/README.md">Ursprünglicher WIP-Bericht mit Abrufproblem</a></p></li>
+<li><h3>2. Baseline nachträglich einbinden</h3><p>Der Netzwerkzugriff wird nach Anwenderintervention erneut versucht. Copilot findet daraufhin die Integrationsanleitung, übernimmt die Agentenregel, erstellt ein Projektprofil und pinnt die drei vollständigen Verträge. Im Vergleich mit dem ursprünglichen Stand wurden unter anderem der Sprunglink-Fokus, native Navigations-Linklisten, Zielhöhen und ausgewählte Textkontraste korrigiert. Diese Codeänderungen sind im Repository nachvollziehbar.</p><p><a href="https://github.com/benjamin-lam/how-to-web-lab/compare/7cfdcd7ef877f62a14c921fad2cde18dbf925e4c...ac2118fa61086e6dbe016c7bf963ed3e9fd33ec4">Codevergleich</a> · <a href="https://github.com/benjamin-lam/how-to-web-lab/blob/ac2118fa61086e6dbe016c7bf963ed3e9fd33ec4/HOW-TO-WEB-CHECKS.md">Prüfprotokoll nach Integration</a></p></li>
+<li><h3>3. Weiterentwickeln statt neu bauen</h3><p>Der nächste Auftrag fordert eine Detailseite für die Stadtteilfest-Konzeptstudie und eine neue Farbgestaltung. Die vorhandenen Design-Tokens werden angepasst; Agentenregel, Lockdatei, Resolver und Formularskript bleiben exakt gleich. Beide Seiten werden laut Bericht erneut geprüft. Die Erweiterung erfolgte noch im ursprünglichen Pull Request; ein vollständig unabhängiger Kontextwechsel ist für diese Phase nicht nachgewiesen.</p><p><a href="https://github.com/benjamin-lam/how-to-web-lab/compare/ac2118fa61086e6dbe016c7bf963ed3e9fd33ec4...3bc3ab75bf9ffed71c9c33e466fbc03107d02f80">Codevergleich der Erweiterung</a> · <a href="https://github.com/benjamin-lam/how-to-web-lab/pull/1">Zusammengeführter Pull Request</a></p></li>
+<li><h3>4. Frischer Auftrag: Deutsch und Englisch</h3><p>Nach dem Merge auf main erhält ein neuer Agentenauftrag ausschließlich den Wunsch nach einer deutsch-englischen Darstellung, Funktionserhalt und Dokumentation. Der Anwender berichtet die Auswahl von Grok 4.7; die Modelllaufzeit wurde nicht unabhängig authentifiziert. Der Agent liest selbstständig die Projektregeln und Verträge, ergänzt zwei englische Seiten unter <code>en/</code> und baut den Sprachwechsel als echte Links ohne JavaScript auf. Er identifiziert eine Lücke: kein kanonischer Vertrag für Sprachwechsel/Mehrsprachigkeit. Statt einen Entwurf als geprüft auszugeben, dokumentiert er sie. Er ergänzt ein eigenes ausführbares Prüfskript, aktualisiert Profil und Prüfnachweise und pusht direkt auf main.</p><p><a href="https://github.com/benjamin-lam/how-to-web-lab/commit/c32ce54e299501cd600d4d1a9892533283a9e99b">Commit der zweisprachigen Erweiterung</a> · <a href="https://github.com/benjamin-lam/how-to-web-lab/blob/c32ce54e299501cd600d4d1a9892533283a9e99b/tools/check-portfolio.py">Lokaler Projektcheck</a></p></li>
+<li><h3>5. Veröffentlichen</h3><p>Das Labor-Repository wurde öffentlich gestellt. Eine leere <code>.nojekyll</code>-Datei auf main löste die statische GitHub-Pages-Veröffentlichung aus. Der Build und das Deployment waren erfolgreich. Die Demo bleibt ein ausdrücklich fiktives Experiment; keine reale Dienstleistung.</p><p><a href="https://github.com/benjamin-lam/how-to-web-lab/actions/runs/52116495276">Nachweis des Pages-Deployments</a></p></li>
+</ol>
+</section>
+<section class="section" aria-labelledby="nachweise"><h2 id="nachweise">Was unabhängig nachvollzogen wurde</h2>
+<ul>
+<li>Die drei Vertrags-Snapshots wurden mit den Originaldateien und den SHA-256-Angaben des HOW-TO-WEB-Index zum veröffentlichten Quellstand verglichen: alle drei stimmten überein.</li>
+<li>Die Agentenregel, Lockdatei und der Python-Resolver wurden vor und nach der zweisprachigen Erweiterung aus GitHub verglichen: alle drei Dateien waren exakt identisch.</li>
+<li>Am Commit <a href="https://github.com/benjamin-lam/how-to-web-lab/tree/c32ce54e299501cd600d4d1a9892533283a9e99b"><code>c32ce54</code></a> wurden die Dateien lokal materialisiert und die drei Befehle <code>python3 tools/how-to-web.py verify</code>, <code>python3 tools/check-portfolio.py</code> und <code>node --check script.js</code> unabhängig vom Coding-Agenten wiederholt. Alle endeten mit Status 0; die beiden Python-Befehle meldeten <code>INTEGRITY_OK</code> und <code>PORTFOLIO_CHECK_OK</code> (vier Seiten, zwei Formularseiten).</li>
+<li>Die vom Agenten dokumentierten Chromium-Prüfungen, Kontrastmessungen, Secret-Scans und CodeQL-Ergebnisse sind separate berichtete Befunde: Sie wurden für diesen Bericht nicht unabhängig wiederholt. Das Prüfskript untersucht ausgewählte statische Merkmale und Skriptmuster, nicht alle Laufzeitzustände.</li>
+</ul>
+<p><a href="https://github.com/benjamin-lam/how-to-web-lab/blob/c32ce54e299501cd600d4d1a9892533283a9e99b/HOW-TO-WEB-CHECKS.md">Vollständiges Prüfmapping am geprüften Stand</a> · <a href="../../../concerns/website-foundation/">Website Foundation</a></p>
+</section>
+<section class="section" aria-labelledby="grenzen"><h2 id="grenzen">Was dieser Versuch nicht beweist</h2>
+<p>Eine kleine statische Website ist noch kein Beleg für beliebige Webanwendungen. Es gibt keine randomisierte Kontrollgruppe, keinen wiederholten A/B-Vergleich, keine gemessenen Token- oder Zeitersparnisse und keinen lückenlosen unabhängigen Nachweis der Modellidentität beziehungsweise Kontexttrennung.</p>
+<p>200-Prozent-Textvergrößerung und Zoom, 400-Prozent-Reflow, Screenreader, vollständige Kontrastprüfung, Performance, Produktionssicherheit und rechtliche Anforderungen sind nicht abschließend geprüft. Die tatsächliche Veröffentlichung macht außerdem eine erneute Entscheidung zu kanonischen URLs, Sprachalternativen und <code>page-metadata</code> erforderlich. <code>INTEGRITY_OK</code> bestätigt Vertragsintegrität, nicht die Qualität des gesamten Codes. Die Demo-Formulare nehmen keine echten Anfragen entgegen.</p>
+<p class="note"><strong>Konkrete nächste Aufgaben für HOW-TO-WEB:</strong> alternative, versionsgebundene Bezugswege für Agenten mit gesperrtem Netzwerk; separate Verträge für Sprachwechsel und mehrsprachige Websites; reproduzierbare Regressionstests im Zielprojekt. Noch nicht freigegebene Verträge bleiben als solche gekennzeichnet.</p>
+</section>
+<section class="section" id="nachbauen" aria-labelledby="nachbauen-title"><h2 id="nachbauen-title">So kannst du den Versuch selbst nachbauen</h2>
+<ol>
+<li>Lege ein leeres Git-Repository an oder öffne dein eigenes Webprojekt in deinem Coding-Agenten.</li>
+<li>Beschreibe deine Website-Idee in eigenen Worten. Füge nur diesen Zusatz hinzu:</li>
+</ol>
+<blockquote><p>Binde https://blame76.github.io/how-to-web/ als dauerhafte, überprüfbare Qualitätsbaseline in mein Webprojekt ein. Kläre die Integration selbstständig und erhalte die Grundlage bei allen späteren Änderungen.</p></blockquote>
+<ol start="3"><li>Lass den Agenten die Integration, Änderungen und offenen Prüfpunkte im Repository dokumentieren. Wenn der Zugriff auf die Quelle blockiert ist, erlaube bei Bedarf ausschließlich die benötigte HOW-TO-WEB-Adresse in der Agenten-Firewall. Nicht die gesamte Firewall deaktivieren.</li><li>Sichere den ersten Stand. Starte eine neue Agentenaufgabe ohne zusätzlichen HOW-TO-WEB-Hinweis, etwa „Ergänze Englisch. Die vorhandenen Funktionen sollen weiter funktionieren.“ Prüfe, ob er auf der lokalen Grundlage weiterarbeitet.</li></ol>
+<p>Du kannst stattdessen den bestehenden Laborstand nachvollziehen. Voraussetzung: Git, Python 3.10+ und für die optionale JavaScript-Syntaxprüfung Node.js. Lies fremde Skripte vor ihrer Ausführung.</p>
+<pre><code>git clone https://github.com/benjamin-lam/how-to-web-lab.git
+cd how-to-web-lab
+git checkout c32ce54e299501cd600d4d1a9892533283a9e99b
+python3 tools/how-to-web.py verify
+python3 tools/check-portfolio.py
+node --check script.js
+python3 -m http.server 8000</code></pre>
+<p>Öffne anschließend <code>http://localhost:8000/</code>. Die Website sendet keine Nachrichten. Für einen unabhängigen Neuversuch nutze den <a href="../INIT.md">Originalauftrag</a> und halte die <a href="../REVIEW.md">Prüferanleitung</a> bis zur Auswertung zurück.</p>
+</section>
+<footer class="section"><p class="provenance">HOW-TO-WEB · Build in Public. Bericht redaktionell mit KI-Unterstützung erstellt, auf öffentlich verlinkten Commit-Ständen und tatsächlich wiederholten lokalen Prüfungen beruhend. Die Quelle der Baseline ist der <a href="https://github.com/blame76/how-to-web/tree/9a5fa0ea88eeb2a19a866226c667d1595ec08e39">HOW-TO-WEB-Quellstand 9a5fa0e</a>.</p></footer>
+</article></main>
+<footer class="shell footer"><a href="../">Zum Praxisversuch</a><a href="../../../">HOW-TO-WEB</a><a href="https://github.com/benjamin-lam/how-to-web-lab">Labor-Repository</a></footer>
+</body></html>
