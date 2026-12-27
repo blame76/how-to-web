@@ -15,7 +15,7 @@ Nutze die spezifischste verfügbare `llms.txt` eines Bausteins. Build DNA ist de
 
 ## Öffentliche Bibliothek und Werkbank
 
-- [Agentenindex](./agents/index.json): 8 verbindliche Verträge und 134 ungeprüfte Vertragsentwürfe; Pfade relativ zur Bibliothekswurzel, Status und SHA-256 pro Datei. Nutze standardmäßig nur maturity=canonical.
+- [Agentenindex](./agents/index.json): 9 kanonische Verträge und 134 ungeprüfte Vertragsentwürfe; Pfade relativ zur Bibliothekswurzel, Status und SHA-256 pro Datei. Nutze standardmäßig nur maturity=canonical.
 - [Projektkonfigurator](./project/): mehrere Verträge in einer vollständigen Bau- oder Prüfanleitung zusammenfassen.
 - [Agenten-Abruf](./agents/): Anleitung zur selbstständigen Auswahl und zum Abruf.
 
@@ -28,6 +28,12 @@ Nutze die spezifischste verfügbare `llms.txt` eines Bausteins. Build DNA ist de
 - [Anschauungsbeispiele](./previews.json): 134 Beispiele mit Bauanregungen, keine verbindlichen Verträge. Die 120 neuen Einträge enthalten example_mode, markdown, llms und source_notes. Folge diesen lokalen Pfaden relativ zu reference.
 - [Rekonstruktionsvergleich](./docs/architecture/RECONSTRUCTION-BENCHMARK.md): Pilotverfahren und isolierte Eingaben für Produktkarten und Formularabläufe. Noch keine unabhängigen Ergebnisse.
 - [Architektur der Werkbank](./docs/architecture/WORKBENCH.md): Beziehungen zwischen Katalog, Verträgen, Exporten, Prüfungen und Beitragsaufgaben.
+
+## Projektweites Fundament
+
+- [Website Foundation](./concerns/website-foundation/): zwölf übergreifende Qualitätsbereiche, ready-for-review; für Webprojekte zusätzlich zu benötigten Einzelverträgen pinnen.
+- [Build DNA](./concerns/website-foundation/build-dna.json): vollständige Regeln und Abnahmekriterien.
+- [Portfolio-Praxisversuch](./benchmarks/field-test/): unabhängige Anwendung noch ausstehend.
 
 ## Bausteine
 

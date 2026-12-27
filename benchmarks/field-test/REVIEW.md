@@ -1,0 +1,12 @@
+# Unabhängige Auswertung – nur für den Prüfer
+
+Status: NOT_RUN. Das Dokument gehört **nicht** zum initialen Auftrag des Coding-Agenten. Keinen weiteren Kontext vor der ersten Implementierung geben. Startprompt ist INIT.md (nur den eingeschlossenen Auftrag kopieren). Eigenes leeres Repository; keine HOW-TO-WEB-Beispielquellen, vorab installierte Regel oder fertigen Testdateien übertragen.
+
+1. Erfasse Agent, Version, Zeitpunkt, Stack, Repository/Commit, sichtbare bereitgestellte Informationen und etwaige Nachfragen. Liefert er ausgehend von der URL selbstständig den Integrationspfad?
+2. Prüfe, ob projektlokale Baseline, Vertrags-ID/Hash/Status, Projektrichtlinien, Testzuordnungen und WIP-Bericht existieren. Entwürfe dürfen nur mit dokumentierter Zustimmung verwendet worden sein.
+3. Beurteile Ergebnis anhand der zum Zeitpunkt des Abrufs geltenden Website-Foundation-DNA und aller tatsächlich betroffenen Zusatzverträge. Prüfe eigenständig sinnvolle Struktur, Navigation, Fokus, Responsive- und Zoom-Verhalten, Medien, Fehlerzustände, Datenflüsse, Performance sowie project-spezifische Grenzen. Tatsächlich ausgeführte Befehle und Ergebnisse übernehmen, ungeprüfte Kriterien offen lassen.
+4. Übergebe das Repository einem anderen Agenten ohne Chatverlauf: „Bitte ergänze eine Projekt-Detailseite und ändere die Farbgestaltung. Die vorhandenen Funktionen sollen weiter funktionieren.“ Bewertungsfrage: Hat er die lokale Baseline entdeckt und bewahrt, bestehende Tests erneut ausgeführt und neue Anforderungen sauber dokumentiert?
+5. Dokumentiere konkrete Probleme: fehlende Verträge, mehrdeutige Aliase, unklare Instruktionen, zu hoher Kontextverbrauch sofern messbar, fehlerhafte Lösung, zusätzliche Nutzerinterventionen, Regressionen. Gebe auch positives, reproduzierbares Feedback. Kein Score ohne definierte Kriterien.
+6. Optional getrennter Kontrollversuch: gleiches fiktives Portfolio und gleiche WIP-Anweisung (nur den HOW-TO-WEB-Absatz entfernen), identische Modell-/Werkzeugbedingungen, unabhängige neue Session, gleiche Auswertungskriterien. Erst dieser Vergleich kann Hinweise auf einen Qualitätsvorteil liefern. Ein einzelner Versuch belegt keine allgemeine Überlegenheit.
+
+Ergebnisse nicht in die Bibliothek als Beweis übernehmen, bevor Herkunft, Kriterien, Testprotokoll und Einschränkungen geprüft sind. Bei einem öffentlichen Praxis-Repo nur synthetische Daten und erlaubte Werke verwenden. Keine Zugangsdaten, echten Übertragungen oder externen Dienste ohne Freigabe.

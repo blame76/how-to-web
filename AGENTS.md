@@ -5,7 +5,7 @@ The project helps humans specify, build and review web functionality with any co
 ## Read before changing
 - README.md, TESTING.md, docs/architecture/BUILD-DNA.md and docs/architecture/TAXONOMY.md.
 - CONTRIBUTING.md and, for an open call, open-calls/tasks.json.
-- Read the canonical build-dna.json for a feature before its examples or source implementation. Use catalog.json to discover the eight current references; the shared JSON Schema is structural only.
+- Read the canonical build-dna.json for a feature before its examples or source implementation. Use catalog.json to discover the current references; the shared JSON Schema is structural only.
 
 ## Public language policy
 - German is the sole editorial language of the public website: navigation, labels, descriptions, examples, help, accessible names, status messages, and learning content.

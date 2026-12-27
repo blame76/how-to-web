@@ -104,6 +104,24 @@
         "Metadaten",
         "Suchmaschine"
       ]
+    },
+    {
+      "id": "website-foundation",
+      "title": "Website Foundation",
+      "intent": "Die dauerhaft überprüfbare Qualitätsbaseline einer Website einrichten und erhalten",
+      "reference": "concerns/website-foundation/",
+      "keywords": [
+        "website",
+        "foundation",
+        "grundlage",
+        "fundament",
+        "qualitätsbaseline",
+        "seitenstruktur",
+        "barrierefreiheit",
+        "performance",
+        "sicherheit",
+        "projekt"
+      ]
     }
   ]
 }

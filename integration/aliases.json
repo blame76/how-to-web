@@ -2,13 +2,171 @@
   "format": "how-to-web-concept-aliases",
   "version": "0.1",
   "concepts": [
-    {"terms": ["Formular", "Formulare", "Kontaktformular", "Anfrageformular", "Formular absenden", "Formularversand", "form", "contact form"], "contracts": ["form-submission"], "related_drafts": ["form", "input", "label", "textarea", "inline-validation", "error-summary", "success-message"]},
-    {"terms": ["Produktkarte", "Produktkarten", "Artikelkarte", "product card"], "contracts": ["product-card"], "related_drafts": ["card", "card-grid", "pricing-card"]},
-    {"terms": ["Navigation", "Hauptnavigation", "Navbar", "Menü", "Navigationsleiste"], "contracts": ["navbar"], "related_drafts": ["breadcrumb", "burger-button", "primary-navigation", "skip-link"]},
-    {"terms": ["Mega-Menü", "Mega Menu", "Megamenü", "Großes Navigationsmenü"], "contracts": ["mega-menu"], "related_drafts": ["dropdown-menu", "secondary-navigation"]},
-    {"terms": ["Combobox", "Kombinationsfeld", "Autocomplete", "Suchvorschläge", "Auswahl mit Suche"], "contracts": ["combobox"], "related_drafts": ["select", "multi-select", "input"]},
-    {"terms": ["Dialog", "Modal", "Modales Fenster", "Bestätigungsdialog"], "contracts": ["dialog"], "related_drafts": ["modal", "confirm-dialog", "lightbox"]},
-    {"terms": ["Karussell", "Carousel", "Bilderkarussell", "Slideshow"], "contracts": ["carousel"], "related_drafts": ["gallery", "image", "responsive-image"]},
-    {"terms": ["Seitenmetadaten", "Metadaten", "SEO", "Meta Tags", "Social Preview"], "contracts": ["page-metadata"], "related_drafts": ["heading", "main", "article"]}
+    {
+      "terms": [
+        "Formular",
+        "Formulare",
+        "Kontaktformular",
+        "Anfrageformular",
+        "Formular absenden",
+        "Formularversand",
+        "form",
+        "contact form"
+      ],
+      "contracts": [
+        "form-submission"
+      ],
+      "related_drafts": [
+        "form",
+        "input",
+        "label",
+        "textarea",
+        "inline-validation",
+        "error-summary",
+        "success-message"
+      ]
+    },
+    {
+      "terms": [
+        "Produktkarte",
+        "Produktkarten",
+        "Artikelkarte",
+        "product card"
+      ],
+      "contracts": [
+        "product-card"
+      ],
+      "related_drafts": [
+        "card",
+        "card-grid",
+        "pricing-card"
+      ]
+    },
+    {
+      "terms": [
+        "Navigation",
+        "Hauptnavigation",
+        "Navbar",
+        "Menü",
+        "Navigationsleiste"
+      ],
+      "contracts": [
+        "navbar"
+      ],
+      "related_drafts": [
+        "breadcrumb",
+        "burger-button",
+        "primary-navigation",
+        "skip-link"
+      ]
+    },
+    {
+      "terms": [
+        "Mega-Menü",
+        "Mega Menu",
+        "Megamenü",
+        "Großes Navigationsmenü"
+      ],
+      "contracts": [
+        "mega-menu"
+      ],
+      "related_drafts": [
+        "dropdown-menu",
+        "secondary-navigation"
+      ]
+    },
+    {
+      "terms": [
+        "Combobox",
+        "Kombinationsfeld",
+        "Autocomplete",
+        "Suchvorschläge",
+        "Auswahl mit Suche"
+      ],
+      "contracts": [
+        "combobox"
+      ],
+      "related_drafts": [
+        "select",
+        "multi-select",
+        "input"
+      ]
+    },
+    {
+      "terms": [
+        "Dialog",
+        "Modal",
+        "Modales Fenster",
+        "Bestätigungsdialog"
+      ],
+      "contracts": [
+        "dialog"
+      ],
+      "related_drafts": [
+        "modal",
+        "confirm-dialog",
+        "lightbox"
+      ]
+    },
+    {
+      "terms": [
+        "Karussell",
+        "Carousel",
+        "Bilderkarussell",
+        "Slideshow"
+      ],
+      "contracts": [
+        "carousel"
+      ],
+      "related_drafts": [
+        "gallery",
+        "image",
+        "responsive-image"
+      ]
+    },
+    {
+      "terms": [
+        "Seitenmetadaten",
+        "Metadaten",
+        "SEO",
+        "Meta Tags",
+        "Social Preview"
+      ],
+      "contracts": [
+        "page-metadata"
+      ],
+      "related_drafts": [
+        "heading",
+        "main",
+        "article"
+      ]
+    },
+    {
+      "terms": [
+        "Website Foundation",
+        "Website-Fundament",
+        "Qualitätsbaseline",
+        "Website Baseline",
+        "Webseitenfundament"
+      ],
+      "contracts": [
+        "website-foundation"
+      ],
+      "related_drafts": [
+        "page-header",
+        "page-footer",
+        "landmark-regions",
+        "heading",
+        "skip-link",
+        "main",
+        "section",
+        "button",
+        "link",
+        "responsive-image",
+        "input",
+        "label",
+        "error-summary"
+      ]
+    }
   ]
 }
