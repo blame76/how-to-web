@@ -25,3 +25,28 @@ test('profile roundtrip and invalid profile fails without replacing context',asy
   await page.locator('#tokens').fill('[]');await page.getByRole('button',{name:'Projektanleitung erstellen'}).click();
   await expect(page.locator('#status')).toContainText('Ungültiges Projektprofil');await expect(page.locator('#output')).toHaveValue('');
 });
+test('one visible prompt and direct machine discovery from homepage',async({page,request,context})=>{
+  await context.grantPermissions(['clipboard-read','clipboard-write']);
+  await page.goto('/');
+  const prompt=page.getByLabel('Startprompt',{exact:true});
+  await expect(prompt).toBeVisible();
+  const value=await prompt.inputValue();
+  expect(value).toContain('https://blame76.github.io/how-to-web/');
+  expect(value).toContain('dauerhafte, überprüfbare Qualitätsbaseline');
+  await page.getByRole('button',{name:'Startprompt kopieren'}).click();
+  await expect(page.locator('#start-status')).toHaveText('Startprompt kopiert.');
+  expect(await page.evaluate(()=>navigator.clipboard.readText())).toBe(value);
+  const start=await request.get('/integration/START.md');
+  expect(start.ok()).toBeTruthy();expect(await start.text()).toContain(value);
+  expect(await page.getByRole('link',{name:'Agentenauftrag lesen'}).getAttribute('href')).toBe('integration/START.md');
+  const lock=await request.get('/integration/LOCK.md');expect(lock.ok()).toBeTruthy();
+});
+test('start prompt is discoverable without JavaScript',async({browser})=>{
+  const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:900}});
+  try{
+    const page=await context.newPage();await page.goto('/');
+    await expect(page.getByLabel('Startprompt',{exact:true})).toBeVisible();
+    await expect(page.getByRole('link',{name:'Agentenauftrag lesen'})).toBeVisible();
+    await expect(page.getByRole('button',{name:'Startprompt kopieren'})).toBeHidden();
+  }finally{await context.close();}
+});

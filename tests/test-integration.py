@@ -56,4 +56,85 @@ class Integration(unittest.TestCase):
             (root/'patterns/form-submission/build-dna.json').write_text('{}')
             result=cli('resolve','Formular',library=root)
             self.assertNotEqual(result.returncode,0);self.assertIn('Hashabweichung',result.stderr);self.assertFalse(result.stdout)
+    def test_persistent_project_lifecycle(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); project=root/'project'; project.mkdir()
+            lib=root/'library'; lib.mkdir()
+            for path in ('agents/index.json','integration/aliases.json','patterns/form-submission/build-dna.json','elements/navigation/navbar/build-dna.json','contract-drafts/form.json'):
+                dst=lib/path;dst.parent.mkdir(parents=True,exist_ok=True);dst.write_bytes((ROOT/path).read_bytes())
+            self.assertEqual(cli('init',cwd=project).returncode,0)
+            lock=project/'how-to-web.lock.json'
+            dry=cli('pin','Formular','--dry-run',cwd=project,library=lib)
+            self.assertEqual(dry.returncode,0,dry.stderr);self.assertFalse(lock.exists())
+            pinned=cli('pin','Formular',cwd=project,library=lib)
+            self.assertEqual(pinned.returncode,0,pinned.stderr)
+            old=lock.read_bytes();data=json.loads(old)
+            item=data['entries'][0]
+            self.assertEqual(item['source_utf8'].encode(),(lib/'patterns/form-submission/build-dna.json').read_bytes())
+            self.assertEqual(hashlib.sha256(item['source_utf8'].encode()).hexdigest(),item['entry']['sha256'])
+            # New agent, nonexistent library: no remote/local library IO needed.
+            verified=cli('verify',cwd=project,library=root/'missing')
+            self.assertEqual(verified.returncode,0,verified.stderr)
+            self.assertEqual(json.loads(verified.stdout)['status'],'INTEGRITY_OK')
+            pack=cli('resolve','Kontaktformular',cwd=project,library=root/'missing')
+            self.assertEqual(pack.returncode,0,pack.stderr)
+            result=json.loads(pack.stdout)
+            self.assertEqual(result['source_mode'],'pinned')
+            self.assertEqual(result['contracts'][0]['sha256'],item['entry']['sha256'])
+            self.assertTrue(all(c['status']=='NOT_TESTED' for c in result['contracts'][0]['checks']))
+            self.assertNotEqual(cli('resolve','Navigation',cwd=project,library=lib).returncode,0)
+            self.assertNotEqual(cli('pin','id:form',cwd=project,library=lib).returncode,0)
+            # Add a new contract without changing the existing source snapshot.
+            added=cli('pin','Navigation',cwd=project,library=lib)
+            self.assertEqual(added.returncode,0,added.stderr)
+            old=lock.read_bytes();data=json.loads(old)
+            self.assertEqual(data['entries'][0],item)
+            # Upstream changes cannot silently change the target project.
+            dna_path=lib/'patterns/form-submission/build-dna.json'
+            dna=json.loads(dna_path.read_bytes());dna['acceptance'].append('Neue Anforderung (Testfixture)')
+            dna_path.write_text(json.dumps(dna),encoding='utf-8')
+            index=lib/'agents/index.json';idx=json.loads(index.read_bytes())
+            for e in idx['entries']:
+                if e['id']=='form-submission':e['sha256']=hashlib.sha256(dna_path.read_bytes()).hexdigest()
+            index.write_text(json.dumps(idx),encoding='utf-8')
+            refused=cli('pin','Formular',cwd=project,library=lib)
+            self.assertNotEqual(refused.returncode,0);self.assertEqual(lock.read_bytes(),old)
+            still_old=json.loads(cli('resolve','Formular',cwd=project,library=lib).stdout)
+            self.assertEqual(still_old['contracts'][0]['sha256'],item['entry']['sha256'])
+            preview=cli('pin','Formular','--update','--dry-run',cwd=project,library=lib)
+            self.assertEqual(preview.returncode,0,preview.stderr);self.assertEqual(lock.read_bytes(),old)
+            update=cli('pin','Formular','--update',cwd=project,library=lib)
+            self.assertEqual(update.returncode,0,update.stderr)
+            refreshed=json.loads(lock.read_bytes())
+            self.assertEqual(refreshed['entries'][1],data['entries'][1])
+            self.assertNotEqual(refreshed['entries'][0]['entry']['sha256'],item['entry']['sha256'])
+            self.assertEqual(cli('verify',cwd=project,library=root/'missing').returncode,0)
+            refreshed['entries'][0]['source_utf8']+=' '
+            lock.write_text(json.dumps(refreshed))
+            for command in [('verify',),('resolve','Formular'),('pin','Navigation')]:
+                bad=cli(*command,cwd=project,library=lib)
+                self.assertNotEqual(bad.returncode,0);self.assertIn('Hashabweichung',bad.stderr)
+    def test_upgrade_preserves_unmanaged_rules(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); rules=root/'AGENTS.md'
+            rules.write_text('Eigene Regeln\n<!-- HOW-TO-WEB:START -->\nalt\n<!-- HOW-TO-WEB:END -->\nWeitere Regeln\n')
+            old=rules.read_bytes()
+            self.assertEqual(cli('init','--upgrade','--dry-run',cwd=root).returncode,0)
+            self.assertEqual(rules.read_bytes(),old)
+            self.assertEqual(cli('init',cwd=root).returncode,0)
+            self.assertEqual(rules.read_bytes(),old)
+            self.assertEqual(cli('init','--upgrade',cwd=root).returncode,0)
+            self.assertTrue(rules.read_text().startswith('Eigene Regeln\n'))
+            self.assertTrue(rules.read_text().endswith('\nWeitere Regeln\n'))
+            self.assertIn('how-to-web.lock.json',rules.read_text())
+    def test_draft_pin_requires_explicit_opt_in(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);lock=root/'how-to-web.lock.json'
+            self.assertNotEqual(cli('pin','id:form',cwd=root).returncode,0)
+            self.assertFalse(lock.exists())
+            draft=cli('pin','id:form','--include-drafts',cwd=root)
+            self.assertEqual(draft.returncode,0,draft.stderr)
+            result=cli('resolve','id:form',cwd=root,library=root/'missing')
+            self.assertEqual(result.returncode,0,result.stderr)
+            self.assertEqual(json.loads(result.stdout)['contracts'][0]['maturity'],'draft')
 if __name__=='__main__':unittest.main()
