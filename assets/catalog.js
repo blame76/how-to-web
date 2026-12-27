@@ -40,3 +40,19 @@ function revealTopic() {
 }
 window.addEventListener('hashchange', revealTopic);
 revealTopic();
+
+// The plain text prompt remains selectable without JavaScript or clipboard access.
+const startPrompt=document.querySelector('#start-prompt');
+const copyStart=document.querySelector('#copy-start');
+if(startPrompt && copyStart){
+  copyStart.hidden=false;
+  copyStart.addEventListener('click',async()=>{
+    try{
+      await navigator.clipboard.writeText(startPrompt.value);
+      document.querySelector('#start-status').textContent='Startprompt kopiert.';
+    }catch{
+      startPrompt.focus();startPrompt.select();
+      document.querySelector('#start-status').textContent='Bitte den markierten Startprompt manuell kopieren.';
+    }
+  });
+}

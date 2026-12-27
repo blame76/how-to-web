@@ -23,6 +23,8 @@ The workbench is an additional user-facing layer. Existing canonical references 
 
 ## Project integration
 
+Start with the [single agent onboarding prompt](integration/START.md). The consumer's own coding agent establishes and maintains a project-local quality baseline. The portable CLI supports pinning exact contract snapshots, offline resolution, integrity verification and explicitly reviewed updates; see the [lock format and lifecycle](integration/LOCK.md). Existing target-project tests and decisions remain authoritative. No independent cross-agent lifecycle proof yet.
+
 [Integration guide](integration/index.html): add the reusable AGENTS.md rule and project profile; resolve concepts with the provider-independent Python CLI. The target-project Playwright template executes explicit mapped scenarios, not automatic conformance certification.
 
 ## Project library expansion

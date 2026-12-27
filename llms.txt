@@ -6,6 +6,9 @@ Nutze die spezifischste verfügbare `llms.txt` eines Bausteins. Build DNA ist de
 
 ## Einbindung in eigene Projekte
 
+- [Startauftrag für Coding-Agenten](./integration/START.md): Einmal einbinden, projektlokale Baseline erstellen, bei Folgeaufgaben bewahren.
+- [Versionierte Lockdatei](./integration/LOCK.md): pin, verify, offline resolve, explizite Updates; Prüfintegrität ist kein Nachweis der Umsetzung.
+
 - [Projektintegration](./integration/): Projektprofil, AGENTS.md-Regel, Python-Abruf und Prüfvorlage.
 - [Begriffsindex](./integration/aliases.json): „Formular“ → form-submission, „Navigation“ → navbar; verwandte Entwürfe werden getrennt ausgewiesen.
 - [Profilvorlage](./integration/how-to-web.config.example.json): einmalig im Zielprojekt anpassen.
