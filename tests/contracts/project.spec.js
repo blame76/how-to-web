@@ -1,5 +1,6 @@
 const {test,expect}=require('@playwright/test');
 const AxeBuilder=require('@axe-core/playwright').default;
+const canonicalCount=require('../../catalog.json').entries.length;
 test('project composes complete canonical contracts, supports review, invalidates outdated exports',async({page})=>{
   await page.goto('/project/?id=product-card');
   await expect(page.getByLabel('Produktkarte', {exact:false}).first()).toBeVisible();
@@ -38,7 +39,7 @@ test('project is accessible at 320px and navigation returns from product card',a
   await page.getByRole('link',{name:'Zur Hauptseite'}).click();
   await expect(page).toHaveURL(/\/$/);
   await page.getByRole('link',{name:'Projekt konfigurieren'}).first().click();
-  await expect(page.locator('#results')).toContainText('8 verfügbare');
+  await expect(page.locator('#results')).toContainText(canonicalCount+' verfügbare');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(321);
   const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
   expect(result.violations,JSON.stringify(result.violations)).toEqual([]);

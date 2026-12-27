@@ -1,0 +1,9 @@
+# Website Foundation
+
+> Projektweiter Qualitätsvertrag, zur fachlichen Prüfung; kein pauschaler Konformitätsnachweis.
+
+- [Build DNA](./build-dna.json): vollständige normative Baseline und Abnahmekriterien.
+- [Anleitung](./index.md): lesbare Orientierung.
+- [Quellen und Grenzen](./RESEARCH.md)
+- [Startauftrag](../../integration/START.md)
+- [Lock und Versionen](../../integration/LOCK.md)

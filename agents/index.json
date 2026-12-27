@@ -155,6 +155,30 @@
       "related": []
     },
     {
+      "id": "website-foundation",
+      "title": "Website Foundation",
+      "intent": "Die dauerhaft überprüfbare Qualitätsbaseline einer Website einrichten und erhalten",
+      "keywords": [
+        "website",
+        "foundation",
+        "grundlage",
+        "fundament",
+        "qualitätsbaseline",
+        "seitenstruktur",
+        "barrierefreiheit",
+        "performance",
+        "sicherheit",
+        "projekt"
+      ],
+      "kind": "concern",
+      "maturity": "canonical",
+      "status": "ready-for-review",
+      "reference": "concerns/website-foundation/",
+      "contract": "concerns/website-foundation/build-dna.json",
+      "sha256": "a96b0ae0eec8a7fd120895bbb948d7cb9a24f11467b0b7d98a8219d241dc5bd0",
+      "related": []
+    },
+    {
       "id": "alert-banner",
       "title": "Hinweisbanner",
       "intent": "Wichtigen Hinweis anzeigen",

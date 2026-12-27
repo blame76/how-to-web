@@ -15,7 +15,7 @@ def cli(*args,cwd=ROOT,library=ROOT):
 
 class Integration(unittest.TestCase):
     def test_keywords_and_explicit_reuse(self):
-        for phrase,ident in [('Formular','form-submission'),('Kontaktformular','form-submission'),('Navigation','navbar'),('Produktkarte','product-card'),('Mega Menü','mega-menu'),('Suchvorschläge','combobox'),('Dialog','dialog'),('Karussell','carousel'),('SEO','page-metadata')]:
+        for phrase,ident in [('Formular','form-submission'),('Kontaktformular','form-submission'),('Navigation','navbar'),('Produktkarte','product-card'),('Mega Menü','mega-menu'),('Suchvorschläge','combobox'),('Dialog','dialog'),('Karussell','carousel'),('SEO','page-metadata'),('Website Foundation','website-foundation')]:
             result=cli('resolve',phrase)
             self.assertEqual(result.returncode,0,result.stderr)
             data=json.loads(result.stdout)

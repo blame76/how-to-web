@@ -1,0 +1,226 @@
+{
+  "format": "how-to-web-build-dna",
+  "version": "0.1",
+  "id": "website-foundation",
+  "kind": "concern",
+  "title": "Website Foundation",
+  "status": "ready-for-review",
+  "purpose": "Einmalig ein technisch tragfähiges und dauerhaft prüfbares Fundament für eine Webseite festlegen. Jede neue Implementierung und Änderung respektiert die geltenden Anforderungen, bestehende Gestaltung und fachliche Entscheidungen, auch bei einem Wechsel des Coding-Agenten.",
+  "reconstruction_priority": [
+    "purpose",
+    "scope",
+    "foundation_domains",
+    "constraints",
+    "adaptation_contract",
+    "agent_contract",
+    "acceptance"
+  ],
+  "scope": {
+    "applies": "Jede öffentliche oder interne inhaltliche Webseite; funktionsspezifische Anforderungen nur bei vorhandener Funktion. Kein Website-Builder, keine bestimmte Toolchain, kein Hostingdienst und keine Konformitätszertifizierung.",
+    "conditional_contracts": {
+      "Hauptnavigation": "navbar",
+      "Formularübertragung": "form-submission",
+      "Seitenidentität und Auffindbarkeit": "page-metadata",
+      "Modale Dialoge": "dialog",
+      "Kombinationsfelder": "combobox",
+      "Karussell": "carousel",
+      "Produktkarte": "product-card",
+      "Umfangreiche Navigationsgruppen": "mega-menu"
+    },
+    "clarify": "Einzelvertragsdetails und diese projektweiten Regeln ergänzen sich. Wenn sie widersprechen oder eine Anforderung nicht anwendbar scheint, kläre die Entscheidung und dokumentiere die Begründung; nicht stillschweigend überschreiben."
+  },
+  "foundation_domains": [
+    {
+      "id": "page-structure",
+      "title": "Semantische Seitenstruktur",
+      "requirements": [
+        "Verwende native HTML-Elemente entsprechend ihrer Bedeutung und genau einen sichtbaren Hauptinhaltsbereich je konventioneller Seite. Setze Dokumenttitel und Sprachangabe passend zum Inhalt.",
+        "Gliedere Inhalt mit semantischen Abschnitten, Listen, Artikeln und tatsächlich benötigten Landmarks. Keine ARIA-Rollen, die native Semantik unnötig ersetzen."
+      ],
+      "review": "Prüfe Dokumenttitel, Sprache, sichtbares main-Element und sinnvolle Landmarks über DOM und Accessibility Tree; prüfe Inhalt und Struktur von Hand.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A01"
+    },
+    {
+      "id": "header-footer",
+      "title": "Header, Navigation und Footer",
+      "requirements": [
+        "Siteweiter Header und Footer haben konsistente Rollen und erreichbare tatsächliche Ziele. Hauptnavigation und weitere Navigationen bei Bedarf eindeutig benennen; aktuelle Seite programmatisch kennzeichnen.",
+        "Nutze die spezifische Navbar-Build-DNA bei entsprechender Navigation. Kein Pflicht-Megamenü, kein rein dekoratives Menü. Nur wahre, bestätigte Anbieter- und Kontaktangaben veröffentlichen."
+      ],
+      "review": "Öffne alle internen Navigationsziele im sicheren Testsystem; überprüfe aktuellen Seitenkontext, eindeutige Namen und konsistente Header/Footer über Seiten und Bildschirmgrößen.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A02"
+    },
+    {
+      "id": "headings",
+      "title": "Überschriften und Inhaltsstruktur",
+      "requirements": [
+        "Eine verständliche Hauptüberschrift und logisch geschachtelte Abschnittsüberschriften; Stufen drücken Hierarchie aus, nicht Schriftgrößen. Eine H1 pro konventioneller Dokumentseite ist die Projektkonvention, keine allgemeine HTML- oder WCAG-Pflicht.",
+        "Texte müssen bei vergrößerter Darstellung, langen Titeln und fehlenden optionalen Inhalten lesbar bleiben."
+      ],
+      "review": "Prüfe die tatsächliche Überschriftenhierarchie, einschließlich langer Titel, anhand der Aufgaben und nicht nur der Anzahl von h1-Elementen.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A03"
+    },
+    {
+      "id": "keyboard-focus",
+      "title": "Tastatur, Sprunglink und Fokus",
+      "requirements": [
+        "Wiederkehrende Blöcke mit einer funktionierenden Möglichkeit zum Überspringen anbieten; für normale Webseiten einen sichtbaren Sprunglink bei Fokus bevorzugen.",
+        "Alle Aktionen mit Tastatur auslösen können; nachvollziehbare Fokusreihenfolge, sichtbarer und nicht vollständig verdeckter Fokus, keine Tastaturfallen. Interaktionsmuster wie Modal oder Combobox erfordern ihren eigenen Vertrag."
+      ],
+      "review": "Bediene die Seite von Anfang bis Ende nur per Tastatur, aktiviere den Sprunglink und prüfe Hauptinhaltsziel, sichtbaren Fokus, Escape bei passenden Komponenten sowie die Fokusfolge bei schmaler und vergrößerter Ansicht.",
+      "check_mode": "Manuell plus Funktionstest",
+      "criterion": "website-foundation:A04"
+    },
+    {
+      "id": "responsive",
+      "title": "Responsives Layout und Reflow",
+      "requirements": [
+        "Inhalte nach verfügbarer Breite anordnen, nicht nur nach Geräte- oder festen Pixelannahmen. Mobile Nutzung, lange Wörter, lange Inhalte sowie fehlende Medien unterstützen.",
+        "Bei 320 CSS-Pixeln keine unbeabsichtigte horizontale Seitenüberbreite. Begründete zweidimensionale Inhalte wie breite Datentabellen dürfen lokal scrollen. 200 Prozent Textvergrößerung und Reflow bei entsprechend 400 Prozent Zoom an einem geeigneten Desktop-Ausgangsviewport separat prüfen."
+      ],
+      "review": "Prüfe mindestens 320, 768 und 1280 CSS-Pixel sowie 200 Prozent Textvergrößerung und den geeigneten 400-Prozent-Reflow-Fall. Bei erforderlichem lokalem Scrollen bleibt dessen Inhalt erreichbar.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A05"
+    },
+    {
+      "id": "design-tokens",
+      "title": "Gestaltungssystem und Kontrast",
+      "requirements": [
+        "Nutze bestehende Gestaltungsentscheidungen, Farben, Typografie, Abstände und Fokus-/Fehlerzustände als gemeinsame projektlokale Referenz. Bei neuem Projekt gemeinsame Tokens oder gleichwertige zentralisierte Regeln festlegen; kein vorgeschriebenes Designsystem.",
+        "Kontrast entsprechend anwendbaren WCAG-2.2-AA-Kriterien, einschließlich 4,5:1 für normalen Text, 3:1 für großen Text, 3:1 für erforderliche nichttextuelle Kennzeichnungen mit den jeweiligen normativen Ausnahmen. Bedeutung nicht nur durch Farbe; sichtbarer Fokus, keine unnötigen Bewegungseffekte, reduzierte Bewegung berücksichtigen."
+      ],
+      "review": "Prüfe gemeinsame Werte und Unterschiede im Code, Kontrast relevanter Zustände, Erkennbarkeit ohne Farbe und bei reduzierter Bewegung; dokumentiere Ausnahmen.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A06"
+    },
+    {
+      "id": "images",
+      "title": "Bilder und Medien",
+      "requirements": [
+        "Informative Bilder erhalten eine zweckbezogene Textalternative; rein dekorative img-Elemente alt leer; funktionale Bilder beschreiben die Aktion oder das Ziel, nicht nur das Motiv.",
+        "Reserviere Bildfläche, wähle passende Größen und Formate, responsive Bildquellen bei relevantem Bedarf. Primäre sichtbare Medien nicht unnötig verzögert laden; fehlende Bilder dürfen Kerninhalt oder Navigation nicht unbenutzbar machen. Keine fremden Bilder ohne Nutzungsrecht oder erfundene Referenzfotos."
+      ],
+      "review": "Prüfe Bildzweck/alt, reservierte Geometrie, Ressourcenauswahl schmal/breit, Verhalten bei fehlender Bilddatei und Textalternative manuell; kontrolliere Rechte/Fakten.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A07"
+    },
+    {
+      "id": "controls",
+      "title": "Links, Buttons und Bedienflächen",
+      "requirements": [
+        "Navigation durch echte Links mit gültigen Zielen, Aktionen durch native Buttons oder begründete gleichwertige native Bedienelemente. Verständliche Namen, keine ineinander verschachtelten interaktiven Bedienelemente.",
+        "Alle vorgesehenen Aktionen funktionieren auch ohne Hover; Zustände sind erkennbar. Zeigerziele erfüllen anwendbare Anforderungen nach WCAG 2.2 (2.5.8: mindestens 24 mal 24 CSS-Pixel oder zulässige Ausnahme); für zentrale Touchaktionen großzügigere Flächen bevorzugen."
+      ],
+      "review": "Überprüfe Linkziele, semantische Rollen und Namen, Aktivierung mit Enter/Leertaste entsprechend dem Element, Zielgröße und Zustand per Touch und Tastatur.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A08"
+    },
+    {
+      "id": "forms",
+      "title": "Formulareingaben und Validierung",
+      "requirements": [
+        "Nur erforderliche Angaben abfragen; sichtbare, programmatisch zugeordnete Beschriftungen, passende Feldtypen, verständliche Anweisungen und ggf. autocomplete verwenden. Pflichtangaben kennzeichnen, Placeholder nicht als einzige Beschriftung.",
+        "Bei tatsächlicher Übertragung serverseitige Validierung und begründete Grenzen ergänzen; Clientprüfung ist nur Nutzungshilfe. Projektbedarf und echte Schnittstelle klären. Der spezifische Vertrag form-submission behandelt vollständigen Versand und Wiederholung."
+      ],
+      "review": "Wenn ein Formular existiert: prüfe Namen/Zuordnung, Pflichtfelder, ungültige und gültige Eingaben, Fehlermeldungen, Eingabeerhalt und zugängliche Wiederherstellung. Bei keiner realen Schnittstelle keine echte Übertragung oder Erfolg vortäuschen.",
+      "check_mode": "Automatisiert und manuell; Backend separat",
+      "criterion": "website-foundation:A09"
+    },
+    {
+      "id": "states",
+      "title": "Fehler, leere und laufende Zustände",
+      "requirements": [
+        "Nur für tatsächliche asynchrone oder potenziell leere Funktionen passende Lade-, Leer-, Erfolgs-, Fehler- und ungewisse Zustände definieren.",
+        "Statusänderungen dort sichtbar und bei Bedarf programmatisch ankündigen, ohne unkontrollierten Fokuswechsel. Wiederherstellung und sensible Eingaben schützen; keinen pauschalen automatischen Retry für Seiteneffekte einführen. Erfolg erst bei bestätigtem Ergebnis."
+      ],
+      "review": "Übe je vorhandener Funktion relevante Zustandswechsel mit kontrollierten Testdaten aus, inklusive Fehler/Timeout und Wiederherstellung; prüfe verständliche Rückmeldung, Fokus und das Verhalten bei erneutem Versuch.",
+      "check_mode": "Automatisiert und manuell",
+      "criterion": "website-foundation:A10"
+    },
+    {
+      "id": "performance",
+      "title": "Performance und stabile Darstellung",
+      "requirements": [
+        "Vermeide unnötige Ressourcen, Abhängigkeiten und blockierende Arbeit; primäre Inhalte auf die einfachste tragfähige Weise erreichbar halten, ohne auf ein bestimmtes Framework festzulegen.",
+        "Dokumentiere einen reproduzierbaren Labortest samt Gerät/Viewport, Netzwerk und Messwerkzeug. Wenn echte Felddaten vorliegen, bewerte LCP, INP und CLS anhand der empfohlenen Core-Web-Vitals-Schwellen (LCP bis 2,5 s, INP bis 200 ms, CLS bis 0,1 am 75. Perzentil getrennt nach Mobil/Desktop). Keine Labormessung als Felddaten ausgeben."
+      ],
+      "review": "Erfasse Ressourcengröße und reproduzierbare Lade-/Interaktionsmessungen sowie Layoutstabilität; vergleiche bei Änderungen unter denselben Bedingungen. Fehlende Felddaten und nicht gemessene Metriken kennzeichnen.",
+      "check_mode": "Labor und ggf. Feldmessung",
+      "criterion": "website-foundation:A11"
+    },
+    {
+      "id": "security-privacy",
+      "title": "Sicherheit und Datenschutz",
+      "requirements": [
+        "Nur notwendige Daten und externe Dienste verwenden; Datenfluss, Empfänger, Speicherung, Aufbewahrung und Zugriff klären. Keine Zugangsdaten, personenbezogenen Testdaten oder Schlüssel in öffentlichen Dateien oder Clientbundles. Rechtliche Pflichten vom tatsächlichen Betrieb und zuständigen fachlichen Review abhängig machen; keinen automatischen Cookie-Banner oder Rechtskonformität behaupten.",
+        "Für öffentliche Produktion HTTPS, kontrollierte Datenverarbeitung und sichere Abhängigkeiten. Bei untrusted Daten kontextgerechte Ausgabe oder sichere DOM-Sinks, validierte Eingaben, parametrisierte Abfragen sofern Datenbank, passende Auth-/Autorisierungs- und CSRF-Maßnahmen sofern relevant. Kein echtes Versenden, Buchen oder Zahlen in Testläufen."
+      ],
+      "review": "Erstelle ein überprüfbares Datenfluss- und Risikoinventar, prüfe Quellcode, Buildartefakte und Netzwerkanfragen auf ungeplante Daten/Secrets; prüfe echte Servergrenzen nur in autorisierter Testumgebung. Dokumentiere ungeprüfte Deployment-, Rechts- und Sicherheitsfragen.",
+      "check_mode": "Code-, Netzwerk- und fachlicher Review",
+      "criterion": "website-foundation:A12"
+    }
+  ],
+  "constraints": [
+    "Keine Pflicht, alle genannten Funktionen zu bauen; nicht anwendbare Kriterien mit Grund markieren. Keine Demo-Daten als echte Tatsachen, keine fingierte Übertragung oder Zusage.",
+    "Native Semantik und vorhandene Projektarchitektur bevorzugen; die visuelle Gestaltung ist frei, sofern die Aufgabe nutzbar bleibt.",
+    "Keine automatische Konformitäts-, Sicherheits- oder Rechtszusage aus einer bestandenen CI, einem Axe-Bericht oder einer Hashprüfung ableiten.",
+    "Lokale Vertragsbasis, Projektprofil, relevante Entscheidungen und Prüfmapping beibehalten; Änderungen von Vertragsversionen ausdrücklich prüfen und freigeben.",
+    "Bei fehlender Server- oder Deployment-Umgebung keine produktive Funktionsfähigkeit behaupten."
+  ],
+  "adaptation_contract": {
+    "must_preserve": [
+      "Die zwölf Qualitätsbereiche im jeweils tatsächlich anwendbaren Umfang",
+      "Semantik, Nutzerführung, überprüfbare Aktionen, bestehende Designentscheidungen und sinnvolle Datenflüsse",
+      "Vertragsversionen, offene Entscheidungen und übertragbare Prüfnachweise"
+    ],
+    "may_change": [
+      "Framework, CMS, Vorlagensprache, CSS-Architektur",
+      "Farben, Typografie, visuelle Komposition im Rahmen der Qualitätsanforderungen",
+      "Technische Implementierung nach expliziter Projektentscheidung"
+    ]
+  },
+  "agent_contract": {
+    "instruction": "Pinne diesen projektweiten Vertrag für Webprojekte zusätzlich zu benötigten spezifischen Verträgen. Ermittle zuerst Aufgaben, vorhandenen Stack, Datenflüsse und Entscheidungen. Leite pro anwendbarem Kriterium automatisierbare Zielprojekttests oder manuelle Prüfungen ab.",
+    "change_workflow": "Bei jeder Änderung: lokale Baseline und Projekttests lesen, betroffene Kriterien identifizieren, minimale passende Änderung umsetzen, Regressionstests ausführen und dokumentieren; nicht betroffene Anforderungen erhalten.",
+    "output_expectation": "Projektlokale Vertrags-IDs/Hashes, Prüfzuordnung, tatsächliche Testergebnisse, begründete Nichtanwendbarkeit und ungeprüfte Kriterien sowie offene Betriebs-/Fachentscheidungen. Notiere Toolwechsel und wiederverwendete Tests im Projekt.",
+    "when_conflicting": "Stoppe bei Widerspruch, sicherheitskritischer oder fachlich ungeklärter Entscheidung. Keine Design- oder Architekturänderung nur wegen neuen Agenten."
+  },
+  "acceptance": [
+    "Prüfe Dokumenttitel, Sprache, sichtbares main-Element und sinnvolle Landmarks über DOM und Accessibility Tree; prüfe Inhalt und Struktur von Hand.",
+    "Öffne alle internen Navigationsziele im sicheren Testsystem; überprüfe aktuellen Seitenkontext, eindeutige Namen und konsistente Header/Footer über Seiten und Bildschirmgrößen.",
+    "Prüfe die tatsächliche Überschriftenhierarchie, einschließlich langer Titel, anhand der Aufgaben und nicht nur der Anzahl von h1-Elementen.",
+    "Bediene die Seite von Anfang bis Ende nur per Tastatur, aktiviere den Sprunglink und prüfe Hauptinhaltsziel, sichtbaren Fokus, Escape bei passenden Komponenten sowie die Fokusfolge bei schmaler und vergrößerter Ansicht.",
+    "Prüfe mindestens 320, 768 und 1280 CSS-Pixel sowie 200 Prozent Textvergrößerung und den geeigneten 400-Prozent-Reflow-Fall. Bei erforderlichem lokalem Scrollen bleibt dessen Inhalt erreichbar.",
+    "Prüfe gemeinsame Werte und Unterschiede im Code, Kontrast relevanter Zustände, Erkennbarkeit ohne Farbe und bei reduzierter Bewegung; dokumentiere Ausnahmen.",
+    "Prüfe Bildzweck/alt, reservierte Geometrie, Ressourcenauswahl schmal/breit, Verhalten bei fehlender Bilddatei und Textalternative manuell; kontrolliere Rechte/Fakten.",
+    "Überprüfe Linkziele, semantische Rollen und Namen, Aktivierung mit Enter/Leertaste entsprechend dem Element, Zielgröße und Zustand per Touch und Tastatur.",
+    "Wenn ein Formular existiert: prüfe Namen/Zuordnung, Pflichtfelder, ungültige und gültige Eingaben, Fehlermeldungen, Eingabeerhalt und zugängliche Wiederherstellung. Bei keiner realen Schnittstelle keine echte Übertragung oder Erfolg vortäuschen.",
+    "Übe je vorhandener Funktion relevante Zustandswechsel mit kontrollierten Testdaten aus, inklusive Fehler/Timeout und Wiederherstellung; prüfe verständliche Rückmeldung, Fokus und das Verhalten bei erneutem Versuch.",
+    "Erfasse Ressourcengröße und reproduzierbare Lade-/Interaktionsmessungen sowie Layoutstabilität; vergleiche bei Änderungen unter denselben Bedingungen. Fehlende Felddaten und nicht gemessene Metriken kennzeichnen.",
+    "Erstelle ein überprüfbares Datenfluss- und Risikoinventar, prüfe Quellcode, Buildartefakte und Netzwerkanfragen auf ungeplante Daten/Secrets; prüfe echte Servergrenzen nur in autorisierter Testumgebung. Dokumentiere ungeprüfte Deployment-, Rechts- und Sicherheitsfragen.",
+    "Ordne alle anwendbaren Kriterien einem konkreten Test oder manuellen Prüfauftrag mit Vertrags-Hash zu. Dokumentiere PASS, FAIL, NOT_TESTED oder NOT_APPLICABLE samt Nachweis bzw. Begründung; keine ungeprüften Kriterien als erfüllt markieren.",
+    "Nach einer Beispieländerung bleiben festgelegte Vertragsversionen und projektweite Regeln unverändert, relevante Regressionstests laufen erneut; offene Kriterien bleiben erkennbar."
+  ],
+  "public": {
+    "human_page": "./",
+    "markdown": "./index.md",
+    "llms": "./llms.txt",
+    "build_dna": "./build-dna.json",
+    "research": "./RESEARCH.md",
+    "source_repository": "https://github.com/blame76/how-to-web/tree/main/concerns/website-foundation"
+  },
+  "examples": [
+    {
+      "id": "local-foundation-fixture",
+      "human": "./examples/foundation-fixture.html",
+      "note": "Künstliche technische Prüfseite. Kein produktiver Betrieb, kein unabhängiger Agenten-Wirksamkeitsnachweis."
+    }
+  ],
+  "review": {
+    "status": "ready-for-review",
+    "note": "Quellengeprüfter Vertragsvorschlag mit lokaler Referenz und Teilprüfungen. Unabhängige Anwendung, Screenreader, manuelle Vollprüfung und produktive Sicherheitsprüfung stehen aus; menschliche Freigabe vor Veröffentlichung erforderlich."
+  }
+}

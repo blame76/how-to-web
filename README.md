@@ -12,14 +12,14 @@ For coding agents it provides **Build DNA**: a portable reconstruction contract 
 
 - Start by browsing the [public library](https://blame76.github.io/how-to-web/).
 - [Product Card builder](build/product-card/index.html): select requirements, export an offline-capable self-contained build brief or review brief, and run a manual acceptance checklist.
-- [Generic build & review brief](build/index.html) for every existing catalog entry: full contract, selected decisions, explicit unknowns and a manual checklist. The [machine-readable catalog](catalog.json) contains eight current references.
+- [Generic build & review brief](build/index.html) for every existing catalog entry: full contract, selected decisions, explicit unknowns and a manual checklist. The [machine-readable catalog](catalog.json) contains nine current references.
 - [Shared Build DNA envelope](schemas/build-dna.schema.json), [Build Brief format](schemas/build-brief.schema.json), [Open Calls format](schemas/open-calls.schema.json) and [retrieval pack format notes](docs/architecture/WORKBENCH.md).
 - [Illustrated example catalog](previews.json): 134 study drafts (14 existing illustrations plus 120 former empty topic paths) offer concrete examples, draft instructions, decisions and review checks. These are not canonical Build DNA. The 120 new studies distinguish native HTML, local interaction and static illustration; browse ten categories or search by task. See [draft library sources and review notes](docs/library-drafts/RESEARCH.md).
 - Maintainer resources: [archived open calls](open-calls/index.html) and [machine-readable task manifest](open-calls/tasks.json) are preserved but not promoted in the public navigation. No sharing/transfer of tokens or keys.
 - [Contribution rules](CONTRIBUTING.md) and [agent working agreement](AGENTS.md).
 - [Reconstruction benchmark protocol](docs/architecture/RECONSTRUCTION-BENCHMARK.md) — prepare isolated Product Card and Form Submission inputs with the local script. No independent runs or efficacy claim yet.
 
-The workbench is an additional user-facing layer. Existing canonical references and Build DNA remain authoritative. Product Card is the first specialized builder; all eight references have a generic build/review export. An envelope-valid contract is not proof of semantic correctness or reconstruction effectiveness.
+The workbench is an additional user-facing layer. Existing canonical references and Build DNA remain authoritative. Product Card is the first specialized builder; all nine references have a generic build/review export. An envelope-valid contract is not proof of semantic correctness or reconstruction effectiveness.
 
 ## Project integration
 
@@ -27,10 +27,14 @@ Start with the [single agent onboarding prompt](integration/START.md). The consu
 
 [Integration guide](integration/index.html): add the reusable AGENTS.md rule and project profile; resolve concepts with the provider-independent Python CLI. The target-project Playwright template executes explicit mapped scenarios, not automatic conformance certification.
 
+## Website Foundation
+
+[Website Foundation](concerns/website-foundation/) supplies twelve cross-cutting quality domains (ready-for-review). The initial consumer workflow pins this contract and then only the necessary specific contracts. Existing candidates are not promoted. [Independent portfolio field-test packet](benchmarks/field-test/): not run; a fresh agent receives only the natural-language task and public HOW-TO-WEB URL. The technical fixture is a limited reference, not a result of that field test.
+
 ## Project library expansion
 
 - [Projektkonfigurator](project/index.html): combines complete, hash-checked contracts, with explicit opt-in for drafts and offline text/JSON exports.
-- [Agent index](agents/index.json): eight canonical contracts and 134 individual unapproved candidates. [Authoring and review rules](docs/contracts/README.md).
+- [Agent index](agents/index.json): nine canonical contracts (Website Foundation is ready-for-review) and 134 individual unapproved candidates. [Authoring and review rules](docs/contracts/README.md).
 - [Practical reconstruction probe](benchmarks/practice/index.html): integrated AI-authored example for all eight; [scope and limitations](benchmarks/practice/REPORT.md). No independent A/B claim.
 
 ## Reference feature
